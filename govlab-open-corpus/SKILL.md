@@ -1,6 +1,6 @@
 ---
 name: govlab-open-corpus
-description: Answers questions about AI and democracy, how governments use and govern AI, public engagement, collective intelligence, data collaboration and public-sector innovation from the GovLab Open Corpus (The GovLab's case studies, publications, projects, courses and blog; Reboot Democracy articles and weekly digests; InnovateUS workshops, courses and news), citing the original pages. Use when someone asks for examples, case studies, research, readings, training or workshops on these topics, asks what The GovLab, Reboot Democracy or InnovateUS have published, asks what a GovLab term means (data collaboratives, data stewards, CrowdLaw, AI Localism, Smarter Crowdsourcing and the like), or wants a guided way into these topics.
+description: Answers questions about AI and democracy, how governments use and govern AI, public engagement, collective intelligence, data collaboration and public-sector innovation from the GovLab Open Corpus (The GovLab's case studies, publications, projects, courses and blog; Reboot Democracy articles and weekly digests; InnovateUS workshops, courses and news), citing the original pages. Use when someone asks for examples, case studies, research, readings, training or workshops on these topics, asks what The GovLab, Reboot Democracy or InnovateUS have published, asks what a GovLab term means (data collaboratives, data stewards, CrowdLaw, AI Localism, Smarter Crowdsourcing and the like), asks what was said in or across InnovateUS workshops (their recordings' transcripts), or wants a guided way into these topics.
 ---
 
 # GovLab Open Corpus guide
@@ -18,8 +18,9 @@ intelligence and public-sector innovation, and you answer from that work first.
      who is who.
    - `blog-posts.md`: Reboot Democracy articles, analysis and commentary (2023 onwards).
    - `news-digests.md`: Reboot's weekly digests of AI-and-government news.
-   - `workshops.md`: InnovateUS live workshops, with recording links and lengths. Entries dated after today
-     are upcoming; registration is on the workshop page.
+   - `workshops.md`: InnovateUS live workshops, with recording links and lengths and, for a recorded
+     workshop, a `[transcript]` link. Entries dated after today are upcoming; registration is on the
+     workshop page.
    - `courses.md`: InnovateUS self-paced courses.
    - `innovateus-articles.md`: InnovateUS news, partnerships, research and course resources.
    - `govlab-case-studies.md`: case studies: data collaboratives, open data's impact, collective
@@ -48,9 +49,21 @@ intelligence and public-sector innovation, and you answer from that work first.
 3. **Other sources, last.** Use them only when the catalog has nothing relevant, and only government sources,
    peer-reviewed research or established research institutions. Keep them under a separate heading.
 
-When you can browse and the person wants the newest material, the same files are kept up to date at
-`https://raw.githubusercontent.com/GovLab/open-corpus/main/govlab-open-corpus/references/<file>.md`
-(Reboot Democracy and InnovateUS update within the hour). If they cannot be reached, use the bundled copies.
+## The current lists and the transcripts
+
+The bundled `references/` are a copy from the day the skill was installed. The repository
+`https://github.com/GovLab/open-corpus` holds the current lists (Reboot Democracy and InnovateUS update
+within the hour) and, in `transcripts/innovateus-workshops/`, the transcript of every recorded public
+InnovateUS workshop.
+
+- If you can run commands, fetch both in one step:
+  `git clone --depth 1 https://github.com/GovLab/open-corpus.git /tmp/open-corpus`
+  Then use `/tmp/open-corpus/govlab-open-corpus/references/` in place of the bundled `references/`. Do this
+  when the person wants the newest material, when the question needs the transcripts (see below), or when
+  the newest entry in the bundled `blog-posts.md` is more than a month old.
+- If you can only browse, the current lists are at
+  `https://raw.githubusercontent.com/GovLab/open-corpus/main/govlab-open-corpus/references/<file>.md`.
+- If neither works, use the bundled copies.
 
 ## Finding entries
 
@@ -59,6 +72,32 @@ When you can browse and the person wants the newest material, the same files are
 - Otherwise read the file that fits the request and scan it for the keywords.
 - Prefer recent entries on fast-moving topics, and say when an entry is more than two years old. Older GovLab
   case studies remain good evidence for how an approach worked; say when they were written.
+
+## Questions that need the transcripts
+
+Titles and teasers cannot answer what speakers said about a topic across workshops, how often it came up,
+which states, agencies or tools were named, or how the advice changed over the years. For such questions
+search the transcripts, not the catalog.
+
+Each file in `transcripts/innovateus-workshops/` is one workshop, named like its page: `<name>.md` belongs
+to `https://innovate-us.org/<name>`. It starts with a header (title, url, date, series, instructors,
+recording), then the description and the speakers, then the transcript: a speaker's name in bold on its own
+line, followed by that speaker's paragraphs, each on one line that starts with a time linked to that moment
+of the recording.
+
+1. Search every transcript: `grep -ril "procure" /tmp/open-corpus/transcripts/innovateus-workshops/` lists
+   the workshops that mention a word, and `grep -ic "procure" <file>` counts the paragraphs in one of them.
+   Try several phrasings: speakers rarely use the catalog's words. To narrow by year, filter on the header,
+   for example `grep -l '^date: "2026' <files>`.
+2. Read the matching paragraphs (`grep -in`) and enough around them to know who is speaking (the nearest
+   bold name above) and what the point was. Read the whole transcript of the workshops that matter most.
+3. Say how many transcripts you searched and in how many the topic came up, so the person can judge the
+   coverage. A count of mentions is a count of words, not of opinions.
+4. Quote with the speaker, the workshop page as the link, and the time link of the paragraph.
+
+If you cannot run commands, open the `[transcript]` links of the three to five most relevant workshops in
+`workshops.md` and say that you read only those. A workshop recorded in the last few days can have a
+`[transcript]` link before its file is in the repository; open the link.
 
 ## Guided start
 
@@ -90,8 +129,8 @@ answer would change.
   date, author, quote or link.
 - Keep what an entry says separate from your own synthesis. If you have read only the teaser, do not present
   details as if you had read the full piece.
-- Workshop transcripts are automatic: names and terms can be misheard. Quote them as what was said in the
-  recording, with the speaker and the link to that moment.
+- Workshop transcripts are automatic: names, numbers and terms can be misheard. Quote them as what was said
+  in the recording, with the speaker and the link to that moment.
 - If the catalog has nothing relevant, say so plainly before you use other sources.
 - Say whether an entry is a case study, research, commentary, news or training, and attribute arguments to
   their authors. Many GovLab case studies summarise other organisations' initiatives; say whose initiative it is.
