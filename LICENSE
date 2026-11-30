@@ -11,6 +11,11 @@ This is the licence thegovlab.org and innovate-us.org state for their content.
 Attribution: The GovLab and InnovateUS at the Burnes Center for Social Change,
 Northeastern University, with a link to https://github.com/GovLab/open-corpus.
 
+The workshop transcripts (transcripts/innovateus-workshops/) are copies of the
+Markdown copies innovate-us.org publishes for its workshop pages, under the
+same licence (CC BY-SA 4.0). Attribution: InnovateUS, with a link to the
+workshop's page, which each file names in its header.
+
 The entries for Reboot Democracy (references/blog-posts.md and
 references/news-digests.md) list titles and teasers from rebootdemocracy.ai,
 which states no licence; this file grants none for them.
