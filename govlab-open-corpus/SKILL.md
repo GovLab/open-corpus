@@ -60,7 +60,8 @@ workshop.
   `git clone --depth 1 https://github.com/GovLab/open-corpus.git /tmp/open-corpus`
   Then use `/tmp/open-corpus/govlab-open-corpus/references/` in place of the bundled `references/`. Do this
   when the person wants the newest material, when the question needs the transcripts (see below), or when
-  the newest entry in the bundled `blog-posts.md` is more than a month old.
+  the newest entry in the bundled `blog-posts.md` is more than a month old. If `/tmp/open-corpus` is already
+  there from earlier in the conversation, use it.
 - If you can only browse, the current lists are at
   `https://raw.githubusercontent.com/GovLab/open-corpus/main/govlab-open-corpus/references/<file>.md`.
 - If neither works, use the bundled copies.
@@ -80,21 +81,29 @@ which states, agencies or tools were named, or how the advice changed over the y
 search the transcripts, not the catalog.
 
 Each file in `transcripts/innovateus-workshops/` is one workshop, named like its page: `<name>.md` belongs
-to `https://innovate-us.org/<name>`. It starts with a header (title, url, date, series, instructors,
-recording), then the description and the speakers, then the transcript: a speaker's name in bold on its own
-line, followed by that speaker's paragraphs, each on one line that starts with a time linked to that moment
-of the recording. A few workshops held for one partner have a transcript there but no entry in
-`workshops.md`; their pages and recordings are public, so use and cite them like the others.
+to `https://innovate-us.org/<name>`. It starts with a header (title, url, date, instructors, recording and,
+where they exist, series and moderators), then the description and the speakers, then the transcript: a
+speaker's name in bold on its own line, followed by that speaker's paragraphs, each on one line that starts
+with a time linked to that moment of the recording. A few workshops held for one partner have a transcript
+there but no entry in `workshops.md`; their pages and recordings are public, so use and cite them like the
+others.
 
-1. Search every transcript: `grep -ril "procure" /tmp/open-corpus/transcripts/innovateus-workshops/` lists
-   the workshops that mention a word, and `grep -ic "procure" <file>` counts the paragraphs in one of them.
+Work inside the folder (`cd /tmp/open-corpus/transcripts/innovateus-workshops`):
+
+1. Find the workshops. `grep -il "procure" *.md` lists every transcript that mentions a word. To rank them,
+   count the transcript paragraphs that mention it:
+   `grep -ic "^\[.*procure" *.md | grep -v ":0$" | sort -t: -k2 -nr | head -20`
    Try several phrasings: speakers rarely use the catalog's words. To narrow by year, filter on the header,
-   for example `grep -l '^date: "2026' <files>`.
-2. Read the matching paragraphs (`grep -in`) and enough around them to know who is speaking (the nearest
-   bold name above) and what the point was. Read the whole transcript of the workshops that matter most.
-3. Say how many transcripts you searched and in how many the topic came up, so the person can judge the
-   coverage. A count of mentions is a count of words, not of opinions.
-4. Quote with the speaker, the workshop page as the link, and the time link of the paragraph.
+   for example `grep -l '^date: "2026' *.md`.
+2. Check the candidates. Read the title and description at the top of each file before you trust a high
+   count: a workshop on a neighbouring topic can mention the word most.
+3. Read what was said. This prints every matching paragraph with its speaker and time link:
+   `awk -v q="procure" 'BEGIN { q = tolower(q) } /^\*\*.*\*\*$/ { who = $0 } /^\[/ && index(tolower($0), q) { print FILENAME ": " who " " $0 }' <files>`
+   Read the whole transcript of the two or three workshops that matter most.
+4. Report the coverage: how many transcripts you searched, how many mention the word, how many you read,
+   and how many you judge to be about the topic. A count of mentions is a count of words, not of opinions.
+5. Quote with the speaker, the workshop's page and the paragraph's time link. The time is where the
+   paragraph starts; the quoted sentence can come a minute or two later.
 
 If you cannot run commands, open the `[transcript]` links of the three to five most relevant workshops in
 `workshops.md` and say that you read only those. A workshop recorded in the last few days can have a
@@ -121,6 +130,9 @@ answer would change.
 - Then a section **From The GovLab, Reboot Democracy and InnovateUS** with three to five entries, each as
   `[Title](link), date: one line on why it is relevant`. For workshops and lectures add the recording link
   and length when there is one; for upcoming workshops give the date and say registration is on the page.
+- For a question answered from the transcripts, add a section **What speakers said** after the lead: first
+  the coverage, then the points grouped by theme, each with a short quote, its speaker, the workshop and
+  the time link.
 - Then, only if needed, a section **Outside the corpus** in the same format.
 - End with one suggested next step: a related case study, workshop, course or digest.
 
@@ -132,6 +144,10 @@ answer would change.
   details as if you had read the full piece.
 - Workshop transcripts are automatic: names, numbers and terms can be misheard. Quote them as what was said
   in the recording, with the speaker and the link to that moment.
+- The speaker names in a transcript are automatic too. A moderator's questions can stand under a panelist's
+  name, and a change of speaker can come a sentence early or late. Check that the words fit the person
+  (their role, the places and projects they mention) before you attribute a quote. When you cannot tell,
+  attribute it to the workshop and say so.
 - If the catalog has nothing relevant, say so plainly before you use other sources.
 - Say whether an entry is a case study, research, commentary, news or training, and attribute arguments to
   their authors. Many GovLab case studies summarise other organisations' initiatives; say whose initiative it is.

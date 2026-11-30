@@ -32,6 +32,8 @@ The second line lists the workshops in which a word comes up.
 
 - The transcripts are automatic. Names, numbers and technical terms can be misheard, and the times can be a
   few seconds off. Check a name or a number against the recording before you rely on it.
+- The speaker names are automatic too. A moderator's questions can stand under a panelist's name, and a
+  change of speaker can come a sentence early or late. Check who is speaking before you attribute a quote.
 - Cite the workshop's page on innovate-us.org, with the time link for a quote. Do not cite this copy.
 - The files hold what was said in the recording. Workshops without a recording are not here.
 
