@@ -53,8 +53,8 @@ intelligence and public-sector innovation, and you answer from that work first.
 
 The bundled `references/` are a copy from the day the skill was installed. The repository
 `https://github.com/GovLab/open-corpus` holds the current lists (Reboot Democracy and InnovateUS update
-within the hour) and, in `transcripts/innovateus-workshops/`, the transcript of every recorded public
-InnovateUS workshop.
+within the hour) and, in `transcripts/innovateus-workshops/`, the transcript of every recorded InnovateUS
+workshop.
 
 - If you can run commands, fetch both in one step:
   `git clone --depth 1 https://github.com/GovLab/open-corpus.git /tmp/open-corpus`
@@ -83,7 +83,8 @@ Each file in `transcripts/innovateus-workshops/` is one workshop, named like its
 to `https://innovate-us.org/<name>`. It starts with a header (title, url, date, series, instructors,
 recording), then the description and the speakers, then the transcript: a speaker's name in bold on its own
 line, followed by that speaker's paragraphs, each on one line that starts with a time linked to that moment
-of the recording.
+of the recording. A few workshops held for one partner have a transcript there but no entry in
+`workshops.md`; their pages and recordings are public, so use and cite them like the others.
 
 1. Search every transcript: `grep -ril "procure" /tmp/open-corpus/transcripts/innovateus-workshops/` lists
    the workshops that mention a word, and `grep -ic "procure" <file>` counts the paragraphs in one of them.
