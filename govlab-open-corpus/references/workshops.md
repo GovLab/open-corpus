@@ -1,6 +1,6 @@
 # InnovateUS: workshops
 
-398 entries, newest first. One entry per line: date · title and link · instructors · series · recording link and length · transcript link (the workshop page as Markdown with the transcript of the recording; cite the page, not the copy) · teaser. Dates after today are upcoming workshops; registration is on the page.
+397 entries, newest first. One entry per line: date · title and link · instructors · series · recording link and length · transcript link (the workshop page as Markdown with the transcript of the recording; cite the page, not the copy) · teaser. Dates after today are upcoming workshops; registration is on the page.
 
 - 2027-03-19 · [Testing, Improving, and Sharing What Works](https://innovate-us.org/testing-improving-and-sharing-what-works) · The Prompting Lab · Bring together what you've learned throughout the series to test and refine an AI-supported workflow. Learn how to compare results with your current practices, assess quality and reliability, address limitations, and share effective approaches with colleagues.
 - 2027-03-18 · [From Pilots to Practice: Implementing AI in Public Transportation](https://innovate-us.org/from-pilots-to-practice-implementing-ai-in-public-transportation) · Moving from promising AI applications to improvements in public transportation requires careful planning, collaboration, and evaluation. Learn how to identify suitable use cases, assess organizational readiness, and make informed decisions about AI tools and vendors.
@@ -399,4 +399,3 @@
 - [Session 3.](https://innovate-us.org/session-3)
 - [Strengthening Safety: How Transit Professionals Use AI-Enhanced Monitoring and Prevention](https://innovate-us.org/strengthening-safety-how-transit-professionals-use-ai-enhanced-monitoring-and-prevention) · This session examines how safety professionals use AI-assisted systems to identify risks earlier, respond faster, and monitor conditions—while maintaining human oversight. Participants explore real-world applications, safeguards, and strategies for building public trust and protecting privacy.
 - [Telling the Story: AI-Assisted Data Visualization for Public Audiences](https://innovate-us.org/telling-the-story-ai-assisted-data-visualization-for-public-audiences) · Data Analysis and Visualization with AI · This session focuses on translating analysis into clear, accessible visualizations.
-- [What aren’t we talking about when we talk about AI](https://innovate-us.org/what-worries-you-about-ai-i)
