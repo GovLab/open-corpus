@@ -1,7 +1,8 @@
 # Reboot Democracy: blog posts
 
-366 entries, newest first. One entry per line: date · title and link · authors · teaser.
+367 entries, newest first. One entry per line: date · title and link · authors · teaser.
 
+- 2026-12-03 · [News That Caught Our Eye Special Edition: The AI Story From China That the U.S. Debate Is Missing](https://rebootdemocracy.ai/blog/news-that-caught-our-eye-china-special-edition) · Yan Zhu · Yan Zhu, a U.S.-based AI governance researcher, curates this edition from Chinese-language sources.
 - 2026-12-02 · [What New Governors Should Learn From Their Future Workers](https://rebootdemocracy.ai/blog/new-governors-learn-from-future-workers) · Robert Asaro-Angelo · New governors inherit workforces already living through the AI transition. Former New Jersey Labor Commissioner Rob Asaro-Angelo makes the case for asking state workers first, listening to what they say, and continuing to ask.
 - 2026-11-17 · [What Aren’t We Talking About When We Talk About AI?](https://rebootdemocracy.ai/blog/what-arent-we-talking-about) · Lee Rainie, Brian Baird · As public anxiety about AI grows, public servants feel it too. This December, Brian Baird and Lee Rainie will host three InnovateUS conversations on how people are coping with AI psychologically, shaped by what registrants say worries them and gives them hope.
 - 2026-11-05 · [Who Decides What Public Money Builds: Democratic and Public AI Becomes Politics](https://rebootdemocracy.ai/blog/who-decides-what-public-money-builds) · Luca Cominassi, Marco Bani · Public money is where Public AI starts, not where it ends. Drawing on Spain, Italy, and the United States, Luca Cominassi and Marco Bani argue that who pays, who controls, and who decides AI’s purpose are political choices Europe should make democratically.
