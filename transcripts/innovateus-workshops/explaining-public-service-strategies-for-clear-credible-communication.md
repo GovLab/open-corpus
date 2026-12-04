@@ -99,7 +99,7 @@ Automatic transcript of the recording: names and terms can be misheard, and the 
 
 **Jill Abramson**
 
-[18:28](https://youtu.be/LkOEcua78UY?t=1108) right, you get into the ground. I mean, it's obviously a problem of my profession, journalism. And, you know, at the point I joined the Burns Center, I really wanted to work and promote an area of journalism called solutions journalism at the New York Times, where I, as editor, actually started a unit to tell the stories of really government officials at all levels finding solutions to the most vexing social problems like homelessness. And when these stories run, they're among the most read stories in the news report. So, you know, there is interest.
+[18:28](https://youtu.be/LkOEcua78UY?t=1108) right, you get into the ground. I mean, it's obviously a problem of my profession, journalism. And, you know, at the point I joined the Burnes Center, I really wanted to work and promote an area of journalism called solutions journalism at the New York Times, where I, as editor, actually started a unit to tell the stories of really government officials at all levels finding solutions to the most vexing social problems like homelessness. And when these stories run, they're among the most read stories in the news report. So, you know, there is interest.
 
 **Max Stier**
 
