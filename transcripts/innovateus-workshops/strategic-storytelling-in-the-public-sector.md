@@ -165,7 +165,7 @@ Automatic transcript of the recording: names and terms can be misheard, and the 
 
 **Unknown speaker**
 
-[10:06](https://youtu.be/Fg0oh-YKGh8?t=606) I was going to introduce her as the former managing and executive editor at The New York Times and a distinguished professor of the practice for the Berne Center. And first of all, who is the co-curator of this series? Aha. All right.
+[10:06](https://youtu.be/Fg0oh-YKGh8?t=606) I was going to introduce her as the former managing and executive editor at The New York Times and a distinguished professor of the practice for the Burnes Center. And first of all, who is the co-curator of this series? Aha. All right.
 
 **Eileen Twiggs**
 
@@ -513,7 +513,7 @@ Automatic transcript of the recording: names and terms can be misheard, and the 
 
 **Eileen Twiggs**
 
-[17:37](https://youtu.be/Fg0oh-YKGh8?t=1057) This is something that Northeastern is doing through the Berne Center for Social Change, which. Oh, fantastic. I work half time. So, no, this isn't just a class, but it's a program that these state and local officials have signed up for to help them learn sort of how reporters.
+[17:37](https://youtu.be/Fg0oh-YKGh8?t=1057) This is something that Northeastern is doing through the Burnes Center for Social Change, which. Oh, fantastic. I work half time. So, no, this isn't just a class, but it's a program that these state and local officials have signed up for to help them learn sort of how reporters.
 
 **Michael Kimmelman**
 
@@ -837,11 +837,11 @@ Automatic transcript of the recording: names and terms can be misheard, and the 
 
 **Eileen Twiggs**
 
-[25:41](https://youtu.be/Fg0oh-YKGh8?t=1541) Welcome everyone. All right. My name is Eileen twigs and I have recently joined the innovate us Good afternoon. team. I'm super excited. To welcome you today to the fourth session in our amplify series for mastering public communication in the AIH. This series is offered in partnership with the burn center for social change and Northeastern university. Before I turn the session over to our co-curator and moderator for today, Jill Abramson, I want to go over a few house keeping details. So first I'm going to go ahead and launch a poll. A little pre-workshop poll for you. And as we're going over housekeeping rules, I want you to go ahead and fill out that poll for me.
+[25:41](https://youtu.be/Fg0oh-YKGh8?t=1541) Welcome everyone. All right. My name is Eileen twigs and I have recently joined the innovate us Good afternoon. team. I'm super excited. To welcome you today to the fourth session in our amplify series for mastering public communication in the AIH. This series is offered in partnership with the Burnes center for social change and Northeastern university. Before I turn the session over to our co-curator and moderator for today, Jill Abramson, I want to go over a few house keeping details. So first I'm going to go ahead and launch a poll. A little pre-workshop poll for you. And as we're going over housekeeping rules, I want you to go ahead and fill out that poll for me.
 
 [26:45](https://youtu.be/Fg0oh-YKGh8?t=1605) Now, a couple of notes. First thing I want you to know is that the attendance certificate that you receive today will reflect the name that you've entered with. So if you want a different name on your attendance certificate, please go ahead and rename yourself. Now, you can also jump on into the chat. As I see some of you are already doing and introduce yourself, let us know where you're joining us from today's session is going to be for 60 minutes. The first 35 to 40 of which will be a conversation between Jill Abramson and Michael Kimmelman. And then we will have about 15 to 20 minutes for Q and a towards the end. We will be recording. The conversation portion of today's program, but not the Q and a speaking of the Q and a please use the Q and a button at the bottom of your screen to post questions for the presenter.
 
-[27:49](https://youtu.be/Fg0oh-YKGh8?t=1669) So I will go ahead and moderate that session, that portion of the session when we get there, but continue to use the chat for conversation. But if you have a question that you want to pose, please put it into the Q and a, if you need it or would like it, you can turn on closed captions, which is available at the bottom of your screen where the little CC And we are going to go ahead and then turn it over to Jill. symbol is. So Jill Abramson is our co-curator of the Amplify She is the former managing and executive editor at the New York times and series. also a distinguished professor of the practice and senior fellow at the burn leading our initiative on investigative solutions for journalism. center, We'll go ahead and post and Jill's going to introduce Michael. So with no further ado, I will turn it over to you, Jill.
+[27:49](https://youtu.be/Fg0oh-YKGh8?t=1669) So I will go ahead and moderate that session, that portion of the session when we get there, but continue to use the chat for conversation. But if you have a question that you want to pose, please put it into the Q and a, if you need it or would like it, you can turn on closed captions, which is available at the bottom of your screen where the little CC And we are going to go ahead and then turn it over to Jill. symbol is. So Jill Abramson is our co-curator of the Amplify She is the former managing and executive editor at the New York times and series. also a distinguished professor of the practice and senior fellow at the Burnes leading our initiative on investigative solutions for journalism. Center, We'll go ahead and post and Jill's going to introduce Michael. So with no further ado, I will turn it over to you, Jill.
 
 **Jill Abramson**
 
@@ -891,7 +891,7 @@ Automatic transcript of the recording: names and terms can be misheard, and the 
 
 **Jill Abramson**
 
-[41:43](https://youtu.be/Fg0oh-YKGh8?t=2503) A project that we did at the Burns Center is of that ilk, in that sort of the conventional wisdom is that there's, especially in a state like Massachusetts, where we work, there are so many different state benefits. You know, all these programs and, like, people are, who don't really need them, are, you know, larding up on them. And, you know, what... We had a group of students at Northeastern who were building AI mechanisms and systems that would help various state agencies be more efficient, do their work better. And what all of them quickly found, no matter what agency they were helping, the students found that the problem was the opposite.
+[41:43](https://youtu.be/Fg0oh-YKGh8?t=2503) A project that we did at the Burnes Center is of that ilk, in that sort of the conventional wisdom is that there's, especially in a state like Massachusetts, where we work, there are so many different state benefits. You know, all these programs and, like, people are, who don't really need them, are, you know, larding up on them. And, you know, what... We had a group of students at Northeastern who were building AI mechanisms and systems that would help various state agencies be more efficient, do their work better. And what all of them quickly found, no matter what agency they were helping, the students found that the problem was the opposite.
 
 [42:46](https://youtu.be/Fg0oh-YKGh8?t=2566) The opposite was there were a lot of programs, but people didn't know how to sign up for them or whether they were qualified. And so they concocted all of these wonderful apps that, you know, allowed the agencies to better communicate and get the information they needed out to show that, you know, it wasn't an octopus of complexity, but something they were... that people were qualified for and could sign up for.
 
