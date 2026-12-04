@@ -1,7 +1,8 @@
 # InnovateUS: news, research and resources
 
-58 entries, newest first. One entry per line: date · title and link · type or author · teaser.
+59 entries, newest first. One entry per line: date · title and link · type or author · teaser.
 
+- 2026-12-04 · [City of Cambridge To Provide AI Training for Employees Through InnovateUS Partnership](https://innovate-us.org/comms/cambridgema) · News · City of Cambridge · The City of Cambridge announced today that it has partnered with InnovateUS to provide free training on artificial intelligence (AI) to City employees.
 - 2026-10-22 · [Ohio Becomes First State to Offer Continuing Legal Education Credit for InnovateUS AI Training](https://innovate-us.org/comms/Ohio-state-cle-announcement) · News · Ohio Department of Administrative Services partners with InnovateUS to equip public sector legal professionals with responsible AI skills COLUMBUS, Ohio — InnovateUS today announced that Ohio is the first state in the nation to make InnovateUS training eligible for Continuing Legal Education (CLE)…
 - 2026-10-20 · [Mississippi Announces Partnership with InnovateUS to Bring Responsible AI Training to State Employees](https://innovate-us.org/comms/mississippi-state) · News · Jackson, MS - The State of Mississippi, through the Mississippi Department of Information Technology Services (ITS) , is partnering with InnovateUS to bring free, practical artificial intelligence training opportunities for state employees.
 - 2026-09-16 · [City of Sacramento Partners with InnovateUS to Bring Free AI Training to All City Employees](https://innovate-us.org/comms/city-of-sacramento) · News · Partnership provides every city employee access to self-paced courses, live workshops, and multi-session series on responsible AI use in public service InnovateUS and the City of Sacramento have announced a partnership to make free AI training available to all city employees.
