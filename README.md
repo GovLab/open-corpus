@@ -1,17 +1,23 @@
-# GovLab Open Corpus skill
+# GovLab Open Corpus
 
-A skill for AI assistants that answers questions about AI, democracy, public-sector innovation, data and collective intelligence from what The GovLab, Reboot Democracy (rebootdemocracy.ai) and InnovateUS (innovate-us.org) have published, and cites the original pages.
+What The GovLab, Reboot Democracy (rebootdemocracy.ai) and InnovateUS (innovate-us.org) have published on AI, democracy, public-sector innovation, data and collective intelligence, prepared for AI assistants. This repository holds:
 
-**Download:** [govlab-open-corpus.zip](https://github.com/GovLab/open-corpus/raw/main/govlab-open-corpus.zip)
+- a **skill** that answers questions from this work and cites the original pages;
+- the **lists** the skill reads (`govlab-open-corpus/references/`): every article, workshop, course, case study and publication on one line, with its link and a short teaser;
+- the **transcripts** of the recorded InnovateUS workshops (`transcripts/innovateus-workshops/`).
 
-## Add it to your assistant
+**Download the skill:** [govlab-open-corpus.zip](https://github.com/GovLab/open-corpus/raw/main/govlab-open-corpus.zip)
 
-- **Claude** (all plans): turn on *Code execution and file creation* under Settings → Capabilities, then upload the zip under Customize → Skills.
-- **ChatGPT** (Business, Enterprise, Edu): Skills → Create → Upload from your computer. On Plus or Pro, create a GPT instead: paste `SKILL.md` into its instructions and add the files in `references/` as knowledge.
-- **Gemini** (Skills are rolling out from October 13, 2026): create a skill from `SKILL.md` and add the files in `references/`.
-- **GitHub Copilot** (coding agent, CLI, VS Code agent mode): copy the `govlab-open-corpus` folder into `.github/skills/` in a repository or into `~/.copilot/skills/`.
+## Add the skill to your assistant
 
-## What it knows
+- **Claude** (all plans): turn on *Code execution and file creation* (*Create and edit files* in the newer settings) under Settings → Capabilities, then upload the zip under Customize → Skills. [Claude's guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+- **ChatGPT** (Business, Enterprise, Edu): Plugins → Skills → Add → Upload from your computer; a workspace admin may have to allow skill uploads. On Plus or Pro, create a project instead: paste `SKILL.md` into its instructions and upload the files in `references/`. [ChatGPT's guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+- **Gemini** (web app): Customize → Skills → Create → Upload, then choose the unzipped `govlab-open-corpus` folder. [Gemini's guide](https://support.google.com/gemini/answer/17094296)
+- **GitHub Copilot** (cloud agent, CLI, agent mode in VS Code and other IDEs): copy the `govlab-open-corpus` folder into `.github/skills/` in a repository, or into `~/.copilot/skills/` on your own machine. [Copilot's guide](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills)
+
+These products change their menus; when a step no longer matches, the linked guide is the current one.
+
+## The lists
 
 | Source | Entries | Dates | File |
 |---|---:|---|---|
@@ -31,4 +37,14 @@ A skill for AI assistants that answers questions about AI, democracy, public-sec
 | GovLab blog posts, 2012 to 2014 | 519 | 2012-09 – 2014-12 | [govlab-blog-2012-2014.md](govlab-open-corpus/references/govlab-blog-2012-2014.md) |
 | Start here key works, glossary and who's who | 57 |  | [start-here.md](govlab-open-corpus/references/start-here.md) |
 
-Every entry links to its page and carries a short teaser, usually the one shown on that page. Reboot Democracy and InnovateUS entries update automatically, within the hour, when new articles, workshops and courses are published.
+Every entry links to its page and carries a short teaser, usually the one shown on that page.
+
+## Workshop transcripts
+
+[transcripts/innovateus-workshops/](transcripts/innovateus-workshops) holds the transcripts of 318 recorded InnovateUS workshops, one file per workshop: its details and description, then what was said, each paragraph with its speaker and a link to that moment of the recording. [transcripts/README.md](transcripts/README.md) explains the format and how to search them.
+
+## How it stays current
+
+Reboot Democracy and InnovateUS entries update automatically, within the hour, when articles, workshops and courses are published or changed; a workshop's transcript is added within the hour once its recording has one. The GovLab lists are checked every day. This page and the zip are rebuilt with every change.
+
+Licences: see [LICENSE](LICENSE).
