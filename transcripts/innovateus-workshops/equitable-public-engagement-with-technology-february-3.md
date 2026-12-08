@@ -27,7 +27,7 @@ Join us to hear from Alexis Bonnell, former head of innovation at USAID, to unde
 ## Speakers
 
 - **Alexis Bonnell**, Former Head of Innovation, USAID
-- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Change and the GovLab
+- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Social Change and the GovLab
 
 Recording: https://www.youtube.com/watch?v=1XtvpCB8YxE
 
