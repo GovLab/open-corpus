@@ -28,7 +28,7 @@ Experience how AI can support structured public deliberation, from digital town 
 
 ## Speakers
 
-- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Change and the GovLab
+- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Social Change and the GovLab
 - **Audrey Tang**, Cyber Ambassador and former Minister of Digital Affairs, Taiwan
 - **Danielle Allen**, Director of the Allen Lab for Democracy Renovation, Harvard Kennedy School
 
