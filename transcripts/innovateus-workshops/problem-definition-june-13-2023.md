@@ -25,7 +25,7 @@ Join us to hear from Beth Noveck, chief innovation officer for the State of New 
 
 ## Speakers
 
-- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Change and the GovLab
+- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Social Change and the GovLab
 
 Recording: https://www.youtube.com/watch?v=afHS4rSal8g
 
