@@ -27,7 +27,7 @@ Learn a practical framework for structuring inclusive, AI-supported public engag
 
 ## Speakers
 
-- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Change and the GovLab
+- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Social Change and the GovLab
 - **Dane Gambrell**, Research Fellow, The GovLab
 
 Part of the series [Reboot Democracy: Designing Democratic Engagement for the AI Era](https://innovate-us.org/workshop-series/democratic-engagement).
