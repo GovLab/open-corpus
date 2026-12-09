@@ -37,7 +37,7 @@ Governments are adopting AI through enterprise licenses, pilots, embedded featur
 
 ## Moderators
 
-- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Change and the GovLab
+- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Social Change and the GovLab
 
 Part of the series [Democratic and Public AI: Practical Strategies for Buying, Building, and Governing AI](https://innovate-us.org/workshop-series/public-ai-buying-and-building-for-civic-use).
 
