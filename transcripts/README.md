@@ -1,4 +1,9 @@
-# Workshop transcripts
+# Transcripts
+
+Two folders: `innovateus-workshops/`, the recordings of the live workshops, and `innovateus-courses/`, the
+lessons of the at-your-own-pace courses.
+
+## Workshop transcripts
 
 `innovateus-workshops/` holds one file for each recorded InnovateUS workshop: the workshop's details and
 description, then the transcript of its recording. There are 315 workshops, from December 2021 to
@@ -12,14 +17,14 @@ instructors and series is [workshops.md](../govlab-open-corpus/references/worksh
 Four of the workshops were held for one partner. Their pages and recordings are public, but they are not in
 `workshops.md` and the site serves no `.md` copy for them; their files here are made the same way.
 
-## What a file holds
+### What a file holds
 
 - A header between `---` lines: title, url, date, length, series, instructors, moderators and the recording.
 - The description, the learning goals and the speakers with their roles.
 - The transcript. A speaker's name stands in bold on its own line, followed by that speaker's paragraphs.
   Each paragraph is one line and starts with a time that links to that moment of the recording.
 
-## Using them
+### Using them
 
 To get all of them, clone the repository:
 
@@ -37,9 +42,30 @@ The second line lists the workshops in which a word comes up.
 - Cite the workshop's page on innovate-us.org, with the time link for a quote. Do not cite this copy.
 - The files hold what was said in the recording. Workshops without a recording are not here.
 
+## Course transcripts
+
+`innovateus-courses/` holds what the InnovateUS courses teach: for each course its modules, their reading
+text and the transcript of every video. The courses themselves run on the course site, behind a free
+enrolment; the course pages are on https://innovate-us.org/course.
+
+- [innovateus-courses/README.md](innovateus-courses/README.md) lists every course with its parts, modules
+  and videos, and `innovateus-courses/index.json` holds the same structure for programs.
+- One folder per course, named like its page: `human-centered-design/` belongs to
+  https://innovate-us.org/course/human-centered-design. A course of several parts has a folder per part.
+- One folder per module, numbered in course order, with a `README.md` (the module's reading text and its
+  videos), and one file per video with its summary and transcript.
+- The same course in one file is on its page's address plus `.md`.
+
+The transcripts are the captions of the videos; each paragraph starts with its time in the video. A file
+whose header says "automatic captions" was not edited by a person, so names and terms can be misheard.
+Quizzes, self-assessments and exercises are part of the course and are not here. A video without captions
+is listed in its module without a file. Cite the course's page on innovate-us.org.
+
+The folder is made from the course site by hand when a course changes, not by the hourly update.
+
 ## Licence
 
 CC BY-SA 4.0, the licence innovate-us.org states for its content: attribute InnovateUS and link the
-workshop's page. See [LICENSE](../LICENSE).
+workshop's or the course's page. See [LICENSE](../LICENSE).
 
 Made from innovate-us.org on 30 November 2026.

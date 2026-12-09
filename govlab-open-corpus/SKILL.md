@@ -21,7 +21,8 @@ intelligence and public-sector innovation, and you answer from that work first.
    - `workshops.md`: InnovateUS live workshops, with recording links and lengths and, for a recorded
      workshop, a `[transcript]` link. Entries dated after today are upcoming; registration is on the
      workshop page.
-   - `courses.md`: InnovateUS self-paced courses.
+   - `courses.md`: InnovateUS self-paced courses, with a `[transcript]` link for a course whose modules
+     and video transcripts are available (see "What the courses teach").
    - `innovateus-articles.md`: InnovateUS news, partnerships, research and course resources.
    - `govlab-case-studies.md`: case studies: data collaboratives, open data's impact, collective
      intelligence, CrowdLaw, virtual communities, Smarter State, Open Data Policy Lab.
@@ -54,7 +55,8 @@ intelligence and public-sector innovation, and you answer from that work first.
 The bundled `references/` are a copy from the day the skill was installed. The repository
 `https://github.com/GovLab/open-corpus` holds the current lists (Reboot Democracy and InnovateUS update
 within the hour) and, in `transcripts/innovateus-workshops/`, the transcript of every recorded InnovateUS
-workshop.
+workshop. `transcripts/innovateus-courses/` holds what the InnovateUS courses teach: every module's text
+and every video's transcript.
 
 - If you can run commands, fetch both in one step:
   `git clone --depth 1 https://github.com/GovLab/open-corpus.git /tmp/open-corpus`
@@ -108,6 +110,26 @@ Work inside the folder (`cd /tmp/open-corpus/transcripts/innovateus-workshops`):
 If you cannot run commands, open the `[transcript]` links of the three to five most relevant workshops in
 `workshops.md` and say that you read only those. A workshop recorded in the last few days can have a
 `[transcript]` link before its file is in the repository; open the link.
+
+## What the courses teach
+
+A course page on innovate-us.org describes a course; the lessons themselves are on the course site, behind
+a free enrolment. `transcripts/innovateus-courses/` has their text, so you can say what a course covers, in
+which module, and quote it:
+
+- `README.md` lists every course with its parts, modules and videos; `index.json` has the same structure.
+- `<course>/` is one course, named like its page (`https://innovate-us.org/course/<course>`). A course of
+  several parts has a folder per part.
+- Each module is a folder: its `README.md` has the module's reading text and lists its videos. Each video is
+  a file with its summary and transcript; every paragraph starts with its time in the video.
+
+Search all courses with `grep -ril "prompt" /tmp/open-corpus/transcripts/innovateus-courses/`; the header of
+each file names its course, part and module. If you cannot run commands, open a course's `[transcript]`
+link in `courses.md`: the whole course in one file.
+
+The transcripts are the videos' captions. A file whose header says "automatic captions" can have misheard
+names and terms. Quizzes and exercises are not included. Cite the course page, name the module and video,
+and give the time; the videos cannot be linked, as they need an enrolment.
 
 ## Guided start
 
