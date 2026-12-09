@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "4:05"
 transcript: "captions of the video"
+summary: "This video lists the traditional tools governments use on public problems: delivering services, direct spending through grants and contracts, regulation, and taxes such as a cigarette tax."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 5.1 Traditional Tools for Public Problem Solving
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [5. Expanding Your Solutions Toolkit](README.md) · video 1 of 2 · 4:05
+
+AI summary: This video lists the traditional tools governments use on public problems: delivering services, direct spending through grants and contracts, regulation, and taxes such as a cigarette tax.
 
 ## Transcript
 

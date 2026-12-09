@@ -9,6 +9,8 @@ url: "https://innovate-us.org/course/responsible-ai-for-public-sector-legal-prof
 enrol: "https://course.innovate-us.org/course/view.php?id=45"
 length: "14:18"
 transcript: "captions of the video"
+summary: "This video walks through developing an AI acceptable use policy for a government legal office in three stages (groundwork, core components, implementation and evaluation), with examples from Boston, New Jersey, and California."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -16,6 +18,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Module 5: Writing your own AI governance and use policy (optional)
 
 Course: [Responsible AI for Public Sector Legal Professionals](../../README.md) · [Part 2: Designing AI Policy, Projects, and Societal Impact](../README.md) · Module: [Module 5: Writing your own AI governance and use policy (optional)](README.md) · video 1 of 1 · 14:18
+
+AI summary: This video walks through developing an AI acceptable use policy for a government legal office in three stages (groundwork, core components, implementation and evaluation), with examples from Boston, New Jersey, and California.
 
 ## Transcript
 

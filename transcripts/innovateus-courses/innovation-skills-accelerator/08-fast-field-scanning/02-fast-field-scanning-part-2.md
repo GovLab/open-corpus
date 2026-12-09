@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "8:14"
 transcript: "captions of the video"
+summary: "This video outlines how to judge whether a solution worked, using systematic reviews and evidence clearinghouses, and whether it will transfer, contrasting Tennessee's class size experiment with California's failed replication."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 8.2: Fast Field Scanning Part 2
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [8. Fast Field Scanning](README.md) · video 2 of 2 · 8:14
+
+AI summary: This video outlines how to judge whether a solution worked, using systematic reviews and evidence clearinghouses, and whether it will transfer, contrasting Tennessee's class size experiment with California's failed replication.
 
 ## Transcript
 

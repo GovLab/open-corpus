@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/human-centered-design"
 enrol: "https://course.innovate-us.org/course/view.php?id=32"
 length: "5:52"
 transcript: "captions of the video"
+summary: "This video teaches how to craft How Might We questions, with tips such as avoiding embedded solutions and five IDEO framings applied to remote employees who miss spontaneous contact with colleagues."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 3.3: How Might We Questions
 
 Course: [Human-Centered Design](../README.md) · Module: [3. Define](README.md) · video 3 of 4 · 5:52
+
+AI summary: This video teaches how to craft How Might We questions, with tips such as avoiding embedded solutions and five IDEO framings applied to remote employees who miss spontaneous contact with colleagues.
 
 ## Transcript
 

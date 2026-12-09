@@ -9,6 +9,8 @@ url: "https://innovate-us.org/course/responsible-ai-for-public-organizations"
 enrol: "https://course.innovate-us.org/course/view.php?id=41"
 length: "5:41"
 transcript: "captions of the video"
+summary: "This video explores the criteria for evaluating and selecting AI projects, including data control and quality, resource allocation, stakeholder buy-in, ethical considerations, and complexity vs. value."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

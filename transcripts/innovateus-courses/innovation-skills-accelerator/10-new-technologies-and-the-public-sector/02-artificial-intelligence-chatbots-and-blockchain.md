@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "7:45"
 transcript: "captions of the video"
+summary: "This video looks at government chatbots such as San Jose's 311 app, the promise and risks of ChatGPT, and blockchain uses including mobile voting and smart contracts that pay coffee farmers."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 10.2: Artificial Intelligence, Chatbots and Blockchain
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [10. New Technologies and the Public Sector](README.md) · video 2 of 2 · 7:45
+
+AI summary: This video looks at government chatbots such as San Jose's 311 app, the promise and risks of ChatGPT, and blockchain uses including mobile voting and smart contracts that pay coffee farmers.
 
 ## Transcript
 
@@ -36,7 +40,7 @@ Course: [The Innovation Skills Accelerator.](../README.md) · Module: [10. New T
 
 [7:29] still under discussion we hope that this brief primer will help you in understanding some of the discussions about digital platforms that will creep up in subsequent modules and that open a window onto some of the exciting new solutions to public problems in the future
 
-Previous: [Video 10.1: Big Data and Artificial Intelligence](01-big-data-and-artificial-intelligence.md)
+Previous: [Video 10.1: Big Data and Artificial Intelligence](01-big-data-and-artificial-intelligence.md) · Next: [Video 11.1 Reasons to Partner](../11-powerful-partnerships/01-reasons-to-partner.md)
 
 * * *
 

@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/human-centered-design"
 enrol: "https://course.innovate-us.org/course/view.php?id=32"
 length: "5:30"
 transcript: "captions of the video"
+summary: "This video shows how to plan and learn from prototype tests, using recruitment messages for home child care providers and a paper-frame mock video in Detroit, and the PACE acronym: protect, amplify, change, eliminate."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 5.2: Testing
 
 Course: [Human-Centered Design](../README.md) · Module: [5. Prototype and Test](README.md) · video 2 of 2 · 5:30
+
+AI summary: This video shows how to plan and learn from prototype tests, using recruitment messages for home child care providers and a paper-frame mock video in Detroit, and the PACE acronym: protect, amplify, change, eliminate.
 
 ## Transcript
 

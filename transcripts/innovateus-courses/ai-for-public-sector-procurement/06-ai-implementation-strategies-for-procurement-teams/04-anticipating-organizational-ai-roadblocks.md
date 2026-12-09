@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/ai-for-public-sector-procurement"
 enrol: "https://course.innovate-us.org/course/view.php?id=49"
 length: "3:35"
 transcript: "captions of the video"
+summary: "This video identifies four organizational barriers to AI adoption (unclear governance, limited time and capacity, cultural risk aversion, and lack of readiness) and suggests ways to address each before a pilot."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Anticipating Organizational AI Roadblocks
 
 Course: [AI For Public Sector Procurement](../README.md) · Module: [6. AI Implementation Strategies for Procurement Teams](README.md) · video 4 of 4 · 3:35
+
+AI summary: This video identifies four organizational barriers to AI adoption (unclear governance, limited time and capacity, cultural risk aversion, and lack of readiness) and suggests ways to address each before a pilot.
 
 ## Transcript
 

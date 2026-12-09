@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/human-centered-design"
 enrol: "https://course.innovate-us.org/course/view.php?id=32"
 length: "1:40"
 transcript: "captions of the video"
+summary: "This video previews the Define module, in which customer research is used to refine a draft problem statement through data synthesis, How Might We questions, and personas."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 3.1: Define
 
 Course: [Human-Centered Design](../README.md) · Module: [3. Define](README.md) · video 1 of 4 · 1:40
+
+AI summary: This video previews the Define module, in which customer research is used to refine a draft problem statement through data synthesis, How Might We questions, and personas.
 
 ## Transcript
 

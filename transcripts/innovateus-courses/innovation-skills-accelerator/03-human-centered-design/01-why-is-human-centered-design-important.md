@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "7:54"
 transcript: "captions of the video"
+summary: "This video defines human-centered design and traces its origins, then illustrates it with Code for America's redesign of California's online food stamp application and Austin's advisory council of unhoused residents."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 3.1: Why is Human Centered Design Important?
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [3. Human Centered Design](README.md) · video 1 of 3 · 7:54
+
+AI summary: This video defines human-centered design and traces its origins, then illustrates it with Code for America's redesign of California's online food stamp application and Austin's advisory council of unhoused residents.
 
 ## Transcript
 

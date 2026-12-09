@@ -46,7 +46,7 @@ The course is free and at your own pace. Each part is a course of its own on the
 
 ## Contents
 
-The transcripts are the captions of the course videos, joined into paragraphs; each paragraph opens with its time in the video. Captions can have errors in names and terms. The videos, the exercises, the self-assessments and the certificate are in the course itself. Each module is a folder with its reading text; each video is a file with its transcript. The whole course in one file: https://innovate-us.org/course/responsible-ai-for-public-professionals.md
+The transcripts are the captions of the course videos, joined into paragraphs; each paragraph opens with its time in the video. Captions can have errors in names and terms. The videos, the exercises, the self-assessments and the certificate are in the course itself. A sentence marked "AI summary" was written by an AI model from the video's transcript, where the course itself does not describe the video; it is not the course's wording. Each module is a folder with its reading text; each video is a file with its transcript. The whole course in one file: https://innovate-us.org/course/responsible-ai-for-public-professionals.md
 
 - [Part 1: Using GenAI in Government](part-1-using-genai-in-government/README.md) (35 minutes)
     - [Module 1: Course Overview](part-1-using-genai-in-government/01-course-overview/README.md): This module introduces the course and highlights the transformative potential of Generative AI (GenAI) in the public sector.
@@ -78,7 +78,7 @@ The transcripts are the captions of the course videos, joined into paragraphs; e
         - [Video 2.2 | Deep Fakes, Astroturfing & Private Ownership](part-2-understanding-risks-and-building-resilience/02-societal-challenges/02-deep-fakes-astroturfing-and-private-ownership.md) (5:17): Deep fakes, astroturfing, and private ownership of GenAI models are discussed.
         - [Video 2.3 | Public Trust and the Future of AI](part-2-understanding-risks-and-building-resilience/02-societal-challenges/03-public-trust-and-the-future-of-ai.md) (5:12): Public trust, responsible AI principles, and the future of the technology are discussed.
     - [Course Conclusion](part-2-understanding-risks-and-building-resilience/03-course-conclusion/README.md): The final module summarizes the key learning points of the course, mitigating AI risks and navigating societal challenges.
-        - [Course Conclusion](part-2-understanding-risks-and-building-resilience/03-course-conclusion/01-course-conclusion.md) (2:34)
+        - [Course Conclusion](part-2-understanding-risks-and-building-resilience/03-course-conclusion/01-course-conclusion.md) (2:34): This video summarizes the course, from GenAI basics, ten application areas, and prompt engineering to managing data privacy, hallucination, and bias risks and societal issues such as deepfakes, and suggests further courses. (AI summary)
 
 * * *
 

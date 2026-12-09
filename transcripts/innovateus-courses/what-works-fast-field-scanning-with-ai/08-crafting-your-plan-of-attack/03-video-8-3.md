@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai"
 enrol: "https://course.innovate-us.org/course/view.php?id=33"
 length: "2:33"
 transcript: "automatic captions of the video"
+summary: "This video recaps the course's skills: formulating a question from a problem definition, finding solutions in documents and from people, evaluating evidence, checking support factors, and planning the scan."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 8.3
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · Module: [8. Crafting your plan of attack](README.md) · video 3 of 3 · 2:33
+
+AI summary: This video recaps the course's skills: formulating a question from a problem definition, finding solutions in documents and from people, evaluating evidence, checking support factors, and planning the scan.
 
 ## Automatic transcript
 

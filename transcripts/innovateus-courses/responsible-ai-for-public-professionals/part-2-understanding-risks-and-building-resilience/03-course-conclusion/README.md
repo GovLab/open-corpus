@@ -20,7 +20,7 @@ The final module summarizes the key learning points of the course, mitigating AI
 
 ## Videos
 
-1. [Course Conclusion](01-course-conclusion.md) (2:34)
+1. [Course Conclusion](01-course-conclusion.md) (2:34): This video summarizes the course, from GenAI basics, ten application areas, and prompt engineering to managing data privacy, hallucination, and bias risks and societal issues such as deepfakes, and suggests further courses. (AI summary)
 
 * * *
 

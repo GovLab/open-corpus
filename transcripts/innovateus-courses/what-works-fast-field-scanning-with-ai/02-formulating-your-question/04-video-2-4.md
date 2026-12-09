@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai"
 enrol: "https://course.innovate-us.org/course/view.php?id=33"
 length: "5:46"
 transcript: "automatic captions of the video"
+summary: "This video demonstrates prompting ChatGPT to list root causes of low literacy among K-4 students in California and to draft a search prompt, and lists features of effective prompts such as clarity and context."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 2.4
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · Module: [2. Formulating your question](README.md) · video 4 of 4 · 5:46
+
+AI summary: This video demonstrates prompting ChatGPT to list root causes of low literacy among K-4 students in California and to draft a search prompt, and lists features of effective prompts such as clarity and context.
 
 ## Automatic transcript
 

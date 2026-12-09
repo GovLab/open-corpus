@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai"
 enrol: "https://course.innovate-us.org/course/view.php?id=33"
 length: "6:37"
 transcript: "automatic captions of the video"
+summary: "This video outlines whom to consult about solutions: government peers, practitioner networks and communities of practice, and academics found through Google Scholar, ScienceDirect and the Scholars Strategy Network."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 4.2
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · Module: [4. Finding solutions from people](README.md) · video 2 of 4 · 6:37
+
+AI summary: This video outlines whom to consult about solutions: government peers, practitioner networks and communities of practice, and academics found through Google Scholar, ScienceDirect and the Scholars Strategy Network.
 
 ## Automatic transcript
 

@@ -3,6 +3,9 @@
 Two folders: `innovateus-workshops/`, the recordings of the live workshops, and `innovateus-courses/`, the
 lessons of the at-your-own-pace courses.
 
+For programs, [index.json](../index.json) at the root of the repository says what all of it holds, and each
+of the two folders has its own `index.json`.
+
 ## Workshop transcripts
 
 `innovateus-workshops/` holds one file for each recorded InnovateUS workshop: the workshop's details and
@@ -13,6 +16,7 @@ Each file is the workshop's page as Markdown, in the format innovate-us.org serv
 plus `.md`. The file `how-governments-are-buying-ai-now.md` belongs to
 https://innovate-us.org/how-governments-are-buying-ai-now. The list of workshops with their dates,
 instructors and series is [workshops.md](../govlab-open-corpus/references/workshops.md).
+`innovateus-workshops/index.json` lists every file with its page, title, date and recording.
 
 Four of the workshops were held for one partner. Their pages and recordings are public, but they are not in
 `workshops.md` and the site serves no `.md` copy for them; their files here are made the same way.
@@ -58,9 +62,15 @@ enrolment; the course pages are on https://innovate-us.org/course.
 - The same course in one file is on its page's address plus `.md`.
 
 The transcripts are the captions of the videos; each paragraph starts with its time in the video. A file
-whose header says "automatic captions" was not edited by a person, so names and terms can be misheard.
-Quizzes, self-assessments and exercises are part of the course and are not here. A video without captions
-is listed in its module without a file. Cite the course's page on innovate-us.org.
+whose header says "automatic captions" holds a transcript made by speech recognition that no person edited,
+so names and terms can be misheard. Quizzes, self-assessments and exercises are part of the course and are
+not here. A video that has no transcript yet is listed in its module without a file. Cite the course's page
+on innovate-us.org.
+
+Where the course does not describe a video, the line on what the video is about was written by an AI model
+from the transcript. It is marked "AI summary" wherever it appears; a video's header and `index.json` say
+whose words a summary is (`summary_by`: the course, or AI). Check it against the transcript before you rely
+on it, and do not quote it as the course's wording.
 
 The folder is made from the course site by hand when a course changes, not by the hourly update.
 

@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai"
 enrol: "https://course.innovate-us.org/course/view.php?id=33"
 length: "4:56"
 transcript: "automatic captions of the video"
+summary: "This video presents the logic model, or theory of change, as a way to make the case for a recommended solution, linking resources and activities to outputs, outcomes and impact, and shows how to fill in a worksheet."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 8.1
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · Module: [8. Crafting your plan of attack](README.md) · video 1 of 3 · 4:56
+
+AI summary: This video presents the logic model, or theory of change, as a way to make the case for a recommended solution, linking resources and activities to outputs, outcomes and impact, and shows how to fill in a worksheet.
 
 ## Automatic transcript
 

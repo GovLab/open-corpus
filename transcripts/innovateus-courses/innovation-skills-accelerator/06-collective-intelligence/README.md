@@ -19,8 +19,8 @@ Introduces how co-creation, collaboration, and crowdsourcing can be used to defi
 
 ## Videos
 
-1. [Video 6.1: Introduction to Collective Intelligence](01-introduction-to-collective-intelligence.md) (8:42)
-2. [Video 6.2: Collective Intelligence in Practice](02-collective-intelligence-in-practice.md) (7:07)
+1. [Video 6.1: Introduction to Collective Intelligence](01-introduction-to-collective-intelligence.md) (8:42): This video distinguishes three kinds of collective intelligence: crowdsourcing, as in Napoleon's food preservation prize, collaboration on Helsinki's carbon neutrality plan, and co-creation in Athens and Lakewood, Colorado. (AI summary)
+2. [Video 6.2: Collective Intelligence in Practice](02-collective-intelligence-in-practice.md) (7:07): This video presents two free open source engagement tools, All Our Ideas and Your Priorities, as used in New Jersey and Oakland, and pitfalls such as ignored input and unequal participation on Madrid's platform. (AI summary)
 
 * * *
 

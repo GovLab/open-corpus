@@ -9,6 +9,8 @@ url: "https://innovate-us.org/course/responsible-ai-for-public-organizations"
 enrol: "https://course.innovate-us.org/course/view.php?id=42"
 length: "6:25"
 transcript: "captions of the video"
+summary: "This video focuses on practical next steps for implementing AI risk management in an organization."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

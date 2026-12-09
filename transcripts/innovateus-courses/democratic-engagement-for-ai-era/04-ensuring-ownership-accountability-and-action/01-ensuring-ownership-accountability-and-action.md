@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/democratic-engagement-for-ai-era"
 enrol: "https://course.innovate-us.org/course/view.php?id=46"
 length: "5:17"
 transcript: "captions of the video"
+summary: "This video examines who should be accountable for designing, running, and acting on engagement processes."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "8:11"
 transcript: "captions of the video"
+summary: "This video explains why to map an innovation pathway before picking methods: setting goals, planning milestones back from the deadline, anticipating risks, and filling in the GovLab's 20-question problem solving canvas."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Innovation Pathways
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [1. Innovation Mindset](README.md) · video 1 of 2 · 8:11
+
+AI summary: This video explains why to map an innovation pathway before picking methods: setting goals, planning milestones back from the deadline, anticipating risks, and filling in the GovLab's 20-question problem solving canvas.
 
 ## Transcript
 

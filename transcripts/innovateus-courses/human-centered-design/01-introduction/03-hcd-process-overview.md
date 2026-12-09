@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/human-centered-design"
 enrol: "https://course.innovate-us.org/course/view.php?id=32"
 length: "5:11"
 transcript: "captions of the video"
+summary: "This video outlines the five phases of human-centered design (empathize, define, ideate, prototype, test) and the Double Diamond model of divergent and convergent thinking, and urges co-design with users throughout."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 1.3: HCD Process Overview
 
 Course: [Human-Centered Design](../README.md) · Module: [1. Introduction](README.md) · video 3 of 3 · 5:11
+
+AI summary: This video outlines the five phases of human-centered design (empathize, define, ideate, prototype, test) and the Double Diamond model of divergent and convergent thinking, and urges co-design with users throughout.
 
 ## Transcript
 

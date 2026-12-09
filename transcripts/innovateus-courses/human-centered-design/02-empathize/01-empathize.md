@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/human-centered-design"
 enrol: "https://course.innovate-us.org/course/view.php?id=32"
 length: "2:06"
 transcript: "captions of the video"
+summary: "This video opens the Empathize module by describing empathy as seeing a problem from the point of view of the customer, and asks learners to choose a workplace engagement and belonging problem to work on."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 2.1: Empathize
 
 Course: [Human-Centered Design](../README.md) · Module: [2. Empathize](README.md) · video 1 of 7 · 2:06
+
+AI summary: This video opens the Empathize module by describing empathy as seeing a problem from the point of view of the customer, and asks learners to choose a workplace engagement and belonging problem to work on.
 
 ## Transcript
 

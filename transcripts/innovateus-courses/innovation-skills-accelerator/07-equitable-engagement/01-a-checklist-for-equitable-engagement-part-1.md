@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "11:48"
 transcript: "captions of the video"
+summary: "This video begins a nine-question checklist for equitable engagement, covering a clear purpose, the right participants, outreach that reaches people offline, an accountable owner, and incentives or pay for participants."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 7.1: A Checklist for Equitable Engagement Part 1
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [7. Equitable Engagement](README.md) · video 1 of 2 · 11:48
+
+AI summary: This video begins a nine-question checklist for equitable engagement, covering a clear purpose, the right participants, outreach that reaches people offline, an accountable owner, and incentives or pay for participants.
 
 ## Transcript
 

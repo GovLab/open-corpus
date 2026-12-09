@@ -19,8 +19,8 @@ Provides an overview of the tools and methods available to government to address
 
 ## Videos
 
-1. [Video 5.1 Traditional Tools for Public Problem Solving](01-traditional-tools-for-public-problem-solving.md) (4:05)
-2. [Video 5.2 Expanding Your Solutions Toolkit](02-expanding-your-solutions-toolkit.md) (11:44)
+1. [Video 5.1 Traditional Tools for Public Problem Solving](01-traditional-tools-for-public-problem-solving.md) (4:05): This video lists the traditional tools governments use on public problems: delivering services, direct spending through grants and contracts, regulation, and taxes such as a cigarette tax. (AI summary)
+2. [Video 5.2 Expanding Your Solutions Toolkit](02-expanding-your-solutions-toolkit.md) (11:44): This video surveys newer solution types, including nudges, chatbots, open data, innovation fellowships and pull markets like the Orphan Drug Act, and details the three-phase Bridging the Word Gap prize challenge. (AI summary)
 
 * * *
 

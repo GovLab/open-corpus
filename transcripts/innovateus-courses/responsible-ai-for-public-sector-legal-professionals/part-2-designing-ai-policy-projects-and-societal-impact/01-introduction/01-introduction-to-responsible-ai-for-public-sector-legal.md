@@ -9,6 +9,8 @@ url: "https://innovate-us.org/course/responsible-ai-for-public-sector-legal-prof
 enrol: "https://course.innovate-us.org/course/view.php?id=45"
 length: "4:19"
 transcript: "captions of the video"
+summary: "This video introduces the second part of the curriculum, which broadens the focus from individual AI use to organizational, policy, and societal dimensions."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

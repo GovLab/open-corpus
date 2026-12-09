@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/ai-for-public-sector-procurement"
 enrol: "https://course.innovate-us.org/course/view.php?id=49"
 length: "2:23"
 transcript: "captions of the video"
+summary: "This video describes three ways AI can improve procurement: synthesizing large volumes of documents, automating structured tasks such as invoice matching, and turning spend data into insights for decisions."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Why AI Matters in Procurement
 
 Course: [AI For Public Sector Procurement](../README.md) · Module: [2. Understanding AI's Potential for Public Procurement](README.md) · video 2 of 3 · 2:23
+
+AI summary: This video describes three ways AI can improve procurement: synthesizing large volumes of documents, automating structured tasks such as invoice matching, and turning spend data into insights for decisions.
 
 ## Transcript
 

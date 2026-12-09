@@ -19,8 +19,8 @@ Getting others involved in the process of evaluating what works can help to ensu
 
 ## Videos
 
-1. [Video 6.1](01-video-6-1.md) (8:31)
-2. [Video 6.2](02-video-6-2.md) (3:04)
+1. [Video 6.1](01-video-6-1.md) (8:31): This video details methods for evaluating solutions with the people affected: interviews, surveys such as New Jersey's emoticon pulse check, and service blueprinting, plus citizen juries and crowdsourced evidence. (AI summary)
+2. [Video 6.2](02-video-6-2.md) (3:04): This video discusses AI tools for public listening, chiefly a UK government consultation analyzer that finds themes in written responses, and recaps the module's methods of interviewing, surveying and service blueprinting. (AI summary)
 
 * * *
 

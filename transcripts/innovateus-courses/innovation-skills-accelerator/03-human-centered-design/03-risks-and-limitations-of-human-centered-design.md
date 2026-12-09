@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "11:12"
 transcript: "captions of the video"
+summary: "This video reviews limits of human-centered design: overreliance on empathy, impact that is hard to measure, as with California food stamp enrollment, unheard marginalized groups, missing follow-up, and unmet expectations."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 3.3: Risks and Limitations of Human Centered Design
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [3. Human Centered Design](README.md) · video 3 of 3 · 11:12
+
+AI summary: This video reviews limits of human-centered design: overreliance on empathy, impact that is hard to measure, as with California food stamp enrollment, unheard marginalized groups, missing follow-up, and unmet expectations.
 
 ## Transcript
 

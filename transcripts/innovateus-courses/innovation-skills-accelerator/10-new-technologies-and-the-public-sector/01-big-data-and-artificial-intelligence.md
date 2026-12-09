@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "8:27"
 transcript: "captions of the video"
+summary: "This video provides a primer on big data, artificial intelligence and machine learning, with Louisiana's use of SNAP data for Medicaid enrollment, Kansas City pothole prediction, and fraud detection in Spain."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 10.1: Big Data and Artificial Intelligence
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [10. New Technologies and the Public Sector](README.md) · video 1 of 2 · 8:27
+
+AI summary: This video provides a primer on big data, artificial intelligence and machine learning, with Louisiana's use of SNAP data for Medicaid enrollment, Kansas City pothole prediction, and fraud detection in Spain.
 
 ## Transcript
 

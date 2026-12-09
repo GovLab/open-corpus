@@ -9,6 +9,8 @@ url: "https://innovate-us.org/course/responsible-ai-for-public-sector-legal-prof
 enrol: "https://course.innovate-us.org/course/view.php?id=44"
 length: "4:51"
 transcript: "captions of the video"
+summary: "This video summarizes the key concepts covered in the first part of the course on Responsible AI for Public Sector Legal Professionals."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

@@ -9,6 +9,8 @@ url: "https://innovate-us.org/course/responsible-ai-for-public-sector-legal-prof
 enrol: "https://course.innovate-us.org/course/view.php?id=44"
 length: "4:51"
 transcript: "captions of the video"
+summary: "This video outlines five essential principles for using AI responsibly: prioritizing low-risk uses, keeping AI as a support tool, critically evaluating outputs, maintaining transparency about AI use, and continuing to learn best practices from others."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

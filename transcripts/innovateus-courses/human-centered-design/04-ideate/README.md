@@ -19,10 +19,10 @@ Apply methods from the ideate process to generate and evaluate ideas and develop
 
 ## Videos
 
-1. [Video 4.1: Ideate](01-ideate.md) (2:24)
-2. [Video 4.2: Brainstorming Overview](02-brainstorming-overview.md) (2:55)
-3. [Video 4.3: Brainstorming Methods](03-brainstorming-methods.md) (4:11)
-4. [Video 4.4: Prioritizing Solutions](04-prioritizing-solutions.md) (4:09)
+1. [Video 4.1: Ideate](01-ideate.md) (2:24): This video begins the Ideate module on generating many ideas in a group, citing a state agency session where 25 people produced over 300 ideas in 20 minutes, and previews brainstorming and prioritization. (AI summary)
+2. [Video 4.2: Brainstorming Overview](02-brainstorming-overview.md) (2:55): This video reviews How Might We questions as prompts for brainstorming and recommends a warm-up that merges two unrelated objects, favoring quantity over quality, and standing up with sticky notes. (AI summary)
+3. [Video 4.3: Brainstorming Methods](03-brainstorming-methods.md) (4:11): This video illustrates two brainstorming methods, Crazy Eights sketching and a creative matrix that crosses How Might We questions with solution categories, followed by affinity grouping and dot voting. (AI summary)
+4. [Video 4.4: Prioritizing Solutions](04-prioritizing-solutions.md) (4:09): This video compares ways to prioritize ideas, from T-shirt sizing and dot voting to an impact and effort grid and a desirable, feasible, viable, ethical test, then fills in a concept template for a Weekly Walk and Talk. (AI summary)
 
 * * *
 

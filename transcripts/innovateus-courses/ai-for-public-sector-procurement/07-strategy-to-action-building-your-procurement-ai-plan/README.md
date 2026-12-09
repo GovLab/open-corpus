@@ -19,9 +19,9 @@ How to turn AI experimentation into an accountable plan, from discovery and alig
 
 ## Videos
 
-1. [Strategy to Action: Building Your Procurement AI Plan](01-strategy-to-action-building-your-procurement-ai-plan.md) (4:23)
-2. [An AI Action Plan in Action: The Green Bell Province Example](02-an-ai-action-plan-in-action-the-green-bell-province-example.md) (2:11)
-3. [Wrapping Up AI for Government Procurement](03-wrapping-up-ai-for-government-procurement.md) (2:38)
+1. [Strategy to Action: Building Your Procurement AI Plan](01-strategy-to-action-building-your-procurement-ai-plan.md) (4:23): This video lays out five components of a procurement AI action plan: discovery, alignment with strategic objectives, interdepartmental engagement, change management, and evaluation against baseline KPIs. (AI summary)
+2. [An AI Action Plan in Action: The Green Bell Province Example](02-an-ai-action-plan-in-action-the-green-bell-province-example.md) (2:11): This video applies the action plan components to the fictional Green Bell Province, which proposes an internal AI assistant for procurement policy training, and lists what it should still consider, such as data readiness. (AI summary)
+3. [Wrapping Up AI for Government Procurement](03-wrapping-up-ai-for-government-procurement.md) (2:38): This video recaps the course and its recurring principles: start with a real problem, start small, keep humans in the driver's seat, and take data and governance seriously from day one. (AI summary)
 
 * * *
 

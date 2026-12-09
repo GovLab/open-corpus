@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "11:02"
 transcript: "captions of the video"
+summary: "This video lays out fast field scanning for solutions tried elsewhere, using documentary sources such as news alerts, government reports, journals and solutions journalism, and ways to find and interview experts."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 8.1: Introduction to Fast Field Scanning
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [8. Fast Field Scanning](README.md) · video 1 of 2 · 11:02
+
+AI summary: This video lays out fast field scanning for solutions tried elsewhere, using documentary sources such as news alerts, government reports, journals and solutions journalism, and ways to find and interview experts.
 
 ## Transcript
 

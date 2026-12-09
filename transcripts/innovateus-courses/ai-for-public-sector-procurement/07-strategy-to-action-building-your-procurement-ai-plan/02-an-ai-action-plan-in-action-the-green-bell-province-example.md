@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/ai-for-public-sector-procurement"
 enrol: "https://course.innovate-us.org/course/view.php?id=49"
 length: "2:11"
 transcript: "captions of the video"
+summary: "This video applies the action plan components to the fictional Green Bell Province, which proposes an internal AI assistant for procurement policy training, and lists what it should still consider, such as data readiness."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # An AI Action Plan in Action: The Green Bell Province Example
 
 Course: [AI For Public Sector Procurement](../README.md) · Module: [7. Strategy to Action: Building Your Procurement AI Plan](README.md) · video 2 of 3 · 2:11
+
+AI summary: This video applies the action plan components to the fictional Green Bell Province, which proposes an internal AI assistant for procurement policy training, and lists what it should still consider, such as data readiness.
 
 ## Transcript
 

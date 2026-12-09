@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "3:47"
 transcript: "captions of the video"
+summary: "This video introduces behavioral insights and nudges, citing a Denver motor vehicles checklist that raised online plate renewals by 8 percent and the spread of government nudge units since the UK's in 2010."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 9.1: Introduction to Behavioral Insights
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [9. Behavioral Insights](README.md) · video 1 of 2 · 3:47
+
+AI summary: This video introduces behavioral insights and nudges, citing a Denver motor vehicles checklist that raised online plate renewals by 8 percent and the spread of government nudge units since the UK's in 2010.
 
 ## Transcript
 

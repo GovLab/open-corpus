@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai"
 enrol: "https://course.innovate-us.org/course/view.php?id=33"
 length: "2:34"
 transcript: "automatic captions of the video"
+summary: "This video makes the case for learning about solutions directly from people, citing a leader of Houston's Coalition for the Homeless who could explain why a housing first approach reduced homelessness there."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 4.1
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · Module: [4. Finding solutions from people](README.md) · video 1 of 4 · 2:34
+
+AI summary: This video makes the case for learning about solutions directly from people, citing a leader of Houston's Coalition for the Homeless who could explain why a housing first approach reduced homelessness there.
 
 ## Automatic transcript
 

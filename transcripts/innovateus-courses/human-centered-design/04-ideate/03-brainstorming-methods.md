@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/human-centered-design"
 enrol: "https://course.innovate-us.org/course/view.php?id=32"
 length: "4:11"
 transcript: "captions of the video"
+summary: "This video illustrates two brainstorming methods, Crazy Eights sketching and a creative matrix that crosses How Might We questions with solution categories, followed by affinity grouping and dot voting."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 4.3: Brainstorming Methods
 
 Course: [Human-Centered Design](../README.md) · Module: [4. Ideate](README.md) · video 3 of 4 · 4:11
+
+AI summary: This video illustrates two brainstorming methods, Crazy Eights sketching and a creative matrix that crosses How Might We questions with solution categories, followed by affinity grouping and dot voting.
 
 ## Transcript
 

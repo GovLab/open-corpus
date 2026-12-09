@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/ai-for-public-sector-procurement"
 enrol: "https://course.innovate-us.org/course/view.php?id=49"
 length: "0:58"
 transcript: "captions of the video"
+summary: "This video opens the module on AI risk management by listing its topics: human oversight in every AI workflow, legal and governance considerations, collaboration across legal, procurement, and IT, and common risk categories."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Introduction to AI Risk Management
 
 Course: [AI For Public Sector Procurement](../README.md) · Module: [5. AI Risk Management](README.md) · video 1 of 3 · 0:58
+
+AI summary: This video opens the module on AI risk management by listing its topics: human oversight in every AI workflow, legal and governance considerations, collaboration across legal, procurement, and IT, and common risk categories.
 
 ## Transcript
 

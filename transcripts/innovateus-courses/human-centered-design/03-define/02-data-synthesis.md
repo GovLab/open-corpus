@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/human-centered-design"
 enrol: "https://course.innovate-us.org/course/view.php?id=32"
 length: "5:22"
 transcript: "captions of the video"
+summary: "This video lays out how to turn unstructured interview and observation data into insights by grouping notes into themes on affinity maps, keeping outliers visible, and writing a point of view statement."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 3.2: Data Synthesis
 
 Course: [Human-Centered Design](../README.md) · Module: [3. Define](README.md) · video 2 of 4 · 5:22
+
+AI summary: This video lays out how to turn unstructured interview and observation data into insights by grouping notes into themes on affinity maps, keeping outliers visible, and writing a point of view statement.
 
 ## Transcript
 

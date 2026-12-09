@@ -5,15 +5,15 @@ title: "The Innovation Skills Accelerator."
 url: "https://innovate-us.org/course/innovation-skills-accelerator"
 modules: "15"
 videos: "37"
-video_time: "3:13:38"
-transcript: "captions of 24 of the 37 course videos"
+video_time: "4:30:31"
+transcript: "captions (some automatic) of the course videos"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
 
 # The Innovation Skills Accelerator.
 
-InnovateUS course · at your own pace · 15 modules · 37 videos (3:13:38)
+InnovateUS course · at your own pace · 15 modules · 37 videos (4:30:31)
 
 Based on research with thousands of public servants across three continents, our problem-solving curriculum gives you the digital, data and innovation skills to deliver more effective, equitable and engaged policies and services.
 
@@ -35,60 +35,60 @@ The course is free and at your own pace on the InnovateUS course site, where its
 
 ## Contents
 
-The transcripts are the captions of the course videos, joined into paragraphs; each paragraph opens with its time in the video. Captions can have errors in names and terms. The videos, the exercises, the self-assessments and the certificate are in the course itself. Each module is a folder with its reading text; each video is a file with its transcript. The whole course in one file: https://innovate-us.org/course/innovation-skills-accelerator.md
+The transcripts are the captions of the course videos, joined into paragraphs; each paragraph opens with its time in the video. Captions can have errors in names and terms. The videos, the exercises, the self-assessments and the certificate are in the course itself. A sentence marked "AI summary" was written by an AI model from the video's transcript, where the course itself does not describe the video; it is not the course's wording. Each module is a folder with its reading text; each video is a file with its transcript. The whole course in one file: https://innovate-us.org/course/innovation-skills-accelerator.md
 
 - [1. Innovation Mindset](01-innovation-mindset/README.md): Introduces the concept of public problem solving - a set of strategies to understand problems and to take solutions from idea to implementation.
-    - [Innovation Pathways](01-innovation-mindset/01-innovation-pathways.md) (8:11)
-    - [Overview of public problem solving skills](01-innovation-mindset/02-overview-of-public-problem-solving-skills.md) (3:51)
+    - [Innovation Pathways](01-innovation-mindset/01-innovation-pathways.md) (8:11): This video explains why to map an innovation pathway before picking methods: setting goals, planning milestones back from the deadline, anticipating risks, and filling in the GovLab's 20-question problem solving canvas. (AI summary)
+    - [Overview of public problem solving skills](01-innovation-mindset/02-overview-of-public-problem-solving-skills.md) (3:51): This video previews the course's four parts (defining problems, identifying solutions, implementing them, and evaluating and scaling them) and recaps why an innovation pathway is the first thing to develop. (AI summary)
 - [2. Introduction to Problem Definition](02-introduction-to-problem-definition/README.md): Introduces the concept of problem definition, why it matters, and will teach viewers how to effectively define a problem, including developing a hypothesis, defining root causes, and reframing the problem.
-    - [Video 2.1: Why Problem Definition Matters](02-introduction-to-problem-definition/01-why-problem-definition-matters.md) (8:06)
-    - [Video 2.2: How to engage in effective problem solving](02-introduction-to-problem-definition/02-how-to-engage-in-effective-problem-solving.md) (9:17)
-    - [Video 2.3: What is Problem Definition](02-introduction-to-problem-definition/03-what-is-problem-definition.md) (7:52)
+    - [Video 2.1: Why Problem Definition Matters](02-introduction-to-problem-definition/01-why-problem-definition-matters.md) (8:06): This video argues that a poorly defined problem leads to solutions that miss root causes, citing a school absenteeism texting plan, the 1995 Chicago heat wave, and a New Jersey survey of businesses before pandemic grants. (AI summary)
+    - [Video 2.2: How to engage in effective problem solving](02-introduction-to-problem-definition/02-how-to-engage-in-effective-problem-solving.md) (9:17): This video walks through three steps of problem definition: writing a specific statement of what, when and where, asking why five times to reach actionable root causes, and listing who is most affected. (AI summary)
+    - [Video 2.3: What is Problem Definition](02-introduction-to-problem-definition/03-what-is-problem-definition.md) (7:52): This video shows how to reframe a problem, using the slow elevator story, upstream thinking about pet surrender, and positive deviance in Vietnam, then tests a definition with the LASSO checklist. (AI summary)
 - [3. Human Centered Design](03-human-centered-design/README.md): Introduces the benefits and limitations of human centered design, a set of methods that enables public servants to gather valuable input from citizens to better understand problems.
-    - [Video 3.1: Why is Human Centered Design Important?](03-human-centered-design/01-why-is-human-centered-design-important.md) (7:54)
-    - [Video 3.2: How to use Human Centered Design to Define a Problem](03-human-centered-design/02-how-to-use-human-centered-design-to-define-a-problem.md) (8:54)
-    - [Video 3.3: Risks and Limitations of Human Centered Design](03-human-centered-design/03-risks-and-limitations-of-human-centered-design.md) (11:12)
+    - [Video 3.1: Why is Human Centered Design Important?](03-human-centered-design/01-why-is-human-centered-design-important.md) (7:54): This video defines human-centered design and traces its origins, then illustrates it with Code for America's redesign of California's online food stamp application and Austin's advisory council of unhoused residents. (AI summary)
+    - [Video 3.2: How to use Human Centered Design to Define a Problem](03-human-centered-design/02-how-to-use-human-centered-design-to-define-a-problem.md) (8:54): This video covers two human-centered design methods: interviewing, from sampling and recruiting to consent, with a worker safety reporting site as the example, and service blueprinting of a driver's license replacement. (AI summary)
+    - [Video 3.3: Risks and Limitations of Human Centered Design](03-human-centered-design/03-risks-and-limitations-of-human-centered-design.md) (11:12): This video reviews limits of human-centered design: overreliance on empathy, impact that is hard to measure, as with California food stamp enrollment, unheard marginalized groups, missing follow-up, and unmet expectations. (AI summary)
 - [4. Data Analytical Thinking](04-data-analytical-thinking/README.md): Introduces how data can be used to help solve public problems, defines a process for applying data analytical thinking, and identifies key risks and mitigations when using data to solve public problems.
-    - [Video 4.1: Using data to define public problems](04-data-analytical-thinking/01-using-data-to-define-public-problems.md) (8:37)
-    - [Video 4.2: Using Open Data](04-data-analytical-thinking/02-using-open-data.md) (6:42)
-    - [Video 4.3: Other Types of Data](04-data-analytical-thinking/03-other-types-of-data.md) (6:34)
-    - [Video 4.4: Risks while using data](04-data-analytical-thinking/04-risks-while-using-data.md) (5:49)
+    - [Video 4.1: Using data to define public problems](04-data-analytical-thinking/01-using-data-to-define-public-problems.md) (8:37): This video discusses how data helps define problems, from Boston's analysis of ambulance response times to forming a hypothesis, triangulating several sources, and starting with administrative data. (AI summary)
+    - [Video 4.2: Using Open Data](04-data-analytical-thinking/02-using-open-data.md) (6:42): This video examines open data, which must be technically and legally open, through the Zanesville, Ohio water discrimination lawsuit and a Mexican school data platform that exposed payroll fraud. (AI summary)
+    - [Video 4.3: Other Types of Data](04-data-analytical-thinking/03-other-types-of-data.md) (6:34): This video describes data gathered by residents, such as radiation readings after Fukushima and Louisville's sensor-equipped asthma inhalers, plus data collaboratives and four levels of analysis from descriptive to causal. (AI summary)
+    - [Video 4.4: Risks while using data](04-data-analytical-thinking/04-risks-while-using-data.md) (5:49): This video identifies risks in using data, among them incomplete data, biased machine learning and data dredging, and recounts how Maryland agencies were barred from sharing foster care and violent offender data. (AI summary)
 - [5. Expanding Your Solutions Toolkit](05-expanding-your-solutions-toolkit/README.md): Provides an overview of the tools and methods available to government to address public problems
-    - [Video 5.1 Traditional Tools for Public Problem Solving](05-expanding-your-solutions-toolkit/01-traditional-tools-for-public-problem-solving.md) (4:05)
-    - [Video 5.2 Expanding Your Solutions Toolkit](05-expanding-your-solutions-toolkit/02-expanding-your-solutions-toolkit.md) (11:44)
+    - [Video 5.1 Traditional Tools for Public Problem Solving](05-expanding-your-solutions-toolkit/01-traditional-tools-for-public-problem-solving.md) (4:05): This video lists the traditional tools governments use on public problems: delivering services, direct spending through grants and contracts, regulation, and taxes such as a cigarette tax. (AI summary)
+    - [Video 5.2 Expanding Your Solutions Toolkit](05-expanding-your-solutions-toolkit/02-expanding-your-solutions-toolkit.md) (11:44): This video surveys newer solution types, including nudges, chatbots, open data, innovation fellowships and pull markets like the Orphan Drug Act, and details the three-phase Bridging the Word Gap prize challenge. (AI summary)
 - [6. Collective Intelligence](06-collective-intelligence/README.md): Introduces how co-creation, collaboration, and crowdsourcing can be used to define problems and identify solutions and available tools to put collective intelligence into practice.
-    - [Video 6.1: Introduction to Collective Intelligence](06-collective-intelligence/01-introduction-to-collective-intelligence.md) (8:42)
-    - [Video 6.2: Collective Intelligence in Practice](06-collective-intelligence/02-collective-intelligence-in-practice.md) (7:07)
+    - [Video 6.1: Introduction to Collective Intelligence](06-collective-intelligence/01-introduction-to-collective-intelligence.md) (8:42): This video distinguishes three kinds of collective intelligence: crowdsourcing, as in Napoleon's food preservation prize, collaboration on Helsinki's carbon neutrality plan, and co-creation in Athens and Lakewood, Colorado. (AI summary)
+    - [Video 6.2: Collective Intelligence in Practice](06-collective-intelligence/02-collective-intelligence-in-practice.md) (7:07): This video presents two free open source engagement tools, All Our Ideas and Your Priorities, as used in New Jersey and Oakland, and pitfalls such as ignored input and unequal participation on Madrid's platform. (AI summary)
 - [7. Equitable Engagement](07-equitable-engagement/README.md): Introduces a practical guide for how to engage communities in identifying solutions, with an emphasis on how to reach underrepresented voices and communities.
-    - [Video 7.1: A Checklist for Equitable Engagement Part 1](07-equitable-engagement/01-a-checklist-for-equitable-engagement-part-1.md) (11:48)
-    - [Video 7.2: A Checklist for Equitable Engagement Part 2](07-equitable-engagement/02-a-checklist-for-equitable-engagement-part-2.md) (6:05)
+    - [Video 7.1: A Checklist for Equitable Engagement Part 1](07-equitable-engagement/01-a-checklist-for-equitable-engagement-part-1.md) (11:48): This video begins a nine-question checklist for equitable engagement, covering a clear purpose, the right participants, outreach that reaches people offline, an accountable owner, and incentives or pay for participants. (AI summary)
+    - [Video 7.2: A Checklist for Equitable Engagement Part 2](07-equitable-engagement/02-a-checklist-for-equitable-engagement-part-2.md) (6:05): This video completes the nine-question engagement checklist: defining small clear tasks as in the NIH All of Us study, setting criteria to judge input as in a New Jersey employee challenge, and acting on and reporting results. (AI summary)
 - [8. Fast Field Scanning](08-fast-field-scanning/README.md): Introduces a set of research strategies that enable public servants to identify and evaluate solutions in place in other jurisdictions and adapt them to our context and community.
-    - [Video 8.1: Introduction to Fast Field Scanning](08-fast-field-scanning/01-introduction-to-fast-field-scanning.md) (11:02)
-    - [Video 8.2: Fast Field Scanning Part 2](08-fast-field-scanning/02-fast-field-scanning-part-2.md) (8:14)
+    - [Video 8.1: Introduction to Fast Field Scanning](08-fast-field-scanning/01-introduction-to-fast-field-scanning.md) (11:02): This video lays out fast field scanning for solutions tried elsewhere, using documentary sources such as news alerts, government reports, journals and solutions journalism, and ways to find and interview experts. (AI summary)
+    - [Video 8.2: Fast Field Scanning Part 2](08-fast-field-scanning/02-fast-field-scanning-part-2.md) (8:14): This video outlines how to judge whether a solution worked, using systematic reviews and evidence clearinghouses, and whether it will transfer, contrasting Tennessee's class size experiment with California's failed replication. (AI summary)
 - [9. Behavioral Insights](09-behavioral-insights/README.md): Introduces how public servants can use insights from behavioral sciences to improve the delivery of policies and public services.
-    - [Video 9.1: Introduction to Behavioral Insights](09-behavioral-insights/01-introduction-to-behavioral-insights.md) (3:47)
-    - [Video 9.2: Designing Your Own Behavioral Insights Program](09-behavioral-insights/02-designing-your-own-behavioral-insights-program.md) (11:53)
+    - [Video 9.1: Introduction to Behavioral Insights](09-behavioral-insights/01-introduction-to-behavioral-insights.md) (3:47): This video introduces behavioral insights and nudges, citing a Denver motor vehicles checklist that raised online plate renewals by 8 percent and the spread of government nudge units since the UK's in 2010. (AI summary)
+    - [Video 9.2: Designing Your Own Behavioral Insights Program](09-behavioral-insights/02-designing-your-own-behavioral-insights-program.md) (11:53): This video breaks down the EAST framework (easy, attractive, social, timely) with cases such as Louisville parking notices and New York City court date texts, and urges small pilots because nudges can backfire. (AI summary)
 - [10. New Technologies and the Public Sector](10-new-technologies-and-the-public-sector/README.md): Introduces several new technologies that are enabling new ways of working in government - namely, big data, artificial intelligence and machine learning, blockchain, predictive analytics, chatbots and voice assistants.
-    - [Video 10.1: Big Data and Artificial Intelligence](10-new-technologies-and-the-public-sector/01-big-data-and-artificial-intelligence.md) (8:27)
-    - [Video 10.2: Artificial Intelligence, Chatbots and Blockchain](10-new-technologies-and-the-public-sector/02-artificial-intelligence-chatbots-and-blockchain.md) (7:45)
+    - [Video 10.1: Big Data and Artificial Intelligence](10-new-technologies-and-the-public-sector/01-big-data-and-artificial-intelligence.md) (8:27): This video provides a primer on big data, artificial intelligence and machine learning, with Louisiana's use of SNAP data for Medicaid enrollment, Kansas City pothole prediction, and fraud detection in Spain. (AI summary)
+    - [Video 10.2: Artificial Intelligence, Chatbots and Blockchain](10-new-technologies-and-the-public-sector/02-artificial-intelligence-chatbots-and-blockchain.md) (7:45): This video looks at government chatbots such as San Jose's 311 app, the promise and risks of ChatGPT, and blockchain uses including mobile voting and smart contracts that pay coffee farmers. (AI summary)
 - [11. Powerful Partnerships](11-powerful-partnerships/README.md): Introduces the benefits of partnerships in implementing projects, goes over the how-to's of partnership and collaboration with accompanying practical worksheets and guidance, and lays out the challenges of partnerships and how to mitigate them.
-    - Video 11.1 Reasons to Partner, no transcript yet
-    - Video 11.2 Creating Effective Partnerships, no transcript yet
+    - [Video 11.1 Reasons to Partner](11-powerful-partnerships/01-reasons-to-partner.md) (7:56): This video lays out reasons to partner on implementation, from cheaper expertise and more hands to shared data and public trust, with cases such as New Jersey's volunteer COVID data scientists and San Francisco's Civic Bridge. (AI summary)
+    - [Video 11.2 Creating Effective Partnerships](11-powerful-partnerships/02-creating-effective-partnerships.md) (8:33): This video walks through six steps for building a partnership, from asking whether partners are needed to signing a memorandum of understanding, then draws governance lessons from the failed National Lab Day initiative. (AI summary)
 - [12. Theory of Change](12-theory-of-change/README.md): Introduces the concept of a theory of change (also known as a logic model), teaches how to create a logic model, with accompanying practical worksheets and guidance, and lays out steps to implement a solution in practice, including how to break down the…
-    - Video 12.1: Designing an implementation plan, no transcript yet
-    - Video 12.2 Theory of Change and Logic Models, no transcript yet
+    - [Video 12.1: Designing an implementation plan](12-theory-of-change/01-designing-an-implementation-plan.md) (5:44): This video describes how to plan implementation with a task checklist and by working backwards from the end result, using organ donation policy options, New Jersey's lifelong learning accounts pilot and the Heilmeier Catechism. (AI summary)
+    - [Video 12.2 Theory of Change and Logic Models](12-theory-of-change/02-theory-of-change-and-logic-models.md) (8:13): This video explains how a logic model or theory of change links resources, activities, outputs, outcomes and impact, shows Kellogg Foundation and Nesta worksheets, and advises anticipating the blockers it calls no machines. (AI summary)
 - [13. Writing the Killer Memo](13-writing-the-killer-memo/README.md): Introduces strategies for persuasive memo writing in order to pitch your projects persuasively and teaches how to write an effective and persuasive letter
-    - Video 13.1: Why Memo Writing is So Important, no transcript yet
-    - Video 13.2: Going Through the Sections of Your Memo, no transcript yet
+    - [Video 13.1: Why Memo Writing is So Important](13-writing-the-killer-memo/01-why-memo-writing-is-so-important.md) (6:36): This video argues that busy decision makers need a memo of one or two pages, distinguishes decision, options and informational memos, and dissects an Obama transition memo on open data that leads with the next day's headline. (AI summary)
+    - [Video 13.2: Going Through the Sections of Your Memo](13-writing-the-killer-memo/02-going-through-the-sections-of-your-memo.md) (3:51): This video goes through a memo's typical sections, from a catchy title and the big idea to the problem, options, evidence, costs, risks and implementation details, then adds the elevator test and tips on plain writing. (AI summary)
 - [14. Designing Pilots](14-designing-pilots/README.md): Introduces how and why to design experiments and pilots and also how to use more participatory and democratic techniques to measure the results and know how to scale the learnings.
-    - Video 14.1: Introduction to Pilots, no transcript yet
-    - Video 14.2 Why Pilots?, no transcript yet
-    - Video 14.3: Creating a Pilot, no transcript yet
-    - Video 14.4: Risks, no transcript yet
+    - [Video 14.1: Introduction to Pilots](14-designing-pilots/01-introduction-to-pilots.md) (3:56): This video introduces small-scale pilots as a way to test a solution at one site before wider rollout, and recounts how early 1900s US farm extension agents spread methods like deeper plowing, after which food prices halved. (AI summary)
+    - [Video 14.2 Why Pilots?](14-designing-pilots/02-why-pilots.md) (4:27): This video makes the case for piloting before scaling: cheaper tests of feasibility, adaptation to local needs, stakeholder buy-in and better evidence, citing 53 renewable energy projects blocked or delayed by local opposition. (AI summary)
+    - [Video 14.3: Creating a Pilot](14-designing-pilots/03-creating-a-pilot.md) (5:08): This video outlines the steps of a pilot: setting objectives, designing the intervention, choosing indicators and a representative sample, securing resources, monitoring and refining, sharing results, and planning for scale. (AI summary)
+    - [Video 14.4: Risks](14-designing-pilots/04-risks.md) (5:54): This video catalogs pilot pitfalls: unrepresentative samples, scarce resources, results that fail at scale, the Hawthorne effect, ethical concerns, resistance to change, and pilotitis, launching new pilots instead of scaling up. (AI summary)
 - [15. Designing Experiments](15-designing-experiments/README.md): Introduces how and why to design experiments and pilots and also how to use more participatory and democratic techniques to measure the results and know how to scale the learnings.
-    - Video 15.1: Introduction to Experiments, no transcript yet
-    - Video 15.2: Agile Approaches to Evaluation, no transcript yet
-    - Video 15.3: Measuring What Works, no transcript yet
+    - [Video 15.1: Introduction to Experiments](15-designing-experiments/01-introduction-to-experiments.md) (5:12): This video opens with experiments in which households saved energy after seeing how their use compared with neighbors, recaps randomized controlled trials, and illustrates agile two-week sprints with a city permit process. (AI summary)
+    - [Video 15.2: Agile Approaches to Evaluation](15-designing-experiments/02-agile-approaches-to-evaluation.md) (5:32): This video covers evaluation without a randomized trial: difference-in-differences studies such as one on Chicago's plastic bag tax, surveys and ways to make them more reliable, New Jersey's emoticon pulse check, and wiki surveys. (AI summary)
+    - [Video 15.3: Measuring What Works](15-designing-experiments/03-measuring-what-works.md) (5:51): This video presents social auditing as a complement to cost-benefit analysis, with residents reporting conditions on the ground by text, web or social media, as on a Ghanaian platform for monitoring local development projects. (AI summary)
 
 * * *
 

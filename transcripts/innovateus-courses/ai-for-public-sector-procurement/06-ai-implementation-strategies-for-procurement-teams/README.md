@@ -19,10 +19,10 @@ How to assess readiness, pick a first use case and the right tools, and anticipa
 
 ## Videos
 
-1. [Choosing the Right AI Starting Point](01-choosing-the-right-ai-starting-point.md) (1:49)
-2. [Choosing the Right AI Tools](02-choosing-the-right-ai-tools.md) (2:37)
-3. [Leveraging AI in Your Procurement Systems](03-leveraging-ai-in-your-procurement-systems.md) (3:57)
-4. [Anticipating Organizational AI Roadblocks](04-anticipating-organizational-ai-roadblocks.md) (3:35)
+1. [Choosing the Right AI Starting Point](01-choosing-the-right-ai-starting-point.md) (1:49): This video explains how to assess workforce capacity, funding, and leadership buy-in before piloting AI, and suggests smaller options such as a short-term pilot, a free trial, or a limited internal test. (AI summary)
+2. [Choosing the Right AI Tools](02-choosing-the-right-ai-tools.md) (2:37): This video compares three ways to get started with AI tools: try features already in enterprise software or free versions, buy an AI-powered product, or build a custom solution, with the conditions that suit each. (AI summary)
+3. [Leveraging AI in Your Procurement Systems](03-leveraging-ai-in-your-procurement-systems.md) (3:57): This video illustrates adding AI to existing systems such as an ERP or a contract repository, the coordination needed with IT, prompts that include context, boundaries, and output structure, and shared prompt libraries. (AI summary)
+4. [Anticipating Organizational AI Roadblocks](04-anticipating-organizational-ai-roadblocks.md) (3:35): This video identifies four organizational barriers to AI adoption (unclear governance, limited time and capacity, cultural risk aversion, and lack of readiness) and suggests ways to address each before a pilot. (AI summary)
 
 * * *
 

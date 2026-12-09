@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "7:52"
 transcript: "captions of the video"
+summary: "This video shows how to reframe a problem, using the slow elevator story, upstream thinking about pet surrender, and positive deviance in Vietnam, then tests a definition with the LASSO checklist."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 2.3: What is Problem Definition
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [2. Introduction to Problem Definition](README.md) · video 3 of 3 · 7:52
+
+AI summary: This video shows how to reframe a problem, using the slow elevator story, upstream thinking about pet surrender, and positive deviance in Vietnam, then tests a definition with the LASSO checklist.
 
 ## Transcript
 

@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai"
 enrol: "https://course.innovate-us.org/course/view.php?id=33"
 length: "3:48"
 transcript: "automatic captions of the video"
+summary: "This video shows how to turn a problem definition into a search query using everyday keywords, wildcard and truncation symbols, and Boolean operators, with a search on dyslexia and literacy as the example."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 2.3
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · Module: [2. Formulating your question](README.md) · video 3 of 4 · 3:48
+
+AI summary: This video shows how to turn a problem definition into a search query using everyday keywords, wildcard and truncation symbols, and Boolean operators, with a search on dyslexia and literacy as the example.
 
 ## Automatic transcript
 

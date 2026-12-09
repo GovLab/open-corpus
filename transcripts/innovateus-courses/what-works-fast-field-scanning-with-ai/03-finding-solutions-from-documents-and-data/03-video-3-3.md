@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai"
 enrol: "https://course.innovate-us.org/course/view.php?id=33"
 length: "3:05"
 transcript: "automatic captions of the video"
+summary: "This video explains how Copilot, ChatGPT, Claude and Gemini can search for documentary sources and how NotebookLM and OpenAI's GPT Builder answer questions from uploaded documents, then recaps the module."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 3.3
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · Module: [3. Finding solutions from documents and data](README.md) · video 3 of 3 · 3:05
+
+AI summary: This video explains how Copilot, ChatGPT, Claude and Gemini can search for documentary sources and how NotebookLM and OpenAI's GPT Builder answer questions from uploaded documents, then recaps the module.
 
 ## Automatic transcript
 

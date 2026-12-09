@@ -19,9 +19,9 @@ What AI is, how it can support procurement work, and how the profession will cha
 
 ## Videos
 
-1. [What Is AI?](01-what-is-ai.md) (1:45)
-2. [Why AI Matters in Procurement](02-why-ai-matters-in-procurement.md) (2:23)
-3. [Working With AI: Limits, Roles, and What Changes](03-working-with-ai-limits-roles-and-what-changes.md) (2:05)
+1. [What Is AI?](01-what-is-ai.md) (1:45): This video defines AI as a set of tools for processing information and stresses two points for procurement teams: AI predicts patterns rather than exercising judgment, and its output depends on the prompts it is given. (AI summary)
+2. [Why AI Matters in Procurement](02-why-ai-matters-in-procurement.md) (2:23): This video describes three ways AI can improve procurement: synthesizing large volumes of documents, automating structured tasks such as invoice matching, and turning spend data into insights for decisions. (AI summary)
+3. [Working With AI: Limits, Roles, and What Changes](03-working-with-ai-limits-roles-and-what-changes.md) (2:05): This video outlines what AI cannot do in procurement, such as determine best-value proposals or interpret statutes, and how officers' work shifts toward negotiation, analysis, and checking AI outputs. (AI summary)
 
 * * *
 

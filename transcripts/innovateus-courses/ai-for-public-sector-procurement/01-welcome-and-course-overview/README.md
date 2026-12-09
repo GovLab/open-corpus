@@ -19,7 +19,7 @@ An orientation to the course, who it's for, and its core principle: AI on tap, n
 
 ## Videos
 
-1. [Welcome and Course Overview](01-welcome-and-course-overview.md) (3:44)
+1. [Welcome and Course Overview](01-welcome-and-course-overview.md) (3:44): This video introduces the course on AI in government purchasing: who it is for, how it moves from lifecycle uses and case studies to risk and action planning, and its core principle of AI on tap, not on top. (AI summary)
 
 * * *
 

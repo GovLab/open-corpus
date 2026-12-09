@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "7:07"
 transcript: "captions of the video"
+summary: "This video presents two free open source engagement tools, All Our Ideas and Your Priorities, as used in New Jersey and Oakland, and pitfalls such as ignored input and unequal participation on Madrid's platform."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 6.2: Collective Intelligence in Practice
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [6. Collective Intelligence](README.md) · video 2 of 2 · 7:07
+
+AI summary: This video presents two free open source engagement tools, All Our Ideas and Your Priorities, as used in New Jersey and Oakland, and pitfalls such as ignored input and unequal participation on Madrid's platform.
 
 ## Transcript
 

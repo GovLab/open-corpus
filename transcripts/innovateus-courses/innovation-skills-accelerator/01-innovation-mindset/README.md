@@ -19,8 +19,8 @@ Introduces the concept of public problem solving - a set of strategies to unders
 
 ## Videos
 
-1. [Innovation Pathways](01-innovation-pathways.md) (8:11)
-2. [Overview of public problem solving skills](02-overview-of-public-problem-solving-skills.md) (3:51)
+1. [Innovation Pathways](01-innovation-pathways.md) (8:11): This video explains why to map an innovation pathway before picking methods: setting goals, planning milestones back from the deadline, anticipating risks, and filling in the GovLab's 20-question problem solving canvas. (AI summary)
+2. [Overview of public problem solving skills](02-overview-of-public-problem-solving-skills.md) (3:51): This video previews the course's four parts (defining problems, identifying solutions, implementing them, and evaluating and scaling them) and recaps why an innovation pathway is the first thing to develop. (AI summary)
 
 * * *
 

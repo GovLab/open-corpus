@@ -19,10 +19,10 @@ Finding solutions is half the battle. You next need to know if those interventio
 
 ## Videos
 
-1. [Video 5.1](01-video-5-1.md) (2:34)
-2. [Video 5.2](02-video-5-2.md) (7:17)
-3. [Video 5.3](03-video-5-3.md) (3:54)
-4. [Video 5.4](04-video-5-4.md) (2:15)
+1. [Video 5.1](01-video-5-1.md) (2:34): This video recounts the story of a widely funded merry-go-round water pump in Africa that flopped, to show why evidence and community input should be checked before adopting a popular solution. (AI summary)
+2. [Video 5.2](02-video-5-2.md) (7:17): This video explains the evidence hierarchy, from systematic reviews and clearinghouses such as the Cochrane Library and Campbell Collaboration to randomized controlled trials, and sets out the limits of RCTs. (AI summary)
+3. [Video 5.3](03-video-5-3.md) (3:54): This video looks at non-academic evidence of what works, including MIT Solve's catalog of social innovations, the City of York's use of the Outcome Star method to track loneliness, and a living learning network. (AI summary)
+4. [Video 5.4](04-video-5-4.md) (2:15): This video illustrates prompting ChatGPT for cited studies on whether teacher training improves early childhood literacy outcomes, then recaps the module on evidence hierarchies, clearinghouses and RCTs. (AI summary)
 
 * * *
 

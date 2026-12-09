@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/human-centered-design"
 enrol: "https://course.innovate-us.org/course/view.php?id=32"
 length: "5:05"
 transcript: "captions of the video"
+summary: "This video describes empathy interviews, one-on-one conversations used for customer research, and lists practices for running them: setting goals, building rapport, gathering stories, and asking open-ended questions."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 2.5: Empathy Interviews
 
 Course: [Human-Centered Design](../README.md) · Module: [2. Empathize](README.md) · video 5 of 7 · 5:05
+
+AI summary: This video describes empathy interviews, one-on-one conversations used for customer research, and lists practices for running them: setting goals, building rapport, gathering stories, and asking open-ended questions.
 
 ## Transcript
 

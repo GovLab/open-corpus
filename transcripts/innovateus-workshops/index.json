@@ -1,0 +1,2241 @@
+{
+ "about": "The transcripts of the recorded InnovateUS workshops, one entry per file of this folder, newest workshop first. `file` is in this folder; `page` is the workshop on innovate-us.org. Title, date and recording come from the workshops list; a workshop that the list leaves out (one held for a single partner) has its file and page only, and its details in the header of the file.",
+ "folder": "transcripts/innovateus-workshops/",
+ "list": "govlab-open-corpus/references/workshops.md",
+ "count": 319,
+ "transcripts": [
+  {
+   "file": "building-high-performing-product-teams.md",
+   "page": "https://innovate-us.org/building-high-performing-product-teams",
+   "title": "Building High-Performing Product Teams",
+   "date": "2026-12-03",
+   "recording": "https://www.youtube.com/watch?v=nMQYSkx-RkQ"
+  },
+  {
+   "file": "when-ai-creates-new-risks.md",
+   "page": "https://innovate-us.org/when-ai-creates-new-risks",
+   "title": "When AI Creates New Risks",
+   "date": "2026-12-02",
+   "recording": "https://www.youtube.com/watch?v=3JyBhK1XQJ8"
+  },
+  {
+   "file": "the-rise-of-the-citizen-developer.md",
+   "page": "https://innovate-us.org/the-rise-of-the-citizen-developer",
+   "title": "The Rise of the Citizen Developer",
+   "date": "2026-12-01",
+   "recording": "https://www.youtube.com/watch?v=yDMn-SNym9k"
+  },
+  {
+   "file": "from-prompts-to-workflows.md",
+   "page": "https://innovate-us.org/from-prompts-to-workflows",
+   "title": "From Prompts to Workflows",
+   "date": "2026-11-30",
+   "recording": "https://www.youtube.com/watch?v=GrjerMB1i5w"
+  },
+  {
+   "file": "communicating-across-language-and-cultural-barriers-equity-access-and-multilingual-outreach.md",
+   "page": "https://innovate-us.org/communicating-across-language-and-cultural-barriers-equity-access-and-multilingual-outreach",
+   "title": "Communicating Across Language and Cultural Barriers: Equity, Access, and Multilingual Outreach",
+   "date": "2026-11-19",
+   "recording": "https://www.youtube.com/watch?v=L9GisbOqUeI"
+  },
+  {
+   "file": "putting-public-and-democratic-ai-into-practice.md",
+   "page": "https://innovate-us.org/putting-public-and-democratic-ai-into-practice",
+   "title": "Putting Public and Democratic AI into Practice",
+   "date": "2026-11-18",
+   "recording": "https://www.youtube.com/watch?v=9SAGfBaNF3Q"
+  },
+  {
+   "file": "how-governments-are-buying-ai-now.md",
+   "page": "https://innovate-us.org/how-governments-are-buying-ai-now",
+   "title": "How Governments Are Buying AI Now",
+   "date": "2026-11-16",
+   "recording": "https://www.youtube.com/watch?v=5Y3BtCskzdM"
+  },
+  {
+   "file": "explaining-ai-how-communicators-can-explain-what-their-agency-is-doing-with-ai.md",
+   "page": "https://innovate-us.org/explaining-ai-how-communicators-can-explain-what-their-agency-is-doing-with-ai",
+   "title": "Explaining AI: How Communicators Can Explain What Their Agency Is Doing with AI",
+   "date": "2026-11-12",
+   "recording": "https://www.youtube.com/watch?v=Gl_pVP32Mos"
+  },
+  {
+   "file": "building-ai-with-your-workforce-workers-as-co-designers.md",
+   "page": "https://innovate-us.org/building-ai-with-your-workforce-workers-as-co-designers",
+   "title": "Building AI With Your Workforce: Workers as Co-Designers",
+   "date": "2026-11-10",
+   "recording": "https://www.youtube.com/watch?v=6_VObtUsMAI"
+  },
+  {
+   "file": "from-projects-to-products.md",
+   "page": "https://innovate-us.org/from-projects-to-products",
+   "title": "From Projects to Products",
+   "date": "2026-11-09",
+   "recording": "https://www.youtube.com/watch?v=ssdSBhi8z50"
+  },
+  {
+   "file": "what-is-public-and-democratic-ai-and-why-it-matters.md",
+   "page": "https://innovate-us.org/what-is-public-and-democratic-ai-and-why-it-matters",
+   "title": "What is Public and Democratic AI and Why it Matters",
+   "date": "2026-11-09",
+   "recording": "https://www.youtube.com/watch?v=DB_LFoCfJLc"
+  },
+  {
+   "file": "communicating-in-a-fragmented-media-landscape-reaching-audiences-across-platforms-and-echo-chambers.md",
+   "page": "https://innovate-us.org/communicating-in-a-fragmented-media-landscape-reaching-audiences-across-platforms-and-echo-chambers",
+   "title": "Communicating in a Fragmented Media Landscape: Reaching Audiences Across Platforms and Echo Chambers",
+   "date": "2026-11-05",
+   "recording": "https://www.youtube.com/watch?v=1M75oAzQHzU"
+  },
+  {
+   "file": "ai-changes-buy-vs-build.md",
+   "page": "https://innovate-us.org/ai-changes-buy-vs-build",
+   "title": "AI Changes: Buy vs. Build",
+   "date": "2026-11-04",
+   "recording": "https://www.youtube.com/watch?v=gI1OBsBoi8I"
+  },
+  {
+   "file": "governing-prediction.md",
+   "page": "https://innovate-us.org/governing-prediction",
+   "title": "Governing Prediction",
+   "date": "2026-11-03",
+   "recording": "https://www.youtube.com/watch?v=9DlXpHig6MU"
+  },
+  {
+   "file": "governance-with-workers-building-joint-frameworks.md",
+   "page": "https://innovate-us.org/governance-with-workers-building-joint-frameworks",
+   "title": "Governance With Workers: Building Joint Frameworks",
+   "date": "2026-11-02",
+   "recording": "https://www.youtube.com/watch?v=rXu-9bbQAy4"
+  },
+  {
+   "file": "building-and-buying-legal-ai.md",
+   "page": "https://innovate-us.org/building-and-buying-legal-ai",
+   "title": "Building and Buying Legal AI",
+   "date": "2026-10-28",
+   "recording": "https://www.youtube.com/watch?v=paSnuoXHBmU"
+  },
+  {
+   "file": "the-good-the-bad-and-the-ugly.md",
+   "page": "https://innovate-us.org/the-good-the-bad-and-the-ugly",
+   "title": "The Good, the Bad, and the Ugly",
+   "date": "2026-10-27",
+   "recording": "https://www.youtube.com/watch?v=bE3uF2P_kTc"
+  },
+  {
+   "file": "talking-to-your-workers-trust-before-technology.md",
+   "page": "https://innovate-us.org/talking-to-your-workers-trust-before-technology",
+   "title": "Talking to Your Workers: Trust Before Technology",
+   "date": "2026-10-26",
+   "recording": "https://www.youtube.com/watch?v=BJfLoDeHqWk"
+  },
+  {
+   "file": "benefits-access-and-delivery-using-ai-to-expand-reach-simply-systems-and-improve-integrity.md",
+   "page": "https://innovate-us.org/benefits-access-and-delivery-using-ai-to-expand-reach-simply-systems-and-improve-integrity",
+   "title": "Benefits Access and Delivery: Using AI to Expand Reach, Simply Systems, and Improve Integrity",
+   "date": "2026-10-22",
+   "recording": "https://www.youtube.com/watch?v=gUzXlDycGPI"
+  },
+  {
+   "file": "ai-and-legal-ethics-in-public-service.md",
+   "page": "https://innovate-us.org/ai-and-legal-ethics-in-public-service",
+   "title": "AI and Legal Ethics in Public Service",
+   "date": "2026-10-21",
+   "recording": "https://www.youtube.com/watch?v=x_-pb03Ftn0"
+  },
+  {
+   "file": "prediction-isnt-judgment-what-predictive-ai-canand-cannotdo.md",
+   "page": "https://innovate-us.org/prediction-isnt-judgment-what-predictive-ai-canand-cannotdo",
+   "title": "Prediction Isn't Judgment: What Predictive AI Can—and Cannot—Do",
+   "date": "2026-10-20",
+   "recording": "https://www.youtube.com/watch?v=GoMKi0N1LLw"
+  },
+  {
+   "file": "ai-tools-showcase-whats-out-there-and-how-to-evaluate-it.md",
+   "page": "https://innovate-us.org/ai-tools-showcase-whats-out-there-and-how-to-evaluate-it",
+   "title": "AI Tools Showcase — What's Out There and How to Evaluate It",
+   "date": "2026-10-19",
+   "recording": "https://www.youtube.com/watch?v=hRdjhYdSmi4"
+  },
+  {
+   "file": "health-information-in-the-ai-era-combating-misinformation-and-reaching-the-public.md",
+   "page": "https://innovate-us.org/health-information-in-the-ai-era-combating-misinformation-and-reaching-the-public",
+   "title": "Health Information in the AI Era: Combating Misinformation and Reaching the Public",
+   "date": "2026-10-15",
+   "recording": "https://www.youtube.com/watch?v=Niboh7tkz3E"
+  },
+  {
+   "file": "ai-in-practice-how-public-sector-lawyers-are-using-ai.md",
+   "page": "https://innovate-us.org/ai-in-practice-how-public-sector-lawyers-are-using-ai",
+   "title": "AI in Practice: How Public-Sector Lawyers Are Using AI",
+   "date": "2026-10-14",
+   "recording": "https://www.youtube.com/watch?v=QqEHMTRFCwI"
+  },
+  {
+   "file": "the-basics-and-the-breakthrough-opportunities.md",
+   "page": "https://innovate-us.org/the-basics-and-the-breakthrough-opportunities",
+   "title": "The Basics and the Breakthrough Opportunities",
+   "date": "2026-10-08",
+   "recording": "https://www.youtube.com/watch?v=Z2H2NWmjbkg"
+  },
+  {
+   "file": "principles-for-public-sector-ai-evaluation.md",
+   "page": "https://innovate-us.org/principles-for-public-sector-ai-evaluation",
+   "title": "Principles for Public-Sector AI Evaluation",
+   "date": "2026-10-06",
+   "recording": "https://www.youtube.com/watch?v=M6w0EZfdS6E"
+  },
+  {
+   "file": "ai-across-the-procurement-lifecycle-where-does-it-actually-fit.md",
+   "page": "https://innovate-us.org/ai-across-the-procurement-lifecycle-where-does-it-actually-fit",
+   "title": "AI Across the Procurement Lifecycle — Where Does It Actually Fit?",
+   "date": "2026-10-05",
+   "recording": "https://www.youtube.com/watch?v=2R9_YAW3Cx0"
+  },
+  {
+   "file": "try-before-and-after-you-buy.md",
+   "page": "https://innovate-us.org/try-before-and-after-you-buy",
+   "title": "Try Before and After You Buy",
+   "date": "2026-09-29",
+   "recording": "https://www.youtube.com/watch?v=R2JPKppLZJ8"
+  },
+  {
+   "file": "getting-started-without-getting-overwhelmed.md",
+   "page": "https://innovate-us.org/getting-started-without-getting-overwhelmed",
+   "title": "Getting Started Without Getting Overwhelmed - How procurement teams are taking their first AI steps",
+   "date": "2026-09-28",
+   "recording": "https://www.youtube.com/watch?v=epaktOdEVr0"
+  },
+  {
+   "file": "policy-choices-investment-strategies-and-governance.md",
+   "page": "https://innovate-us.org/policy-choices-investment-strategies-and-governance",
+   "title": "Policy Choices, Investment Strategies, and Governance",
+   "date": "2026-09-24",
+   "recording": "https://www.youtube.com/watch?v=Y2fifFnGkM4"
+  },
+  {
+   "file": "comparing-humans-ai-and-human-ai-teams.md",
+   "page": "https://innovate-us.org/comparing-humans-ai-and-human-ai-teams",
+   "title": "Comparing Humans, AI, and Human-AI Teams",
+   "date": "2026-09-22",
+   "recording": "https://www.youtube.com/watch?v=QhaMpiqFkJc"
+  },
+  {
+   "file": "using-ai-to-improve-energy-and-environmental-systems.md",
+   "page": "https://innovate-us.org/using-ai-to-improve-energy-and-environmental-systems",
+   "title": "Using AI to Improve Energy and Environmental Systems",
+   "date": "2026-09-17",
+   "recording": "https://www.youtube.com/watch?v=CrDKFHnfcZs"
+  },
+  {
+   "file": "measuring-what-matters.md",
+   "page": "https://innovate-us.org/measuring-what-matters",
+   "title": "Measuring What Matters",
+   "date": "2026-09-15",
+   "recording": "https://www.youtube.com/watch?v=_fYtQ_IycB8"
+  },
+  {
+   "file": "ai-data-centers-and-growing-resource-demands.md",
+   "page": "https://innovate-us.org/ai-data-centers-and-growing-resource-demands",
+   "title": "AI, Data Centers, and Growing Resource Demands",
+   "date": "2026-09-10",
+   "recording": "https://www.youtube.com/watch?v=t20PqbfT1SE"
+  },
+  {
+   "file": "why-measuring-ai-is-hard.md",
+   "page": "https://innovate-us.org/why-measuring-ai-is-hard",
+   "title": "Why Measuring AI Is Hard",
+   "date": "2026-09-08",
+   "recording": "https://www.youtube.com/watch?v=vse9xdXylBo"
+  },
+  {
+   "file": "the-ai-solution-smarter-tools-for-public-call-centers.md",
+   "page": "https://innovate-us.org/the-ai-solution-smarter-tools-for-public-call-centers",
+   "title": "Helping the Helpers: AI Tools for Frontline Resident Service",
+   "date": "2026-07-15",
+   "recording": "https://www.youtube.com/watch?v=AAxtoXbmAn0"
+  },
+  {
+   "file": "measuring-progress-and-adjusting-course-data-evaluation-and-adaptive-management-in-practice.md",
+   "page": "https://innovate-us.org/measuring-progress-and-adjusting-course-data-evaluation-and-adaptive-management-in-practice",
+   "title": "How Government Acts: Putting Data to Work",
+   "date": "2026-07-14",
+   "recording": "https://www.youtube.com/watch?v=99PE4aLzm-Q"
+  },
+  {
+   "file": "making-government-work-better-an-introduction-to-program-evaluation-continuous-improvement-and-adaptive-management.md",
+   "page": "https://innovate-us.org/making-government-work-better-an-introduction-to-program-evaluation-continuous-improvement-and-adaptive-management",
+   "title": "How Government Learns: Building the Feedback Loop",
+   "date": "2026-07-13",
+   "recording": "https://www.youtube.com/watch?v=Gyi1Lu7XC9c"
+  },
+  {
+   "file": "understanding-the-frontline-of-resident-service.md",
+   "page": "https://innovate-us.org/understanding-the-frontline-of-resident-service",
+   "title": "Inside the Modernization of High-Volume Call Centers",
+   "date": "2026-07-08",
+   "recording": "https://www.youtube.com/watch?v=w6U2K1BNvuc"
+  },
+  {
+   "file": "what-good-looks-like-designing-effective-public-call-centers.md",
+   "page": "https://innovate-us.org/what-good-looks-like-designing-effective-public-call-centers",
+   "title": "What Responsive Government Looks Like: Designing Effective Public Contact Centers",
+   "date": "2026-07-01",
+   "recording": "https://www.youtube.com/watch?v=A8aqqGabCkE"
+  },
+  {
+   "file": "invisible-barriers.md",
+   "page": "https://innovate-us.org/invisible-barriers",
+   "title": "Invisible Barriers: Disability Rights and Public Sector AI",
+   "date": "2026-06-25",
+   "recording": "https://www.youtube.com/watch?v=W3yNzJ-UDW8"
+  },
+  {
+   "file": "power-place-ai.md",
+   "page": "https://innovate-us.org/power-place-ai",
+   "title": "Power, Place, and AI: Energy, Environment, and AI Data Centers",
+   "date": "2026-06-23",
+   "recording": "https://www.youtube.com/watch?v=KcU2wKHvlx0"
+  },
+  {
+   "file": "prompting-lab-the-elements-of-a-good-prompt-workshop-description.md",
+   "page": "https://innovate-us.org/prompting-lab-the-elements-of-a-good-prompt-workshop-description",
+   "title": "Prompting Lab: The Elements of a Good Prompt",
+   "date": "2026-06-12",
+   "recording": "https://www.youtube.com/watch?v=qocBXWlMGac"
+  },
+  {
+   "file": "beyond-displacement-building-an-ai-ready-workforce.md",
+   "page": "https://innovate-us.org/beyond-displacement-building-an-ai-ready-workforce",
+   "title": "Beyond Displacement: Building an AI-Ready Workforce",
+   "date": "2026-06-11",
+   "recording": "https://www.youtube.com/watch?v=3RFNVusazHQ"
+  },
+  {
+   "file": "ai-legal-products-showcase.md",
+   "page": "https://innovate-us.org/ai-legal-products-showcase",
+   "title": "AI Legal Products Showcase",
+   "date": "2026-05-27",
+   "recording": "https://www.youtube.com/watch?v=cq3A73gJirQ"
+  },
+  {
+   "file": "enabling-great-performance.md",
+   "page": "https://innovate-us.org/enabling-great-performance",
+   "title": "Enabling great performance",
+   "date": "2026-05-22",
+   "recording": "https://www.youtube.com/watch?v=93MTRrlWc3w"
+  },
+  {
+   "file": "hiring-for-ux-roles-and-building-agency-ux-practices.md",
+   "page": "https://innovate-us.org/hiring-for-ux-roles-and-building-agency-ux-practices",
+   "title": "Hiring for UX Roles and Building Agency UX Practices",
+   "date": "2026-05-21",
+   "recording": "https://www.youtube.com/watch?v=yOtbF0QPG_k"
+  },
+  {
+   "file": "crafting-ai-use-policies.md",
+   "page": "https://innovate-us.org/crafting-ai-use-policies",
+   "title": "Crafting AI Use Policies",
+   "date": "2026-05-20",
+   "recording": "https://www.youtube.com/watch?v=7Fn9voErstU"
+  },
+  {
+   "file": "giving-and-receiving-feedback.md",
+   "page": "https://innovate-us.org/giving-and-receiving-feedback",
+   "title": "Giving and receiving feedback",
+   "date": "2026-05-18",
+   "recording": "https://www.youtube.com/watch?v=Ld3sCjMYvKo"
+  },
+  {
+   "file": "session-6.md",
+   "page": "https://innovate-us.org/session-6",
+   "title": "Understanding personal strengths",
+   "date": "2026-05-15",
+   "recording": "https://www.youtube.com/watch?v=pjL24GAUBVk"
+  },
+  {
+   "file": "about-data-centers.md",
+   "page": "https://innovate-us.org/about-data-centers",
+   "title": "Ten Things To Know About Data Centers",
+   "date": "2026-05-14",
+   "recording": "https://www.youtube.com/watch?v=HmlZJ8kBTC4"
+  },
+  {
+   "file": "defining-problem-spaces-and-developing-a-ux-plan.md",
+   "page": "https://innovate-us.org/defining-problem-spaces-and-developing-a-ux-plan",
+   "title": "Defining Problem Spaces and Developing a UX Plan",
+   "date": "2026-05-14",
+   "recording": "https://www.youtube.com/watch?v=SwQV88gOECI"
+  },
+  {
+   "file": "ai-and-legal-ethics.md",
+   "page": "https://innovate-us.org/ai-and-legal-ethics",
+   "title": "AI and Legal Ethics",
+   "date": "2026-05-13",
+   "recording": "https://www.youtube.com/watch?v=VN4oejHGdQs"
+  },
+  {
+   "file": "session-5.md",
+   "page": "https://innovate-us.org/session-5",
+   "title": "Building a team",
+   "date": "2026-05-08",
+   "recording": "https://www.youtube.com/watch?v=hZPTmBWA8_Y"
+  },
+  {
+   "file": "ai-basics-for-public-sector-legal-professionals.md",
+   "page": "https://innovate-us.org/ai-basics-for-public-sector-legal-professionals",
+   "title": "AI Basics for Public Sector Legal Professionals",
+   "date": "2026-05-06",
+   "recording": "https://www.youtube.com/watch?v=_gkefhTEjDQ"
+  },
+  {
+   "file": "session-4.md",
+   "page": "https://innovate-us.org/session-4",
+   "title": "Creating psychological safety",
+   "date": "2026-05-04",
+   "recording": "https://www.youtube.com/watch?v=b-q0Pfi0rc4"
+  },
+  {
+   "file": "using-source-grounded-ai-to-turn-sources-into-presentation-video-and-oral-communications.md",
+   "page": "https://innovate-us.org/using-source-grounded-ai-to-turn-sources-into-presentation-video-and-oral-communications",
+   "title": "Using Source-Grounded AI to Turn Sources into Presentation, Video, and Oral Communications",
+   "date": "2026-05-01",
+   "recording": "https://www.youtube.com/watch?v=x4p7tK4rgs0"
+  },
+  {
+   "file": "co-designing-with-communities-building-ai-tools-with-residents-and-frontline-staff.md",
+   "page": "https://innovate-us.org/co-designing-with-communities-building-ai-tools-with-residents-and-frontline-staff",
+   "title": "Co-Designing with Communities: Building AI Tools with Residents and Frontline Staff",
+   "date": "2026-04-30",
+   "recording": "https://www.youtube.com/watch?v=J_PdPcSO9n4"
+  },
+  {
+   "file": "ux-fundamentals-usdr.md",
+   "page": "https://innovate-us.org/ux-fundamentals-usdr",
+   "title": "UX Fundamentals and Why It Matters in Government",
+   "date": "2026-04-30",
+   "recording": "https://www.youtube.com/watch?v=F-x25n4kV0Q"
+  },
+  {
+   "file": "simpler-services-stronger-access-designing-inclusive-systems-with-ai.md",
+   "page": "https://innovate-us.org/simpler-services-stronger-access-designing-inclusive-systems-with-ai",
+   "title": "Simpler Services, Stronger Access: Designing Better Systems with AI",
+   "date": "2026-04-27",
+   "recording": "https://www.youtube.com/watch?v=2bty2lOmjdM"
+  },
+  {
+   "file": "using-source-grounded-ai-to-turn-sources-into-written-and-visual-communications.md",
+   "page": "https://innovate-us.org/using-source-grounded-ai-to-turn-sources-into-written-and-visual-communications",
+   "title": "Using Source-Grounded AI to Turn Sources into Written and Visual Communications",
+   "date": "2026-04-24",
+   "recording": "https://www.youtube.com/watch?v=qdwtd9d2xI0"
+  },
+  {
+   "file": "crisis-engineering-for-public-systems-designing-resilience-under-pressure.md",
+   "page": "https://innovate-us.org/crisis-engineering-for-public-systems-designing-resilience-under-pressure",
+   "title": "Crisis Engineering for Public Systems: Designing Resilience Under Pressure",
+   "date": "2026-04-21",
+   "recording": "https://www.youtube.com/watch?v=f6I6eA3IAPE"
+  },
+  {
+   "file": "innovations-in-action-inspiring-projects-from-around-the-country.md",
+   "page": "https://innovate-us.org/innovations-in-action-inspiring-projects-from-around-the-country",
+   "title": "Innovations in Action: Inspiring projects from around the country",
+   "date": "2026-04-20",
+   "recording": "https://www.youtube.com/watch?v=b6vp5nwCd48"
+  },
+  {
+   "file": "getting-started-with-source-grounded-ai.md",
+   "page": "https://innovate-us.org/getting-started-with-source-grounded-ai",
+   "title": "Getting Started With Source-Grounded AI",
+   "date": "2026-04-17",
+   "recording": "https://www.youtube.com/watch?v=_f8ll2doV4Y"
+  },
+  {
+   "file": "building-ai-ready-open-data.md",
+   "page": "https://innovate-us.org/building-ai-ready-open-data",
+   "title": "Building AI-Ready Open Data",
+   "date": "2026-04-15",
+   "recording": "https://www.youtube.com/watch?v=ogpbSR8KkwM"
+  },
+  {
+   "file": "the-identity-challenge-tackling-user-disambiguation-and-data-integration-across-programs.md",
+   "page": "https://innovate-us.org/the-identity-challenge-tackling-user-disambiguation-and-data-integration-across-programs",
+   "title": "The Identity Challenge: Tackling User Disambiguation and Data Integration Across Programs",
+   "date": "2026-04-13",
+   "recording": "https://www.youtube.com/watch?v=jeVnawryyTM"
+  },
+  {
+   "file": "governing-and-funding-public-ai-standards-oversight-and-sustainable-investment.md",
+   "page": "https://innovate-us.org/governing-and-funding-public-ai-standards-oversight-and-sustainable-investment",
+   "title": "Governing and Funding Public AI: Standards, Oversight, and Sustainable Investment",
+   "date": "2026-04-08",
+   "recording": "https://www.youtube.com/watch?v=K8XZpKAQnsk"
+  },
+  {
+   "file": "tools-for-innovation-service-blueprinting-101.md",
+   "page": "https://innovate-us.org/tools-for-innovation-service-blueprinting-101",
+   "title": "Tools for Innovation: Service Blueprinting 101",
+   "date": "2026-04-02",
+   "recording": "https://www.youtube.com/watch?v=-hhKA7ZZCfU"
+  },
+  {
+   "file": "ai-sovereignty-sweden-switzerland-and-beyond.md",
+   "page": "https://innovate-us.org/ai-sovereignty-sweden-switzerland-and-beyond",
+   "title": "AI Sovereignty: Sweden, Switzerland, Spain and Beyond",
+   "date": "2026-04-01",
+   "recording": "https://www.youtube.com/watch?v=J6tS32ec12s"
+  },
+  {
+   "file": "dont-think-of-a-robot.md",
+   "page": "https://innovate-us.org/dont-think-of-a-robot",
+   "title": "Don't Think of a Robot: Low-Tech Questions for AI Planning",
+   "date": "2026-03-31",
+   "recording": "https://www.youtube.com/watch?v=2GRiPqYm7DM"
+  },
+  {
+   "file": "responsible-ai-in-practice.md",
+   "page": "https://innovate-us.org/responsible-ai-in-practice",
+   "title": "Responsible AI in Practice",
+   "date": "2026-03-30",
+   "recording": "https://www.youtube.com/watch?v=s8PZ506rmuI"
+  },
+  {
+   "file": "ai-for-coding-from-zero-experience-to-a-working-website.md",
+   "page": "https://innovate-us.org/ai-for-coding-from-zero-experience-to-a-working-website",
+   "title": "AI for Coding: From Zero Experience to a Working Website",
+   "date": "2026-03-27",
+   "recording": "https://www.youtube.com/watch?v=LIIviyKZ3s4"
+  },
+  {
+   "file": "whos-afraid-of-agentic-ai-how-to-compare-purchase-and-deploy-agents-responsibly.md",
+   "page": "https://innovate-us.org/whos-afraid-of-agentic-ai-how-to-compare-purchase-and-deploy-agents-responsibly",
+   "title": "Who's Afraid of Agentic AI? How to Compare, Purchase, and Deploy Agents Responsibly",
+   "date": "2026-03-26",
+   "recording": "https://www.youtube.com/watch?v=Vq4ZpdF5Sdw"
+  },
+  {
+   "file": "state-and-local-pathways-to-building-and-buying-public-ai.md",
+   "page": "https://innovate-us.org/state-and-local-pathways-to-building-and-buying-public-ai",
+   "title": "State and Local Pathways to Building and Buying Public AI",
+   "date": "2026-03-25",
+   "recording": "https://www.youtube.com/watch?v=6qg1NDd7CFQ"
+  },
+  {
+   "file": "ai-101-for-human-services-leaders.md",
+   "page": "https://innovate-us.org/ai-101-for-human-services-leaders",
+   "title": "AI 101 for Human Services Leaders",
+   "date": "2026-03-23",
+   "recording": "https://www.youtube.com/watch?v=MEZLb5EOZG4"
+  },
+  {
+   "file": "integrating-feedback-loops-and-iteration-in-policy-implementation.md",
+   "page": "https://innovate-us.org/integrating-feedback-loops-and-iteration-in-policy-implementation",
+   "title": "Integrating Feedback Loops and Iteration in Policy Implementation",
+   "date": "2026-03-19",
+   "recording": "https://www.youtube.com/watch?v=NXMn9QxOda0"
+  },
+  {
+   "file": "the-public-option-rethinking-ai-infrastructure-for-the-common-good.md",
+   "page": "https://innovate-us.org/the-public-option-rethinking-ai-infrastructure-for-the-common-good",
+   "title": "The Public Option: Rethinking AI Infrastructure for the Common Good",
+   "date": "2026-03-18",
+   "recording": "https://www.youtube.com/watch?v=vBPeq-vrP_U"
+  },
+  {
+   "file": "leveraging-ai-to-use-open-data-a-city-of-boston-case.md",
+   "page": "https://innovate-us.org/leveraging-ai-to-use-open-data-a-city-of-boston-case",
+   "title": "Using AI to Make Open Data Useful: Lessons from the City of Boston",
+   "date": "2026-03-17",
+   "recording": "https://www.youtube.com/watch?v=f-1uuMYhYyU"
+  },
+  {
+   "file": "fighting-fire-with-fire-combating-disinformation-with-ai.md",
+   "page": "https://innovate-us.org/fighting-fire-with-fire-combating-disinformation-with-ai",
+   "title": "Fighting Fire with Fire: Combating Disinformation with AI",
+   "date": "2026-03-12",
+   "recording": "https://www.youtube.com/watch?v=JkBdpkHOQS8"
+  },
+  {
+   "file": "what-is-public-ai-and-why-it-matters.md",
+   "page": "https://innovate-us.org/what-is-public-ai-and-why-it-matters",
+   "title": "What Is Public AI and Why It Matters",
+   "date": "2026-03-11",
+   "recording": "https://www.youtube.com/watch?v=4I2Kt9XPHxQ"
+  },
+  {
+   "file": "open-data-as-a-foundation-for-ai-innovation.md",
+   "page": "https://innovate-us.org/open-data-as-a-foundation-for-ai-innovation",
+   "title": "Open Data as a Foundation for AI Innovation",
+   "date": "2026-03-06",
+   "recording": "https://www.youtube.com/watch?v=E07-yDhgBbU"
+  },
+  {
+   "file": "managing-media-relationships-and-missteps.md",
+   "page": "https://innovate-us.org/managing-media-relationships-and-missteps",
+   "title": "Managing Media Relationships and Missteps",
+   "date": "2026-03-05",
+   "recording": "https://www.youtube.com/watch?v=eHAm_6YXGJw"
+  },
+  {
+   "file": "how-governments-are-buying-ai-now-opportunities-risks-and-leverage.md",
+   "page": "https://innovate-us.org/how-governments-are-buying-ai-now-opportunities-risks-and-leverage",
+   "title": "How Governments Are Buying AI Now: Opportunities, Risks, and Leverage",
+   "date": "2026-03-04",
+   "recording": "https://www.youtube.com/watch?v=qyR2AWHwqHs"
+  },
+  {
+   "file": "navigating-crisis-communications-with-confidence.md",
+   "page": "https://innovate-us.org/navigating-crisis-communications-with-confidence",
+   "title": "Navigating Crisis Communications with Confidence",
+   "date": "2026-03-03",
+   "recording": "https://www.youtube.com/watch?v=ORudMHD3QNI"
+  },
+  {
+   "file": "how-not-to-buy-stupid-ai-a-practical-guide-to-evaluating-ai-products-and-tools.md",
+   "page": "https://innovate-us.org/how-not-to-buy-stupid-ai-a-practical-guide-to-evaluating-ai-products-and-tools",
+   "title": "How Not to Buy Stupid AI: A Practical Guide to Evaluating AI Products and Tools",
+   "date": "2026-03-02",
+   "recording": "https://www.youtube.com/watch?v=KTWpAWBLino"
+  },
+  {
+   "file": "effective-use-of-social-media-storytelling-trust-and-institutional-brand.md",
+   "page": "https://innovate-us.org/effective-use-of-social-media-storytelling-trust-and-institutional-brand",
+   "title": "Effective Use of Social Media: Storytelling, Trust, and Institutional Brand",
+   "date": "2026-02-26",
+   "recording": "https://www.youtube.com/watch?v=CTXbcXrWKBE"
+  },
+  {
+   "file": "introducing-grantwell-using-ai-for-municipal-technical-assistance.md",
+   "page": "https://innovate-us.org/introducing-grantwell-using-ai-for-municipal-technical-assistance",
+   "title": "Introducing Grantwell: Using AI for Municipal Technical Assistance",
+   "date": "2026-02-25",
+   "recording": "https://www.youtube.com/watch?v=IUbjzmumIp0"
+  },
+  {
+   "file": "beyond-yes-and-navigating-polarities-for-government-innovation.md",
+   "page": "https://innovate-us.org/beyond-yes-and-navigating-polarities-for-government-innovation",
+   "title": "Beyond Yes And - Navigating Polarities for Government Innovation",
+   "date": "2026-02-11",
+   "recording": "https://www.youtube.com/watch?v=42IC0KRixJs"
+  },
+  {
+   "file": "human-centered-ai-what-happens-when-ai-is-built-with-families-not-just-for-them.md",
+   "page": "https://innovate-us.org/human-centered-ai-what-happens-when-ai-is-built-with-families-not-just-for-them",
+   "title": "Human-Centered AI: What Happens When AI Is Built With Families, Not Just for Them",
+   "date": "2026-02-10",
+   "recording": "https://www.youtube.com/watch?v=aQK8eQLP8bc"
+  },
+  {
+   "file": "ai-for-product-management-hands-on-prompting-for-government-teams.md",
+   "page": "https://innovate-us.org/ai-for-product-management-hands-on-prompting-for-government-teams",
+   "title": "AI for Product Management: Hands-On Prompting for Government Teams",
+   "date": "2026-02-06",
+   "recording": "https://www.youtube.com/watch?v=3G6mzDsCz14"
+  },
+  {
+   "file": "regulating-algorithms-what-governments-around-the-world-are-doingand-what-public-servants-should-know.md",
+   "page": "https://innovate-us.org/regulating-algorithms-what-governments-around-the-world-are-doingand-what-public-servants-should-know",
+   "title": "Regulating Algorithms: What Governments Around the World Are Doing—and What Public Servants Should know",
+   "date": "2026-02-04",
+   "recording": "https://www.youtube.com/watch?v=aQj-xHKTF6A"
+  },
+  {
+   "file": "explaining-public-service-strategies-for-clear-credible-communication.md",
+   "page": "https://innovate-us.org/explaining-public-service-strategies-for-clear-credible-communication",
+   "title": "Explaining Public Service: Strategies for Clear, Credible Communication",
+   "date": "2026-02-03",
+   "recording": "https://www.youtube.com/watch?v=LkOEcua78UY"
+  },
+  {
+   "file": "from-expertise-to-impact-a-practical-guide-to-informing-and-influencing-policy.md",
+   "page": "https://innovate-us.org/from-expertise-to-impact-a-practical-guide-to-informing-and-influencing-policy",
+   "title": "From Expertise to Impact: A Practical Guide to Informing and Influencing Policy",
+   "date": "2026-02-02",
+   "recording": "https://www.youtube.com/watch?v=bmGyxejhkYg"
+  },
+  {
+   "file": "systems-for-success-rewiring-agencies-to-deliver-at-speed-and-scale.md",
+   "page": "https://innovate-us.org/systems-for-success-rewiring-agencies-to-deliver-at-speed-and-scale",
+   "title": "Systems for Success: Rewiring Agencies to Deliver at Speed and Scale",
+   "date": "2026-01-29",
+   "recording": "https://www.youtube.com/watch?v=n5gYd1FuQWQ"
+  },
+  {
+   "file": "telling-public-stories-with-data.md",
+   "page": "https://innovate-us.org/telling-public-stories-with-data",
+   "title": "Telling Public Stories with Data",
+   "date": "2026-01-27",
+   "recording": "https://www.youtube.com/watch?v=SuE7q5OedHE"
+  },
+  {
+   "file": "reimagining-public-institutions-rethinking-leadership-for-organizational-transformation.md",
+   "page": "https://innovate-us.org/reimagining-public-institutions-rethinking-leadership-for-organizational-transformation",
+   "title": "Reimagining Public Institutions: Rethinking Leadership for Organizational Transformation",
+   "date": "2026-01-26",
+   "recording": "https://www.youtube.com/watch?v=jE0-ZLU-n9c"
+  },
+  {
+   "file": "using-generative-ai-to-improve-everyday-workflows-for-public-professionals.md",
+   "page": "https://innovate-us.org/using-generative-ai-to-improve-everyday-workflows-for-public-professionals",
+   "title": "Using Generative AI to Improve Everyday Workflows for Public Professionals",
+   "date": "2026-01-23",
+   "recording": "https://www.youtube.com/watch?v=uTzlnDq3SCE"
+  },
+  {
+   "file": "prediction-isnt-intelligence-how-predictive-models-really-work-in-government.md",
+   "page": "https://innovate-us.org/prediction-isnt-intelligence-how-predictive-models-really-work-in-government",
+   "title": "Prediction Isn’t Intelligence: How Predictive Models Really Work in Government",
+   "date": "2026-01-21",
+   "recording": "https://www.youtube.com/watch?v=nJxKODRJ_sI"
+  },
+  {
+   "file": "welcome-to-the-prompting-lab-a-practice-space-for-public-sector-ai-use.md",
+   "page": "https://innovate-us.org/welcome-to-the-prompting-lab-a-practice-space-for-public-sector-ai-use",
+   "title": "Welcome to the Prompting Lab: A Practice Space for Public Sector AI Use",
+   "date": "2026-01-16",
+   "recording": "https://www.youtube.com/watch?v=7TzHVObJ4M0"
+  },
+  {
+   "file": "effective-communication-for-the-public-good.md",
+   "page": "https://innovate-us.org/effective-communication-for-the-public-good",
+   "title": "Effective Communication for the Public Good",
+   "date": "2026-01-14",
+   "recording": "https://www.youtube.com/watch?v=tnHYJSaw-H4"
+  },
+  {
+   "file": "after-101-building-confidence-and-capability-with-generative-ai.md",
+   "page": "https://innovate-us.org/after-101-building-confidence-and-capability-with-generative-ai",
+   "title": "After 101: Building Confidence and Capability with Generative AI",
+   "date": "2026-01-13",
+   "recording": "https://www.youtube.com/watch?v=sXhOFDQrTQA"
+  },
+  {
+   "file": "ai-governance-innovations-2025-reflections-and-the-2026-roadmap.md",
+   "page": "https://innovate-us.org/ai-governance-innovations-2025-reflections-and-the-2026-roadmap",
+   "title": "AI Governance Innovations: 2025 Reflections & the 2026 Roadmap",
+   "date": "2026-01-09",
+   "recording": "https://www.youtube.com/watch?v=ck58SuQ7q_o"
+  },
+  {
+   "file": "deliberating-with-the-public.md",
+   "page": "https://innovate-us.org/deliberating-with-the-public",
+   "title": "Deliberating with the Public: Democratic Engagement Series Wrap up",
+   "date": "2025-12-18",
+   "recording": "https://www.youtube.com/watch?v=-cJd1B8Vvr0"
+  },
+  {
+   "file": "co-creating-with-the-multi-lingual-communities.md",
+   "page": "https://innovate-us.org/co-creating-with-the-multi-lingual-communities",
+   "title": "Co-Creating with the Multi-Lingual Communities",
+   "date": "2025-12-10",
+   "recording": "https://www.youtube.com/watch?v=u_5127f4G-A"
+  },
+  {
+   "file": "thinking-like-a-reporter-what-makes-news.md",
+   "page": "https://innovate-us.org/thinking-like-a-reporter-what-makes-news",
+   "title": "Thinking Like a Reporter — What Makes News",
+   "date": "2025-12-09",
+   "recording": "https://www.youtube.com/watch?v=YJRvgC_NZNQ"
+  },
+  {
+   "file": "listening-to-the-public-with-ai.md",
+   "page": "https://innovate-us.org/listening-to-the-public-with-ai",
+   "title": "Listening to the Public with AI",
+   "date": "2025-12-03",
+   "recording": "https://www.youtube.com/watch?v=Ionyyy2CW48"
+  },
+  {
+   "file": "facial-recognition-applications-risks-and-limits.md",
+   "page": "https://innovate-us.org/facial-recognition-applications-risks-and-limits",
+   "title": "Facial Recognition: Applications, Risks, and Limits",
+   "date": "2025-11-20",
+   "recording": "https://www.youtube.com/watch?v=0_63s-9vfog"
+  },
+  {
+   "file": "inviting-public-comments-summarizing-public-comments-responding-to-public-comments.md",
+   "page": "https://innovate-us.org/inviting-public-comments-summarizing-public-comments-responding-to-public-comments",
+   "title": "Ask Me Anything: Inviting, Summarizing and Responding to Public Comments",
+   "date": "2025-11-18",
+   "recording": "https://www.youtube.com/watch?v=VXDuFnCS1HM"
+  },
+  {
+   "file": "ai-assisted-writing-lessons-from-the-field.md",
+   "page": "https://innovate-us.org/ai-assisted-writing-lessons-from-the-field",
+   "title": "AI-Assisted Writing: Lessons from the Field",
+   "date": "2025-11-17",
+   "recording": "https://www.youtube.com/watch?v=s4J-UxVL2MI"
+  },
+  {
+   "file": "what-gets-measured-gets-done-unlocking-city-level-health-data-for-smarter-decisions.md",
+   "page": "https://innovate-us.org/what-gets-measured-gets-done-unlocking-city-level-health-data-for-smarter-decisions",
+   "title": "What Gets Measured Gets Done: Unlocking City-Level Health Data for Smarter Decisions",
+   "date": "2025-11-13",
+   "recording": "https://www.youtube.com/watch?v=GC7BLvjPih0"
+  },
+  {
+   "file": "solving-problems-with-the-public.md",
+   "page": "https://innovate-us.org/solving-problems-with-the-public",
+   "title": "Solving Problems with the Public",
+   "date": "2025-11-10",
+   "recording": "https://www.youtube.com/watch?v=LiAJwT8b9mc"
+  },
+  {
+   "file": "smarter-ai-procurement-lessons-pitfalls-and-tools-for-public-sector-leaders.md",
+   "page": "https://innovate-us.org/smarter-ai-procurement-lessons-pitfalls-and-tools-for-public-sector-leaders",
+   "title": "Smarter AI Procurement: Lessons, Pitfalls, and Tools for Public Sector Leaders",
+   "date": "2025-10-30",
+   "recording": "https://www.youtube.com/watch?v=1lDL6fk5bSU"
+  },
+  {
+   "file": "citizen-assemblies-and-ai.md",
+   "page": "https://innovate-us.org/citizen-assemblies-and-ai",
+   "title": "Citizen Assemblies and AI",
+   "date": "2025-10-29",
+   "recording": "https://www.youtube.com/watch?v=dyxA1Q84wdM"
+  },
+  {
+   "file": "predictive-policing-and-algorithmic-bias.md",
+   "page": "https://innovate-us.org/predictive-policing-and-algorithmic-bias",
+   "title": "Predictive Policing and Algorithmic Bias",
+   "date": "2025-10-29",
+   "recording": "https://www.youtube.com/watch?v=JP3gPn9BxOI"
+  },
+  {
+   "file": "by-the-people-for-the-people-with-the-people-design-for-government.md",
+   "page": "https://innovate-us.org/by-the-people-for-the-people-with-the-people-design-for-government",
+   "title": "By the People, For the People, With the People – Design for Government",
+   "date": "2025-10-22",
+   "recording": "https://www.youtube.com/watch?v=ACTsaHltKqg"
+  },
+  {
+   "file": "defining-problems-with-the-public.md",
+   "page": "https://innovate-us.org/defining-problems-with-the-public",
+   "title": "Defining Problems with the Public",
+   "date": "2025-10-16",
+   "recording": "https://www.youtube.com/watch?v=TD75M3-uH64"
+  },
+  {
+   "file": "smart-data-fair-cities-evidence-based-approaches-to-city-management.md",
+   "page": "https://innovate-us.org/smart-data-fair-cities-evidence-based-approaches-to-city-management",
+   "title": "Smart Data, Fair Cities: Evidence-Based Approaches to City Management",
+   "date": "2025-10-16",
+   "recording": "https://www.youtube.com/watch?v=-g-vVK9YLNY"
+  },
+  {
+   "file": "ai-101-for-communicators-what-you-need-to-know.md",
+   "page": "https://innovate-us.org/ai-101-for-communicators-what-you-need-to-know",
+   "title": "AI 101 for Communicators — What You Need to Know",
+   "date": "2025-10-15",
+   "recording": "https://www.youtube.com/watch?v=SU60Wj2jEAE"
+  },
+  {
+   "file": "hiring-reform-with-humans-at-the-center-lessons-from-st-louis-and-san-francisco.md",
+   "page": "https://innovate-us.org/hiring-reform-with-humans-at-the-center-lessons-from-st-louis-and-san-francisco",
+   "title": "Hiring Reform with Humans at the Center: Lessons from St. Louis and San Francisco",
+   "date": "2025-10-09",
+   "recording": "https://www.youtube.com/watch?v=2h-4L5RjHFA"
+  },
+  {
+   "file": "a-model-for-state-government-operators-colorados-governors-office-of-operations.md",
+   "page": "https://innovate-us.org/a-model-for-state-government-operators-colorados-governors-office-of-operations",
+   "title": "A Model for State Government “Operators” - Colorado’s Governor’s Office of Operations",
+   "date": "2025-10-08",
+   "recording": "https://www.youtube.com/watch?v=yHVB29GcXJ8"
+  },
+  {
+   "file": "welcome-to-amplify-strategy-skills-and-the-stakes-of-public-communication-today.md",
+   "page": "https://innovate-us.org/welcome-to-amplify-strategy-skills-and-the-stakes-of-public-communication-today",
+   "title": "Welcome to Amplify — Strategy, Skills, and The Stakes of Public Communication Today",
+   "date": "2025-10-07",
+   "recording": "https://www.youtube.com/watch?v=1ECUBMbZIBI"
+  },
+  {
+   "file": "stakeholder-engagement-in-ai-implementation.md",
+   "page": "https://innovate-us.org/stakeholder-engagement-in-ai-implementation",
+   "title": "Stakeholder Engagement in AI Implementation",
+   "date": "2025-10-06",
+   "recording": "https://www.youtube.com/watch?v=5gz1_TZooyY"
+  },
+  {
+   "file": "ai-in-police-operations.md",
+   "page": "https://innovate-us.org/ai-in-police-operations",
+   "title": "AI in Police Operations",
+   "date": "2025-10-01",
+   "recording": "https://www.youtube.com/watch?v=waGz9tVFPJ4"
+  },
+  {
+   "file": "designing-smarter-engagement-with-ai.md",
+   "page": "https://innovate-us.org/designing-smarter-engagement-with-ai",
+   "title": "Designing Smarter Engagement with AI",
+   "date": "2025-09-30",
+   "recording": "https://www.youtube.com/watch?v=MUiw8xNxgy4"
+  },
+  {
+   "file": "ai-policy-development.md",
+   "page": "https://innovate-us.org/ai-policy-development",
+   "title": "AI Policy Development",
+   "date": "2025-09-25",
+   "recording": "https://www.youtube.com/watch?v=z5qquBtX5ms"
+  },
+  {
+   "file": "different-ai-horses-for-different-courses-matching-tools-to-purpose.md",
+   "page": "https://innovate-us.org/different-ai-horses-for-different-courses-matching-tools-to-purpose",
+   "title": "Different AI Horses for Different Courses: Matching Tools to Purpose",
+   "date": "2025-09-24",
+   "recording": "https://www.youtube.com/watch?v=2sKTkE6R5OM"
+  },
+  {
+   "file": "leveraging-artificial-intelligence-to-enroll-in-federal-and-state-benefits.md",
+   "page": "https://innovate-us.org/leveraging-artificial-intelligence-to-enroll-in-federal-and-state-benefits",
+   "title": "Leveraging Artificial Intelligence to Enroll in Federal and State Benefits",
+   "date": "2025-09-17",
+   "recording": "https://www.youtube.com/watch?v=o1EJaZPpKs0"
+  },
+  {
+   "file": "beyond-translation-human-centered-language-access-with-ai.md",
+   "page": "https://innovate-us.org/beyond-translation-human-centered-language-access-with-ai",
+   "title": "Beyond Translation: Human-Centered Language Access with AI",
+   "date": "2025-09-15",
+   "recording": "https://www.youtube.com/watch?v=E5UysrWWZ4E"
+  },
+  {
+   "file": "why-public-engagement-why-ai.md",
+   "page": "https://innovate-us.org/why-public-engagement-why-ai",
+   "title": "Why Public Engagement ?",
+   "date": "2025-09-11",
+   "recording": "https://www.youtube.com/watch?v=mVSVbcwL5s0"
+  },
+  {
+   "file": "ai-in-action-use-cases-and-capabilities-in-law-enforcement.md",
+   "page": "https://innovate-us.org/ai-in-action-use-cases-and-capabilities-in-law-enforcement",
+   "title": "AI in Action: Use Cases and Capabilities in Law Enforcement",
+   "date": "2025-09-10",
+   "recording": "https://www.youtube.com/watch?v=jRkpUcERmGE"
+  },
+  {
+   "file": "human-in-the-loop-keeping-people-at-the-center-of-ai.md",
+   "page": "https://innovate-us.org/human-in-the-loop-keeping-people-at-the-center-of-ai",
+   "title": "Human in the Loop: Keeping People at the Center of AI",
+   "date": "2025-09-08",
+   "recording": "https://www.youtube.com/watch?v=oX-G9N5bkzk"
+  },
+  {
+   "file": "ai-fundamentals-for-public-safety.md",
+   "page": "https://innovate-us.org/ai-fundamentals-for-public-safety",
+   "title": "AI Fundamentals for Public Safety",
+   "date": "2025-09-04",
+   "recording": "https://www.youtube.com/watch?v=oX-G9N5bkzk"
+  },
+  {
+   "file": "future-ready-government-building-resilience-across-state-and-public-agencies.md",
+   "page": "https://innovate-us.org/future-ready-government-building-resilience-across-state-and-public-agencies",
+   "title": "Future-Ready Government: Building Resilience Across State and Public Agencies",
+   "date": "2025-08-26",
+   "recording": "https://www.youtube.com/watch?v=vihTNd6ItzE"
+  },
+  {
+   "file": "ux-in-government-how-to-hire-build-skills-and-grow-capacity.md",
+   "page": "https://innovate-us.org/ux-in-government-how-to-hire-build-skills-and-grow-capacity",
+   "title": "UX in Government: How to Hire, Build Skills, and Grow Capacity",
+   "date": "2025-08-21",
+   "recording": "https://www.youtube.com/watch?v=MTl5HPjZrrU"
+  },
+  {
+   "file": "from-bureaucracy-to-vitality-transforming-public-organizations.md",
+   "page": "https://innovate-us.org/from-bureaucracy-to-vitality-transforming-public-organizations",
+   "title": "From Bureaucracy to Vitality: Transforming Public Organizations",
+   "date": "2025-08-20",
+   "recording": "https://www.youtube.com/watch?v=Fl1f8aWeOek"
+  },
+  {
+   "file": "avoiding-the-government-communication-trap.md",
+   "page": "https://innovate-us.org/avoiding-the-government-communication-trap",
+   "title": "Avoiding the Government Communication Trap",
+   "date": "2025-08-12",
+   "recording": "https://www.youtube.com/watch?v=3oh8_jDe0mM"
+  },
+  {
+   "file": "chatbots-in-public-service-responsible-design-and-use.md",
+   "page": "https://innovate-us.org/chatbots-in-public-service-responsible-design-and-use",
+   "title": "Chatbots in Public Service: Responsible Design and Use",
+   "date": "2025-08-04",
+   "recording": "https://www.youtube.com/watch?v=neCiLzQ3Ols"
+  },
+  {
+   "file": "how-to-ensure-successful-ai-adoption-making-vendors-accountable-and-trustworthy.md",
+   "page": "https://innovate-us.org/how-to-ensure-successful-ai-adoption-making-vendors-accountable-and-trustworthy",
+   "title": "How to Ensure Successful AI Adoption: Making Vendors Accountable and Trustworthy",
+   "date": "2025-07-30",
+   "recording": "https://www.youtube.com/watch?v=dA4mseabPh8"
+  },
+  {
+   "file": "making-homelessness-rare-and-brief-lessons-from-the-built-for-zero-backbone-strategy.md",
+   "page": "https://innovate-us.org/making-homelessness-rare-and-brief-lessons-from-the-built-for-zero-backbone-strategy",
+   "title": "Making Homelessness Rare and Brief: Lessons from the Built for Zero Backbone Strategy",
+   "date": "2025-07-29",
+   "recording": "https://www.youtube.com/watch?v=WIvh4BeCUz4"
+  },
+  {
+   "file": "designing-ai-with-humans-in-mind-insights-on-inclusion-productivity-and-strategy.md",
+   "page": "https://innovate-us.org/designing-ai-with-humans-in-mind-insights-on-inclusion-productivity-and-strategy",
+   "title": "Designing AI with Humans in Mind: Insights on Inclusion, Productivity, and Strategy",
+   "date": "2025-07-17",
+   "recording": "https://www.youtube.com/watch?v=9sjw9bXPaPc"
+  },
+  {
+   "file": "community-engagement-for-public-professionals-communicating-scientific-and-technical-information-to-policymakers-and-the-public.md",
+   "page": "https://innovate-us.org/community-engagement-for-public-professionals-communicating-scientific-and-technical-information-to-policymakers-and-the-public",
+   "title": "Community Engagement for Public Professionals: Communicating Scientific and Technical Information to Policymakers and the Public",
+   "date": "2025-07-10",
+   "recording": "https://www.youtube.com/watch?v=QsELwJtnrCs"
+  },
+  {
+   "file": "making-digital-services-accessible-why-inclusive-design-matters-for-everyone.md",
+   "page": "https://innovate-us.org/making-digital-services-accessible-why-inclusive-design-matters-for-everyone",
+   "title": "Making Digital Services Accessible- Why Inclusive Design Matters for Everyone",
+   "date": "2025-07-09",
+   "recording": "https://www.youtube.com/watch?v=QmTgswlG1cM"
+  },
+  {
+   "file": "ai-regulation-across-borders-who-s-setting-the-rules-and-why-it-matters.md",
+   "page": "https://innovate-us.org/ai-regulation-across-borders-who-s-setting-the-rules-and-why-it-matters",
+   "title": "AI Regulation Across Borders: Who’s Setting the Rules—and Why It Matters",
+   "date": "2025-07-08",
+   "recording": "https://www.youtube.com/watch?v=6H2nj_N0fZw"
+  },
+  {
+   "file": "community-engagement-for-public-professionals-surveys.md",
+   "page": "https://innovate-us.org/community-engagement-for-public-professionals-surveys",
+   "title": "Community Engagement for Public Professionals: Surveys",
+   "date": "2025-06-26",
+   "recording": "https://www.youtube.com/watch?v=D3O2au2NzjY"
+  },
+  {
+   "file": "building-better-access-portland-s-gen-ai-pilot-for-smarter-permitting-appointments.md",
+   "page": "https://innovate-us.org/building-better-access-portland-s-gen-ai-pilot-for-smarter-permitting-appointments",
+   "title": "Building Better Access: Portland’s GenAI Pilot for Smarter Permitting Appointments",
+   "date": "2025-06-24",
+   "recording": "https://www.youtube.com/watch?v=209ebOR-5kM"
+  },
+  {
+   "file": "leading-through-reform-strategies-to-engage-resistant-teams.md",
+   "page": "https://innovate-us.org/leading-through-reform-strategies-to-engage-resistant-teams",
+   "title": "Leading Through Reform: Strategies to Engage Complex Teams",
+   "date": "2025-06-18",
+   "recording": "https://www.youtube.com/watch?v=33HOhFLFYdQ"
+  },
+  {
+   "file": "community-engagement-for-public-professionals-focus-groups.md",
+   "page": "https://innovate-us.org/community-engagement-for-public-professionals-focus-groups",
+   "title": "Community Engagement for Public Professionals: Focus Groups",
+   "date": "2025-06-17",
+   "recording": "https://www.youtube.com/watch?v=WLefZPDqWpE"
+  },
+  {
+   "file": "community-engagement-for-public-professionals-interviews.md",
+   "page": "https://innovate-us.org/community-engagement-for-public-professionals-interviews",
+   "title": "Community Engagement for Public Professionals: Interviews",
+   "date": "2025-06-12",
+   "recording": "https://www.youtube.com/watch?v=eT3gh9KwLQo"
+  },
+  {
+   "file": "generative-ai-for-public-sector-communicators-tools-ethics-and-best-practices.md",
+   "page": "https://innovate-us.org/generative-ai-for-public-sector-communicators-tools-ethics-and-best-practices",
+   "title": "Generative AI for Public Sector Communicators: Tools, Ethics, and Best Practices",
+   "date": "2025-06-10",
+   "recording": "https://www.youtube.com/watch?v=77KbhQFISzg"
+  },
+  {
+   "file": "community-engagement-for-public-professionals-overview.md",
+   "page": "https://innovate-us.org/community-engagement-for-public-professionals-overview",
+   "title": "Community Engagement for Public Professionals: Overview",
+   "date": "2025-06-05",
+   "recording": "https://www.youtube.com/watch?v=1Tr4OZ1QTKU"
+  },
+  {
+   "file": "working-together-better-using-behavioral-science-to-strengthen-team-dynamics.md",
+   "page": "https://innovate-us.org/working-together-better-using-behavioral-science-to-strengthen-team-dynamics",
+   "title": "Working Together, Better: Using Behavioral Science to Strengthen Team Dynamics",
+   "date": "2025-05-28",
+   "recording": "https://www.youtube.com/watch?v=tPDCCGlLdWo"
+  },
+  {
+   "file": "ai-for-family-advocacy-and-learning-making-individualized-education-plans-accessible.md",
+   "page": "https://innovate-us.org/ai-for-family-advocacy-and-learning-making-individualized-education-plans-accessible",
+   "title": "AI for Family Advocacy and Learning: Making Individualized Education Plans Accessible",
+   "date": "2025-05-27",
+   "recording": "https://www.youtube.com/watch?v=zbFQFaLjYrs"
+  },
+  {
+   "file": "innovating-in-the-public-interest-scaling.md",
+   "page": "https://innovate-us.org/innovating-in-the-public-interest-scaling",
+   "title": "Innovating in the Public Interest: Scaling",
+   "date": "2025-05-27",
+   "recording": "https://www.youtube.com/watch?v=9iI3ZSrTwCQ"
+  },
+  {
+   "file": "teaching-with-ai-real-stories-from-the-classroom.md",
+   "page": "https://innovate-us.org/teaching-with-ai-real-stories-from-the-classroom",
+   "title": "Teaching with AI – Real Stories from the Classroom",
+   "date": "2025-05-22",
+   "recording": "https://www.youtube.com/watch?v=Z2wDyxJBdoE"
+  },
+  {
+   "file": "should-you-be-a-public-sector-leader.md",
+   "page": "https://innovate-us.org/should-you-be-a-public-sector-leader",
+   "title": "Should You Be a Public-Sector Leader?",
+   "date": "2025-05-21",
+   "recording": "https://www.youtube.com/watch?v=PSwOnk_HK_U"
+  },
+  {
+   "file": "ai-and-the-future-of-public-education-a-briefing-for-state-and-local-leaders.md",
+   "page": "https://innovate-us.org/ai-and-the-future-of-public-education-a-briefing-for-state-and-local-leaders",
+   "title": "AI and the Future of Public Education – A Briefing for State and Local Leaders",
+   "date": "2025-05-20",
+   "recording": "https://www.youtube.com/watch?v=2QFOB63r8fQ"
+  },
+  {
+   "file": "innovating-in-the-public-interest-growing.md",
+   "page": "https://innovate-us.org/innovating-in-the-public-interest-growing",
+   "title": "Innovating in the Public Interest: Growing",
+   "date": "2025-05-15",
+   "recording": "https://www.youtube.com/watch?v=s-6Lz1hbXiU"
+  },
+  {
+   "file": "from-vision-to-implementation-ai-for-principals-and-school-boards.md",
+   "page": "https://innovate-us.org/from-vision-to-implementation-ai-for-principals-and-school-boards",
+   "title": "From Vision to Implementation: AI for Principals and School Boards",
+   "date": "2025-05-14",
+   "recording": "https://www.youtube.com/watch?v=Unh0Jk-bubo"
+  },
+  {
+   "file": "leading-with-confidence-helping-your-team-navigate-ai-in-public-service.md",
+   "page": "https://innovate-us.org/leading-with-confidence-helping-your-team-navigate-ai-in-public-service",
+   "title": "Leading with Confidence: Helping Your Team Navigate AI in Public Service",
+   "date": "2025-05-14",
+   "recording": "https://www.youtube.com/watch?v=lwusAEiiWKE"
+  },
+  {
+   "file": "ai-prompts-unleashed-transforming-the-effectiveness-and-efficiency-of-your-policy-analysis-program-evaluation-and-community-engagement.md",
+   "page": "https://innovate-us.org/ai-prompts-unleashed-transforming-the-effectiveness-and-efficiency-of-your-policy-analysis-program-evaluation-and-community-engagement",
+   "title": "AI Prompts Unleashed: Transforming the Effectiveness and Efficiency of Your Policy Analysis, Program Evaluation, and Community Engagement",
+   "date": "2025-05-08",
+   "recording": "https://www.youtube.com/watch?v=LA-Y7FXue8s"
+  },
+  {
+   "file": "governing-through-uncertainty-using-data-digital-tools-and-generative-ai-to-strengthen-public-service.md",
+   "page": "https://innovate-us.org/governing-through-uncertainty-using-data-digital-tools-and-generative-ai-to-strengthen-public-service",
+   "title": "Governing Through Uncertainty: Using Data, Digital Tools, and Generative AI to Strengthen Public Service",
+   "date": "2025-05-07",
+   "recording": "https://www.youtube.com/watch?v=IEbtl7sqqA4"
+  },
+  {
+   "file": "learning-and-pivoting.md",
+   "page": "https://innovate-us.org/learning-and-pivoting",
+   "title": "Innovating in the Public Interest: Learning and Pivoting",
+   "date": "2025-05-01",
+   "recording": "https://www.youtube.com/watch?v=GhBfGqWHsFw"
+  },
+  {
+   "file": "navigating-tech-governance-in-2025-policy-procurement-and-ai.md",
+   "page": "https://innovate-us.org/navigating-tech-governance-in-2025-policy-procurement-and-ai",
+   "title": "Navigating Tech Governance in 2025: Policy, Procurement & AI",
+   "date": "2025-04-30",
+   "recording": "https://www.youtube.com/watch?v=q0pxALf3AKU"
+  },
+  {
+   "file": "reading-together-with-ai-tools-for-parent-led-learning.md",
+   "page": "https://innovate-us.org/reading-together-with-ai-tools-for-parent-led-learning",
+   "title": "Reading Together with AI: Tools for Parent-Led Learning",
+   "date": "2025-04-29",
+   "recording": "https://www.youtube.com/watch?v=_nLPmrf0qwQ"
+  },
+  {
+   "file": "diseno-de-servicios-publicos-y-el-uso-estrategico-de-la-ia-generativa-public-service-design-and-the-strategic-use-of-generative-ai.md",
+   "page": "https://innovate-us.org/diseno-de-servicios-publicos-y-el-uso-estrategico-de-la-ia-generativa-public-service-design-and-the-strategic-use-of-generative-ai",
+   "title": "Diseño de Servicios Públicos y el Uso Estratégico de la IA Generativa (Public Service Design and the Strategic Use of Generative AI)",
+   "date": "2025-04-22",
+   "recording": "https://www.youtube.com/watch?v=g3HT8QY_LY4"
+  },
+  {
+   "file": "lessons-in-human-centered-design-in-government-the-cancer-moonshot-story.md",
+   "page": "https://innovate-us.org/lessons-in-human-centered-design-in-government-the-cancer-moonshot-story",
+   "title": "Lessons in Human-Centered Design in Government: The Cancer Moonshot Story",
+   "date": "2025-04-17",
+   "recording": "https://www.youtube.com/watch?v=8YamPwMtaA0"
+  },
+  {
+   "file": "from-policy-to-practice-pennsylvania-s-pilot-with-chat-gpt-in-government.md",
+   "page": "https://innovate-us.org/from-policy-to-practice-pennsylvania-s-pilot-with-chat-gpt-in-government",
+   "title": "From Policy to Practice: Pennsylvania’s Pilot with ChatGPT in Government",
+   "date": "2025-04-16",
+   "recording": "https://www.youtube.com/watch?v=mCGuWjzwfn8"
+  },
+  {
+   "file": "making-tech-procurement-easier-a-simple-tool-to-improve-government-solicitations.md",
+   "page": "https://innovate-us.org/making-tech-procurement-easier-a-simple-tool-to-improve-government-solicitations",
+   "title": "Making Tech Procurement Easier: A Simple Tool to Improve Government Solicitations",
+   "date": "2025-04-15",
+   "recording": "https://www.youtube.com/watch?v=-Bj9OFH6Swo"
+  },
+  {
+   "file": "smart-literacy-instruction-using-ai-and-speech-recognition-to-teach-reading-instructor.md",
+   "page": "https://innovate-us.org/smart-literacy-instruction-using-ai-and-speech-recognition-to-teach-reading-instructor",
+   "title": "Smart Literacy Instruction: Using AI and Speech Recognition to Teach Reading",
+   "date": "2025-04-15",
+   "recording": "https://www.youtube.com/watch?v=4I9Ql9dSufI"
+  },
+  {
+   "file": "starting-with-curiosity-a-beginner-s-guide-for-public-servants.md",
+   "page": "https://innovate-us.org/starting-with-curiosity-a-beginner-s-guide-for-public-servants",
+   "title": "Starting with Curiosity: A Beginner’s AI Guide for Public Servants",
+   "date": "2025-04-10",
+   "recording": "https://www.youtube.com/watch?v=1EeiaSsCaos"
+  },
+  {
+   "file": "innovating-in-the-public-interest-winning-early.md",
+   "page": "https://innovate-us.org/innovating-in-the-public-interest-winning-early",
+   "title": "Innovating in the Public Interest: Winning Early",
+   "date": "2025-04-09",
+   "recording": "https://www.youtube.com/watch?v=JbF-znn48ws"
+  },
+  {
+   "file": "diseno-participativo-de-servicios-publicos-con-apoyo-de-inteligencia-artificial.md",
+   "page": "https://innovate-us.org/diseno-participativo-de-servicios-publicos-con-apoyo-de-inteligencia-artificial",
+   "title": "Diseño participativo de servicios públicos con apoyo de inteligencia artificial (Co-Creating Public Services with AI Assistance)",
+   "date": "2025-04-08",
+   "recording": "https://www.youtube.com/watch?v=jMEY-jZo7Vw"
+  },
+  {
+   "file": "del-big-data-a-la-ia-liderazgo-para-una-transicion-digital-responsable-en-el-sector-publico.md",
+   "page": "https://innovate-us.org/del-big-data-a-la-ia-liderazgo-para-una-transicion-digital-responsable-en-el-sector-publico",
+   "title": "Del Big Data a la IA: Liderazgo para una transición digital responsable en el sector público (From Big Data to AI: Responsible Public Digital Transformation)",
+   "date": "2025-03-26",
+   "recording": "https://www.youtube.com/watch?v=OZjST7uB97k"
+  },
+  {
+   "file": "reading-challenges-revealed-ai-innovation-in-dyslexia-assessment.md",
+   "page": "https://innovate-us.org/reading-challenges-revealed-ai-innovation-in-dyslexia-assessment",
+   "title": "Reading Challenges Revealed: AI Innovation in Dyslexia Assessments",
+   "date": "2025-03-25",
+   "recording": "https://www.youtube.com/watch?v=mNRd-7efBI4"
+  },
+  {
+   "file": "opportunities-for-practical-federalism.md",
+   "page": "https://innovate-us.org/opportunities-for-practical-federalism",
+   "title": "Opportunities for Practical Federalism",
+   "date": "2025-03-20",
+   "recording": "https://www.youtube.com/watch?v=Y6rQL6jjN3A"
+  },
+  {
+   "file": "leading-change-rethinking-leadership-for-institutional-transformation.md",
+   "page": "https://innovate-us.org/leading-change-rethinking-leadership-for-institutional-transformation",
+   "title": "Reimagining Public Institutions: Rethinking Leadership for Organizational Transformation",
+   "date": "2025-03-18",
+   "recording": "https://www.youtube.com/watch?v=ry_bf4oeVBM"
+  },
+  {
+   "file": "building-inclusive-climate-resilience-with-human-centered-design-in-government.md",
+   "page": "https://innovate-us.org/building-inclusive-climate-resilience-with-human-centered-design-in-government",
+   "title": "Building Inclusive Climate Resilience with Human-Centered Design in Government",
+   "date": "2025-03-12",
+   "recording": "https://www.youtube.com/watch?v=IhExTAQ-C2Y"
+  },
+  {
+   "file": "reading-out-loud-growing-strong-ai-tools-for-fluency-development.md",
+   "page": "https://innovate-us.org/reading-out-loud-growing-strong-ai-tools-for-fluency-development",
+   "title": "Reading Out Loud, Growing Strong: AI Tools for Fluency Development",
+   "date": "2025-03-12",
+   "recording": "https://www.youtube.com/watch?v=F3zs3PGulg8"
+  },
+  {
+   "file": "ending-homelessness-together-leveraging-data-and-collaboration-for-lasting-solutions.md",
+   "page": "https://innovate-us.org/ending-homelessness-together-leveraging-data-and-collaboration-for-lasting-solutions",
+   "title": "Ending Homelessness Together: Leveraging Data and Collaboration for Lasting Solutions",
+   "date": "2025-03-11",
+   "recording": "https://www.youtube.com/watch?v=IICP56_iKBc"
+  },
+  {
+   "file": "understanding-identifying-and-addressing-administrative-burden.md",
+   "page": "https://innovate-us.org/understanding-identifying-and-addressing-administrative-burden",
+   "title": "Understanding, Identifying, and Addressing Administrative Burden",
+   "date": "2025-03-04",
+   "recording": "https://www.youtube.com/watch?v=SPx4sIKfyRQ"
+  },
+  {
+   "file": "power-to-the-public-making-government-work-through-people-first-innovation.md",
+   "page": "https://innovate-us.org/power-to-the-public-making-government-work-through-people-first-innovation",
+   "title": "Power to the Public: Making Government Work Through People-First Innovation",
+   "date": "2025-02-27",
+   "recording": "https://www.youtube.com/watch?v=iZqaLTsZWNY"
+  },
+  {
+   "file": "from-plans-to-preparedness-using-gen-ai-as-a-practice-partner-in-the-public-sector.md",
+   "page": "https://innovate-us.org/from-plans-to-preparedness-using-gen-ai-as-a-practice-partner-in-the-public-sector",
+   "title": "From Plans to Preparedness: Using GenAI as a Practice Partner in the Public Sector",
+   "date": "2025-02-19",
+   "recording": "https://www.youtube.com/watch?v=AvbsISUAIbU"
+  },
+  {
+   "file": "interactive-reading-intelligence-personalizing-reading-comprehension-with-language-models.md",
+   "page": "https://innovate-us.org/interactive-reading-intelligence-personalizing-reading-comprehension-with-language-models",
+   "title": "Interactive Reading Intelligence: Personalizing Reading Comprehension with Language Models",
+   "date": "2025-02-19",
+   "recording": "https://www.youtube.com/watch?v=V_xxYrzd5qY"
+  },
+  {
+   "file": "executing-change-part-2-applying-the-results-framework.md",
+   "page": "https://innovate-us.org/executing-change-part-2-applying-the-results-framework",
+   "title": "Executing Change Part 2: Applying the Results Framework",
+   "date": "2025-02-18",
+   "recording": "https://www.youtube.com/watch?v=wi3Ps-ioC70"
+  },
+  {
+   "file": "putting-outcomes-first-in-government-it.md",
+   "page": "https://innovate-us.org/putting-outcomes-first-in-government-it",
+   "title": "Adopting the Product Model in the Public Sector: Putting Outcomes First in Government IT",
+   "date": "2025-02-12",
+   "recording": "https://www.youtube.com/watch?v=cRyKILsNbRU"
+  },
+  {
+   "file": "executing-change-part-1-introduction-to-the-results-framework.md",
+   "page": "https://innovate-us.org/executing-change-part-1-introduction-to-the-results-framework",
+   "title": "Executing Change Part 1: Introduction to the Results Framework",
+   "date": "2025-02-11",
+   "recording": "https://www.youtube.com/watch?v=cwGJ6Mts6C4"
+  },
+  {
+   "file": "gaming-the-reading-gap-gamified-ai-tools-for-literacy-development.md",
+   "page": "https://innovate-us.org/gaming-the-reading-gap-gamified-ai-tools-for-literacy-development",
+   "title": "Gaming the Reading Gap: Gamified AI Tools for Literacy Development",
+   "date": "2025-02-11",
+   "recording": "https://www.youtube.com/watch?v=cviyeq9xRTk"
+  },
+  {
+   "file": "adopting-the-product-model-in-the-public-sector-introduction-to-the-product-model.md",
+   "page": "https://innovate-us.org/adopting-the-product-model-in-the-public-sector-introduction-to-the-product-model",
+   "title": "Adopting the Product Model in the Public Sector: Introduction to the Product Model",
+   "date": "2025-01-29",
+   "recording": "https://www.youtube.com/watch?v=t9JzZZFryXI"
+  },
+  {
+   "file": "implementing-ai-responsibly-in-the-public-sector-insights-from-colorado-s-ai-case-inventory-and-pilot.md",
+   "page": "https://innovate-us.org/implementing-ai-responsibly-in-the-public-sector-insights-from-colorado-s-ai-case-inventory-and-pilot",
+   "title": "Implementing AI Responsibly in the Public Sector: Insights from Colorado’s AI Case Inventory and Pilot",
+   "date": "2025-01-28",
+   "recording": "https://www.youtube.com/watch?v=s3cRacSMktM"
+  },
+  {
+   "file": "understanding-and-shaping-organizational-culture-a-guide-to-driving-change.md",
+   "page": "https://innovate-us.org/understanding-and-shaping-organizational-culture-a-guide-to-driving-change",
+   "title": "Understanding and Shaping Organizational Culture: A Guide to Driving Change",
+   "date": "2025-01-23",
+   "recording": "https://www.youtube.com/watch?v=h-q3I3Loslg"
+  },
+  {
+   "file": "writing-smarter-with-ai-digital-assistants-for-enhanced-reading-and-writing.md",
+   "page": "https://innovate-us.org/writing-smarter-with-ai-digital-assistants-for-enhanced-reading-and-writing",
+   "title": "Writing Smarter with AI: Digital Assistants for Enhanced Reading and Writing",
+   "date": "2025-01-22",
+   "recording": "https://www.youtube.com/watch?v=LclJWgR8KZA"
+  },
+  {
+   "file": "better-government-for-all-a-practical-introduction-to-entity-resolution-with-ai.md",
+   "page": "https://innovate-us.org/better-government-for-all-a-practical-introduction-to-entity-resolution-with-ai",
+   "title": "Better Government for All: A Practical Introduction to Entity Resolution with AI",
+   "date": "2025-01-16",
+   "recording": "https://www.youtube.com/watch?v=vvRICi81jgA"
+  },
+  {
+   "file": "scaling-ai-adoption-in-the-public-sector-lessons-from-utah-s-journey-from-pilot-to-implementation.md",
+   "page": "https://innovate-us.org/scaling-ai-adoption-in-the-public-sector-lessons-from-utah-s-journey-from-pilot-to-implementation",
+   "title": "Scaling AI Adoption in the Public Sector: Lessons from Utah’s Journey from Pilot to Implementation",
+   "date": "2025-01-14",
+   "recording": "https://www.youtube.com/watch?v=WLlYO13upOY"
+  },
+  {
+   "file": "bridging-the-talent-gap-recruiting-and-integrating-tech-talent-in-government.md",
+   "page": "https://innovate-us.org/bridging-the-talent-gap-recruiting-and-integrating-tech-talent-in-government",
+   "title": "Bridging the Talent Gap: Recruiting and Integrating Tech Talent in Government",
+   "date": "2024-12-17",
+   "recording": "https://www.youtube.com/watch?v=O2fMe6_MIbQ"
+  },
+  {
+   "file": "equity-analysis-for-public-policy-and-programs.md",
+   "page": "https://innovate-us.org/equity-analysis-for-public-policy-and-programs",
+   "title": "Equity Analysis for Public Policy and Programs",
+   "date": "2024-12-10",
+   "recording": "https://www.youtube.com/watch?v=EUpBiDDiYzs"
+  },
+  {
+   "file": "accessing-ai-safely-setting-up-an-ai-sandbox.md",
+   "page": "https://innovate-us.org/accessing-ai-safely-setting-up-an-ai-sandbox",
+   "title": "Accessing AI Safely: Setting up an AI “Sandbox”",
+   "date": "2024-12-03",
+   "recording": "https://www.youtube.com/watch?v=M9gbSLUnWe0"
+  },
+  {
+   "file": "planning-for-success-a-behavioral-science-approach-to-implementation.md",
+   "page": "https://innovate-us.org/planning-for-success-a-behavioral-science-approach-to-implementation",
+   "title": "Planning for Success: A Behavioral Science Approach to Implementation",
+   "date": "2024-11-21",
+   "recording": "https://www.youtube.com/watch?v=M-xg90n1Zgk"
+  },
+  {
+   "file": "crisis-engineering-for-public-officials.md",
+   "page": "https://innovate-us.org/crisis-engineering-for-public-officials",
+   "title": "Crisis Engineering for Public Officials",
+   "date": "2024-11-19",
+   "recording": "https://www.youtube.com/watch?v=55RL48d1Y0g"
+  },
+  {
+   "file": "data-storytelling-and-visualization.md",
+   "page": "https://innovate-us.org/data-storytelling-and-visualization",
+   "title": "Data Storytelling and Visualization",
+   "date": "2024-11-13",
+   "recording": "https://www.youtube.com/watch?v=ZTl1oqs5p4Q"
+  },
+  {
+   "file": "conducting-effective-and-equitable-community-engagement.md",
+   "page": "https://innovate-us.org/conducting-effective-and-equitable-community-engagement",
+   "title": "Conducting Effective and Equitable Community Engagement",
+   "date": "2024-11-07",
+   "recording": "https://www.youtube.com/watch?v=FxJDJBa7nzE"
+  },
+  {
+   "file": "ai-snake-oil-what-artificial-intelligence-can-do-what-it-can-t-and-how-to-tell-the-difference.md",
+   "page": "https://innovate-us.org/ai-snake-oil-what-artificial-intelligence-can-do-what-it-can-t-and-how-to-tell-the-difference",
+   "title": "What Artificial Intelligence Can Do, What It Can’t, and How to Tell the Difference",
+   "date": "2024-11-06",
+   "recording": "https://www.youtube.com/watch?v=ZxlaFCT4kpY"
+  },
+  {
+   "file": "driving-uptake-of-government-services-through-human-centered-marketing-and-communication.md",
+   "page": "https://innovate-us.org/driving-uptake-of-government-services-through-human-centered-marketing-and-communication",
+   "title": "Driving Uptake of Government Services Through Human-Centered Marketing and Communication",
+   "date": "2024-10-30",
+   "recording": "https://www.youtube.com/watch?v=Kv3dOj-Y31Y"
+  },
+  {
+   "file": "protecting-the-digital-frontier-lessons-in-cybersecurity-from-the-public-sector.md",
+   "page": "https://innovate-us.org/protecting-the-digital-frontier-lessons-in-cybersecurity-from-the-public-sector",
+   "title": "Industry Series: Protecting the Digital Frontier: Lessons in Cybersecurity from the Public Sector",
+   "date": "2024-10-23",
+   "recording": "https://www.youtube.com/watch?v=-P_N1hplTik"
+  },
+  {
+   "file": "results-framework-executing-change-and-delivering-results.md",
+   "page": "https://innovate-us.org/results-framework-executing-change-and-delivering-results",
+   "title": "Executing Change and Delivering Results",
+   "date": "2024-10-23",
+   "recording": "https://www.youtube.com/watch?v=8BTzvJH9psI"
+  },
+  {
+   "file": "data-quality-and-management-for-the-public-sector.md",
+   "page": "https://innovate-us.org/data-quality-and-management-for-the-public-sector",
+   "title": "Data Quality and Management for the Public Sector",
+   "date": "2024-10-17",
+   "recording": "https://www.youtube.com/watch?v=BHpRPluvmko"
+  },
+  {
+   "file": "policy-analysis-for-public-professionals.md",
+   "page": "https://innovate-us.org/policy-analysis-for-public-professionals",
+   "title": "Policy Analysis for Public Professionals",
+   "date": "2024-10-08",
+   "recording": "https://www.youtube.com/watch?v=oeDD9sjTpu0"
+  },
+  {
+   "file": "a-state-based-approach-generative-artificial-intelligence-learning-from-new-jersey.md",
+   "page": "https://innovate-us.org/a-state-based-approach-generative-artificial-intelligence-learning-from-new-jersey",
+   "title": "A State-Based Approach Generative Artificial Intelligence: Learning from New Jersey",
+   "date": "2024-10-01",
+   "recording": "https://www.youtube.com/watch?v=LhfXfjUh3D8"
+  },
+  {
+   "file": "public-engagement-and-institutional-listening-through-generative-ai.md",
+   "page": "https://innovate-us.org/public-engagement-and-institutional-listening-through-generative-ai",
+   "title": "Public Engagement and Institutional Listening Through Generative AI",
+   "date": "2024-09-26",
+   "recording": "https://www.youtube.com/watch?v=tqdR2E_tml8"
+  },
+  {
+   "file": "private-innovation-in-the-public-interest-moving-beyond-corporate-engagement-to-sustained-initiatives.md",
+   "page": "https://innovate-us.org/private-innovation-in-the-public-interest-moving-beyond-corporate-engagement-to-sustained-initiatives",
+   "title": "Private Innovation in the Public Interest: Moving Beyond Corporate Engagement to Sustained Initiatives",
+   "date": "2024-09-25",
+   "recording": "https://www.youtube.com/watch?v=iRcjbv1FfkQ"
+  },
+  {
+   "file": "private-innovation-in-the-public-interest-turning-problems-into-opportunities-for-corporate-engagement.md",
+   "page": "https://innovate-us.org/private-innovation-in-the-public-interest-turning-problems-into-opportunities-for-corporate-engagement",
+   "title": "Private Innovation in the Public Interest: Turning Problems into Opportunities for Corporate Engagement",
+   "date": "2024-09-18",
+   "recording": "https://www.youtube.com/watch?v=jthRNUiybx0"
+  },
+  {
+   "file": "how-to-bring-tech-and-ai-talent-into-government.md",
+   "page": "https://innovate-us.org/how-to-bring-tech-and-ai-talent-into-government",
+   "title": "How to Bring Tech and AI Talent into Government",
+   "date": "2024-09-17",
+   "recording": "https://www.youtube.com/watch?v=cB9j3Otgf8E"
+  },
+  {
+   "file": "developing-an-ethics-ecosystem-for-ai-and-big-data.md",
+   "page": "https://innovate-us.org/developing-an-ethics-ecosystem-for-ai-and-big-data",
+   "title": "Developing an Ethics Ecosystem for AI and Big Data",
+   "date": "2024-09-12",
+   "recording": "https://www.youtube.com/watch?v=nSfbVeumsno"
+  },
+  {
+   "file": "private-innovation-in-the-public-interest-triumphs-and-disasters-when-companies-engage-with-public-agencies.md",
+   "page": "https://innovate-us.org/private-innovation-in-the-public-interest-triumphs-and-disasters-when-companies-engage-with-public-agencies",
+   "title": "Private Innovation in the Public Interest: Triumphs and Disasters When Public Agencies Engage with Companies",
+   "date": "2024-09-11",
+   "recording": "https://www.youtube.com/watch?v=kSVKHEh_-W0"
+  },
+  {
+   "file": "how-and-why-to-form-new-collaborative-relationships-to-tackle-civic-challenges.md",
+   "page": "https://innovate-us.org/how-and-why-to-form-new-collaborative-relationships-to-tackle-civic-challenges",
+   "title": "How (and Why!) to Form New Collaborative Relationships to Tackle Civic Challenges",
+   "date": "2024-09-05",
+   "recording": "https://www.youtube.com/watch?v=pWH34ChkOck"
+  },
+  {
+   "file": "exploring-the-potential-of-ai-for-government-procurement-processes.md",
+   "page": "https://innovate-us.org/exploring-the-potential-of-ai-for-government-procurement-processes",
+   "title": "Exploring the Potential of AI for Government Procurement Processes",
+   "date": "2024-08-22",
+   "recording": "https://www.youtube.com/watch?v=Ch4ROc1zjls"
+  },
+  {
+   "file": "a-tale-of-two-generative-ai-use-cases.md",
+   "page": "https://innovate-us.org/a-tale-of-two-generative-ai-use-cases",
+   "title": "A Tale of Two Generative AI Use Cases",
+   "date": "2024-08-21",
+   "recording": "https://www.youtube.com/watch?v=fCgotuIGO5U"
+  },
+  {
+   "file": "applying-the-opportunity-solution-tree-framework-in-government-to-drive-towards-better-outcomes.md",
+   "page": "https://innovate-us.org/applying-the-opportunity-solution-tree-framework-in-government-to-drive-towards-better-outcomes",
+   "title": "Applying the Opportunity Solution Tree Framework in Government to Drive towards Better Outcomes",
+   "date": "2024-08-08",
+   "recording": "https://www.youtube.com/watch?v=XMZ7k_IOzXw"
+  },
+  {
+   "file": "human-centered-design-in-government-from-idea-to-implementation.md",
+   "page": "https://innovate-us.org/human-centered-design-in-government-from-idea-to-implementation",
+   "title": "Human-Centered Design in Government: From Idea to Implementation",
+   "date": "2024-07-25",
+   "recording": "https://www.youtube.com/watch?v=If0TWg0oY-4"
+  },
+  {
+   "file": "using-behavioral-insights-to-design-effective-communications.md",
+   "page": "https://innovate-us.org/using-behavioral-insights-to-design-effective-communications",
+   "title": "Using Behavioral Insights to Design Effective Communications",
+   "date": "2024-07-23",
+   "recording": "https://www.youtube.com/watch?v=nqTPi_0jBDM"
+  },
+  {
+   "file": "debiasing-decision-making-in-government.md",
+   "page": "https://innovate-us.org/debiasing-decision-making-in-government",
+   "title": "Debiasing Decision Making in Government",
+   "date": "2024-07-18",
+   "recording": "https://www.youtube.com/watch?v=8F71LYxf-Jg"
+  },
+  {
+   "file": "delivering-data-science-projects-in-government.md",
+   "page": "https://innovate-us.org/delivering-data-science-projects-in-government",
+   "title": "Delivering Data Science Projects in Government",
+   "date": "2024-07-11",
+   "recording": "https://www.youtube.com/watch?v=qJ-Gq189mzU"
+  },
+  {
+   "file": "building-successful-public-private-partnerships.md",
+   "page": "https://innovate-us.org/building-successful-public-private-partnerships",
+   "title": "Building Successful Public-Private Partnerships",
+   "date": "2024-07-09",
+   "recording": "https://www.youtube.com/watch?v=yMg3k-EtAWk"
+  },
+  {
+   "file": "evaluating-effectiveness-and-efficiency-through-benefit-cost-cost-effectiveness-and-risk-analyses.md",
+   "page": "https://innovate-us.org/evaluating-effectiveness-and-efficiency-through-benefit-cost-cost-effectiveness-and-risk-analyses",
+   "title": "Evaluating Effectiveness and Efficiency through Benefit-Cost, Cost-Effectiveness, and Risk Analyses",
+   "date": "2024-06-27",
+   "recording": "https://www.youtube.com/watch?v=atrVucJRtrU"
+  },
+  {
+   "file": "incorporating-design-collective-imagination-and-future-speculation-in-public-sector-work.md",
+   "page": "https://innovate-us.org/incorporating-design-collective-imagination-and-future-speculation-in-public-sector-work",
+   "title": "Incorporating Design, Collective Imagination, and Future Speculation in Public Sector Work",
+   "date": "2024-06-25",
+   "recording": "https://www.youtube.com/watch?v=lIIgMglpb40"
+  },
+  {
+   "file": "emerging-technologies-and-the-future-of-work.md",
+   "page": "https://innovate-us.org/emerging-technologies-and-the-future-of-work",
+   "title": "Emerging Technologies and The Future of Work",
+   "date": "2024-06-20",
+   "recording": "https://www.youtube.com/watch?v=O4bcvRyNMcg"
+  },
+  {
+   "file": "applying-trauma-informed-design-to-improve-government-services.md",
+   "page": "https://innovate-us.org/applying-trauma-informed-design-to-improve-government-services",
+   "title": "Applying Trauma-Informed Design to Improve Government Services",
+   "date": "2024-06-13",
+   "recording": "https://www.youtube.com/watch?v=fEhqz2KlAI0"
+  },
+  {
+   "file": "the-art-and-science-of-civic-entrepreneurship.md",
+   "page": "https://innovate-us.org/the-art-and-science-of-civic-entrepreneurship",
+   "title": "The Art and Science of Civic Entrepreneurship",
+   "date": "2024-06-11",
+   "recording": "https://www.youtube.com/watch?v=TkDn-_tgZdU"
+  },
+  {
+   "file": "how-to-build-and-operate-a-world-class-government-innovation-lab.md",
+   "page": "https://innovate-us.org/how-to-build-and-operate-a-world-class-government-innovation-lab",
+   "title": "How to Build and Operate a World–Class Government Innovation Lab",
+   "date": "2024-06-06",
+   "recording": "https://www.youtube.com/watch?v=FMydcR2jIbg"
+  },
+  {
+   "file": "using-ai-to-improve-government-services-and-benefits-delivery.md",
+   "page": "https://innovate-us.org/using-ai-to-improve-government-services-and-benefits-delivery",
+   "title": "Using AI to Improve Government Services and Benefits Delivery",
+   "date": "2024-06-04",
+   "recording": "https://www.youtube.com/watch?v=ojUQnQaP5vg"
+  },
+  {
+   "file": "questions-and-answers-using-research-knowledge-to-support-policy-and-practices.md",
+   "page": "https://innovate-us.org/questions-and-answers-using-research-knowledge-to-support-policy-and-practices",
+   "title": "Questions and Answers: Using Research Knowledge to Support Policy and Practices",
+   "date": "2024-05-28",
+   "recording": "https://www.youtube.com/watch?v=FdCjDX66OCw"
+  },
+  {
+   "file": "artificial-intelligence-in-local-government-case-studies-from-government-leaders-and-innovators.md",
+   "page": "https://innovate-us.org/artificial-intelligence-in-local-government-case-studies-from-government-leaders-and-innovators",
+   "title": "Artificial Intelligence in Local Government: Case Studies from Government Leaders and Innovators",
+   "date": "2024-05-21",
+   "recording": "https://www.youtube.com/watch?v=ujFL-OBhfAo"
+  },
+  {
+   "file": "using-behavioral-science-to-revolutionize-policy-making-and-service-delivery.md",
+   "page": "https://innovate-us.org/using-behavioral-science-to-revolutionize-policy-making-and-service-delivery",
+   "title": "Using Behavioral Science to Revolutionize Policy-Making and Service Delivery",
+   "date": "2024-05-16",
+   "recording": "https://www.youtube.com/watch?v=IJjgUWxPKvk"
+  },
+  {
+   "file": "towards-deep-listening-rethinking-public-engagement-through-generative-ai.md",
+   "page": "https://innovate-us.org/towards-deep-listening-rethinking-public-engagement-through-generative-ai",
+   "title": "Towards Deep Listening: Rethinking Public Engagement Through Generative AI",
+   "date": "2024-05-14",
+   "recording": "https://www.youtube.com/watch?v=1Wsu6asVKJE"
+  },
+  {
+   "file": "guidelines-for-promoting-privacy-in-facial-recognition-technology-.md",
+   "page": "https://innovate-us.org/guidelines-for-promoting-privacy-in-facial-recognition-technology-",
+   "title": "Guidelines for Promoting Privacy in Facial Recognition Technology",
+   "date": "2024-04-30",
+   "recording": "https://www.youtube.com/watch?v=u7XkcRPJROk"
+  },
+  {
+   "file": "all-your-ai-questions-answered.md",
+   "page": "https://innovate-us.org/all-your-ai-questions-answered",
+   "title": "All Your AI Questions Answered!",
+   "date": "2024-04-25",
+   "recording": "https://www.youtube.com/watch?v=vk9s3msrWWc"
+  },
+  {
+   "file": "government-and-higher-education-partnering-for-ai-success.md",
+   "page": "https://innovate-us.org/government-and-higher-education-partnering-for-ai-success",
+   "title": "Government and Higher Education: Partnering for AI Success",
+   "date": "2024-04-18",
+   "recording": "https://www.youtube.com/watch?v=w9WBHlRuXFA"
+  },
+  {
+   "file": "creating-a-culture-of-digital-accessibility-through-a-role-based-approach.md",
+   "page": "https://innovate-us.org/creating-a-culture-of-digital-accessibility-through-a-role-based-approach",
+   "title": "Creating a Culture of Digital Accessibility Through a Role-Based Approach",
+   "date": "2024-04-03",
+   "recording": "https://www.youtube.com/watch?v=GFqHQ3T4CrA"
+  },
+  {
+   "file": "industry-series-using-ai-to-enhance-government-services-and-operations.md",
+   "page": "https://innovate-us.org/industry-series-using-ai-to-enhance-government-services-and-operations",
+   "title": "Industry Series: Using AI to Enhance Government Services and Operations",
+   "date": "2024-03-27",
+   "recording": "https://www.youtube.com/watch?v=Gan_RUd0Yis"
+  },
+  {
+   "file": "knowledge-management-strategies-how-to-learn-from-the-past-and-invest-in-your-future-march-20.md",
+   "page": "https://innovate-us.org/knowledge-management-strategies-how-to-learn-from-the-past-and-invest-in-your-future-march-20",
+   "title": "Knowledge Management Strategies: How to Learn from the Past and Invest in Your Future",
+   "date": "2024-03-20",
+   "recording": "https://www.youtube.com/watch?v=ALkbDs96mzE"
+  },
+  {
+   "file": "industry-series-learning-to-use-google-s-ai-powered-research-and-writing-tools-in-your-work.md",
+   "page": "https://innovate-us.org/industry-series-learning-to-use-google-s-ai-powered-research-and-writing-tools-in-your-work",
+   "title": "Industry Series: Learning to Use Google’s AI-Powered Research and Writing Tools in Your Work",
+   "date": "2024-03-12",
+   "recording": "https://www.youtube.com/watch?v=FJLL0Af2JjM"
+  },
+  {
+   "file": "using-artificial-intelligence-to-de-jargon-government-language.md",
+   "page": "https://innovate-us.org/using-artificial-intelligence-to-de-jargon-government-language",
+   "title": "Using Artificial Intelligence to De-Jargon Government Language",
+   "date": "2024-03-07",
+   "recording": "https://www.youtube.com/watch?v=2Lk0MTXzbck"
+  },
+  {
+   "file": "how-to-apply-human-centered-design-to-government-ai-projects-.md",
+   "page": "https://innovate-us.org/how-to-apply-human-centered-design-to-government-ai-projects-",
+   "title": "How to Apply Human-Centered Design to Government AI Projects",
+   "date": "2024-02-29",
+   "recording": "https://www.youtube.com/watch?v=SEUu9GkbnxE"
+  },
+  {
+   "file": "industry-series-using-ai-for-intelligent-document-processing.md",
+   "page": "https://innovate-us.org/industry-series-using-ai-for-intelligent-document-processing",
+   "title": "Industry Series: Using AI for Intelligent Document Processing",
+   "date": "2024-02-21",
+   "recording": "https://www.youtube.com/watch?v=_N_f33KVcVg"
+  },
+  {
+   "file": "trends-in-ai-and-the-impact-for-the-public-sector-feb-13.md",
+   "page": "https://innovate-us.org/trends-in-ai-and-the-impact-for-the-public-sector-feb-13",
+   "title": "Trends in AI and the Impact for the Public Sector",
+   "date": "2024-02-13",
+   "recording": "https://www.youtube.com/watch?v=0xl_6OaNh4I"
+  },
+  {
+   "file": "industry-series-learn-to-use-open-ais-gpt-tools-in-the-public-sector.md",
+   "page": "https://innovate-us.org/industry-series-learn-to-use-open-ais-gpt-tools-in-the-public-sector",
+   "title": "Industry Series: Learn to use OpenAI's GPT Tools in the Public Sector",
+   "date": "2024-02-07",
+   "recording": "https://www.youtube.com/watch?v=cH_bcMCJMac"
+  },
+  {
+   "file": "make-bureaucracy-work-for-you.md",
+   "page": "https://innovate-us.org/make-bureaucracy-work-for-you",
+   "title": "Make Bureaucracy Work for You",
+   "date": "2024-02-01",
+   "recording": "https://www.youtube.com/watch?v=-u_w1doVuG0"
+  },
+  {
+   "file": "how-to-use-generative-ai-in-government-image-tools-jan-31.md",
+   "page": "https://innovate-us.org/how-to-use-generative-ai-in-government-image-tools-jan-31",
+   "title": "How to Use Generative AI in Government: Image Tools",
+   "date": "2024-01-31",
+   "recording": "https://www.youtube.com/watch?v=U18KYc_4DJI"
+  },
+  {
+   "file": "empowering-data-quality-a-metrics-based-approach-for-agency-excellence.md",
+   "page": "https://innovate-us.org/empowering-data-quality-a-metrics-based-approach-for-agency-excellence",
+   "title": "Empowering Data Quality: A Metrics-Based Approach for Agency Excellence",
+   "date": "2024-01-25",
+   "recording": "https://www.youtube.com/watch?v=JtqfASAZBRw"
+  },
+  {
+   "file": "how-to-use-generative-ai-in-government-text-tools-jan-24.md",
+   "page": "https://innovate-us.org/how-to-use-generative-ai-in-government-text-tools-jan-24",
+   "title": "How to Use Generative AI in Government: Text Tools",
+   "date": "2024-01-24",
+   "recording": "https://www.youtube.com/watch?v=W6G8eN7dXjU"
+  },
+  {
+   "file": "what-you-need-to-know-about-writing-a-prompt-for-ai-tools.md",
+   "page": "https://innovate-us.org/what-you-need-to-know-about-writing-a-prompt-for-ai-tools",
+   "title": "What You Need to Know about Writing a Prompt for AI Tools",
+   "date": "2024-01-23",
+   "recording": "https://www.youtube.com/watch?v=ghKS5DcQcO0"
+  },
+  {
+   "file": "redesigning-organizations-moving-towards-collaborative-decision-making.md",
+   "page": "https://innovate-us.org/redesigning-organizations-moving-towards-collaborative-decision-making",
+   "title": "Redesigning Organizations: Moving Towards Collaborative Decision-Making",
+   "date": "2024-01-18",
+   "recording": "https://www.youtube.com/watch?v=MxWomseLCWU"
+  },
+  {
+   "file": "how-to-be-a-responsible-ai-evangelist-for-your-state.md",
+   "page": "https://innovate-us.org/how-to-be-a-responsible-ai-evangelist-for-your-state",
+   "title": "How to Be a Responsible AI Evangelist for Your State",
+   "date": "2023-12-20",
+   "recording": "https://www.youtube.com/watch?v=j3r-DoCA7DI"
+  },
+  {
+   "file": "how-to-use-generative-ai-in-government-image-tools.md",
+   "page": "https://innovate-us.org/how-to-use-generative-ai-in-government-image-tools",
+   "title": "How to Use Generative AI in Government: Image Tools",
+   "date": "2023-12-14",
+   "recording": "https://www.youtube.com/watch?v=nYiOD6Wqcj8"
+  },
+  {
+   "file": "human-centered-design-series-human-centered-design-in-government.md",
+   "page": "https://innovate-us.org/human-centered-design-series-human-centered-design-in-government",
+   "title": "Human-Centered Design Series: Human-Centered Design in Government",
+   "date": "2023-12-13",
+   "recording": "https://www.youtube.com/watch?v=KMZVpjQDOCM"
+  },
+  {
+   "file": "how-to-use-generative-ai-in-government-text-tools.md",
+   "page": "https://innovate-us.org/how-to-use-generative-ai-in-government-text-tools",
+   "title": "How to Use Generative AI in Government: Text Tools",
+   "date": "2023-12-07",
+   "recording": "https://www.youtube.com/watch?v=CLKmh5QfWp4"
+  },
+  {
+   "file": "human-centered-design-series-putting-the-5-key-phases-into-action.md",
+   "page": "https://innovate-us.org/human-centered-design-series-putting-the-5-key-phases-into-action",
+   "title": "Human-Centered Design Series: Putting the 5 Key Phases into Action",
+   "date": "2023-12-06",
+   "recording": "https://www.youtube.com/watch?v=8eHXNNxLk0w"
+  },
+  {
+   "file": "bringing-ai-and-tech-talent-into-government.md",
+   "page": "https://innovate-us.org/bringing-ai-and-tech-talent-into-government",
+   "title": "Bringing AI and Tech Talent into Government",
+   "date": "2023-11-30",
+   "recording": "https://www.youtube.com/watch?v=UMEonjNRQzc"
+  },
+  {
+   "file": "human-centered-design-series-introduction-to-human-centered-design-for-the-public-sector.md",
+   "page": "https://innovate-us.org/human-centered-design-series-introduction-to-human-centered-design-for-the-public-sector",
+   "title": "Human-Centered Design Series: Introduction to Human-Centered Design for the Public Sector",
+   "date": "2023-11-29",
+   "recording": "https://www.youtube.com/watch?v=jC-OMVhSJeE"
+  },
+  {
+   "file": "data-series-data-collaboration-and-governance.md",
+   "page": "https://innovate-us.org/data-series-data-collaboration-and-governance",
+   "title": "Data Series: Data Collaboration and Governance",
+   "date": "2023-11-06",
+   "recording": "https://www.youtube.com/watch?v=N7yAwnMp7Rg"
+  },
+  {
+   "file": "generative-ai-policy-for-your-jurisdiction.md",
+   "page": "https://innovate-us.org/generative-ai-policy-for-your-jurisdiction",
+   "title": "How to Write a Generative AI Policy for Your Jurisdiction",
+   "date": "2023-11-02",
+   "recording": "https://www.youtube.com/watch?v=cUWds_1_YX0"
+  },
+  {
+   "file": "data-series-the-science-of-data-questions-and-exploring-data-sources.md",
+   "page": "https://innovate-us.org/data-series-the-science-of-data-questions-and-exploring-data-sources",
+   "title": "Data Series: The Science of Data Questions and Exploring Data Sources",
+   "date": "2023-11-01",
+   "recording": "https://www.youtube.com/watch?v=HodbbLyV4Rg"
+  },
+  {
+   "file": "an-ethics-ecosystem-for-ai-and-big-data-why-what-how.md",
+   "page": "https://innovate-us.org/an-ethics-ecosystem-for-ai-and-big-data-why-what-how",
+   "title": "An Ethics Ecosystem for AI and Big Data: Why? What? How?",
+   "date": "2023-10-26",
+   "recording": "https://www.youtube.com/watch?v=VvuIN_65vrk"
+  },
+  {
+   "file": "data-series-an-introduction-to-data-and-its-reuse.md",
+   "page": "https://innovate-us.org/data-series-an-introduction-to-data-and-its-reuse",
+   "title": "Data Series: An Introduction to Data and Its Reuse",
+   "date": "2023-10-24",
+   "recording": "https://www.youtube.com/watch?v=REhFRhpl9Wk"
+  },
+  {
+   "file": "program-evaluation-series-navigating-stakeholder-and-community-engagement-in-program-evaluation.md",
+   "page": "https://innovate-us.org/program-evaluation-series-navigating-stakeholder-and-community-engagement-in-program-evaluation",
+   "title": "Program Evaluation Series: Navigating Stakeholder and Community Engagement in Program Evaluation",
+   "date": "2023-10-12",
+   "recording": "https://www.youtube.com/watch?v=P0DPD7C4smU"
+  },
+  {
+   "file": "an-introduction-to-ai-for-the-public-sector.md",
+   "page": "https://innovate-us.org/an-introduction-to-ai-for-the-public-sector",
+   "title": "An Introduction to AI for the Public Sector",
+   "date": "2023-10-06",
+   "recording": "https://www.youtube.com/watch?v=NvD7Tj6i5zE"
+  },
+  {
+   "file": "program-evaluation-series-understanding-program-evaluation-essentials.md",
+   "page": "https://innovate-us.org/program-evaluation-series-understanding-program-evaluation-essentials",
+   "title": "Program Evaluation Series: Understanding Program Evaluation Essentials",
+   "date": "2023-10-05",
+   "recording": "https://www.youtube.com/watch?v=5F59b1Rzk4I"
+  },
+  {
+   "file": "to-post-or-not-to-post-the-highs-and-lows-of-government-social-media.md",
+   "page": "https://innovate-us.org/to-post-or-not-to-post-the-highs-and-lows-of-government-social-media",
+   "title": "To Post or Not to Post: The Highs and Lows of Government Social Media",
+   "date": "2023-09-28",
+   "recording": "https://www.youtube.com/watch?v=DPwfGkJz6qo"
+  },
+  {
+   "file": "modernizing-unemployment-benefits-a-hands-on-workshop-for-states.md",
+   "page": "https://innovate-us.org/modernizing-unemployment-benefits-a-hands-on-workshop-for-states",
+   "title": "Modernizing Unemployment Benefits: A Hands-On Workshop for States",
+   "date": "2023-09-20",
+   "recording": "https://www.youtube.com/watch?v=S7ECHtu0smM"
+  },
+  {
+   "file": "recoding-america-why-government-is-failing-in-the-digital-age-and-how-we-can-do-better.md",
+   "page": "https://innovate-us.org/recoding-america-why-government-is-failing-in-the-digital-age-and-how-we-can-do-better",
+   "title": "Recoding America: Why Government Is Failing in the Digital Age and How We Can Do Better",
+   "date": "2023-09-07",
+   "recording": "https://www.youtube.com/watch?v=sbAiEvUaFpc"
+  },
+  {
+   "file": "the-future-of-work-challenges-and-opportunities-for-the-public-sector.md",
+   "page": "https://innovate-us.org/the-future-of-work-challenges-and-opportunities-for-the-public-sector",
+   "title": "The Future of Work: Challenges and Opportunities for the Public Sector",
+   "date": "2023-08-24",
+   "recording": "https://www.youtube.com/watch?v=v4_VL0BBY7c"
+  },
+  {
+   "file": "evaluating-projects-surveys-and-social-auditing.md",
+   "page": "https://innovate-us.org/evaluating-projects-surveys-and-social-auditing",
+   "title": "Assessing the Impact: Evaluation of Public Programs",
+   "date": "2023-06-22",
+   "recording": "https://www.youtube.com/watch?v=j1bTKEz1Yfg"
+  },
+  {
+   "file": "how-to-write-a-generative-ai-policy-for-your-jurisdiction.md",
+   "page": "https://innovate-us.org/how-to-write-a-generative-ai-policy-for-your-jurisdiction",
+   "title": "How to Write a Generative AI Policy for Your Jurisdiction",
+   "date": "2023-06-14",
+   "recording": "https://www.youtube.com/watch?v=Y4t-EznsPYQ"
+  },
+  {
+   "file": "problem-definition-june-13-2023.md",
+   "page": "https://innovate-us.org/problem-definition-june-13-2023",
+   "title": "Problem Definition",
+   "date": "2023-06-13",
+   "recording": "https://www.youtube.com/watch?v=afHS4rSal8g"
+  },
+  {
+   "file": "persuasive-memo-writing-june-8.md",
+   "page": "https://innovate-us.org/persuasive-memo-writing-june-8",
+   "title": "Persuasive Memo Writing",
+   "date": "2023-06-08",
+   "recording": "https://www.youtube.com/watch?v=Ydr-qSqcRzk"
+  },
+  {
+   "file": "ai-in-government-bring-your-questions-we-ve-got-answers.md",
+   "page": "https://innovate-us.org/ai-in-government-bring-your-questions-we-ve-got-answers",
+   "title": "AI in Government: Bring Your Questions, We've Got Answers!",
+   "date": "2023-06-01",
+   "recording": "https://www.youtube.com/watch?v=tDBcaGSWY1E"
+  },
+  {
+   "file": "what-the-heck-is-chat-gpt-how-generative-ai-will-impact-government.md",
+   "page": "https://innovate-us.org/what-the-heck-is-chat-gpt-how-generative-ai-will-impact-government",
+   "title": "What the Heck is ChatGPT? How Generative AI will Impact Government",
+   "date": "2023-05-25",
+   "recording": "https://www.youtube.com/watch?v=LjxUjdsXgHQ"
+  },
+  {
+   "file": "creating-powerful-partnerships.md",
+   "page": "https://innovate-us.org/creating-powerful-partnerships",
+   "title": "Expanding Partnerships: Designing Missions for Impact",
+   "date": "2023-05-09",
+   "recording": "https://www.youtube.com/watch?v=K7IcMAm76L0"
+  },
+  {
+   "file": "making-the-most-of-new-technologies-while-avoiding-the-risks-and-pitfalls.md",
+   "page": "https://innovate-us.org/making-the-most-of-new-technologies-while-avoiding-the-risks-and-pitfalls",
+   "title": "Making the Most of New Technologies While Avoiding the Risks and Pitfalls",
+   "date": "2023-05-02",
+   "recording": "https://www.youtube.com/watch?v=1MPz913JEZQ"
+  },
+  {
+   "file": "using-behavioral-insights-for-the-public-sector-april-13.md",
+   "page": "https://innovate-us.org/using-behavioral-insights-for-the-public-sector-april-13",
+   "title": "Using Behavioral Insights for the Public Sector",
+   "date": "2023-04-13",
+   "recording": "https://www.youtube.com/watch?v=P-yLm-5gxrA"
+  },
+  {
+   "file": "using-rapid-evidence-review-to-find-solutions-in-government.md",
+   "page": "https://innovate-us.org/using-rapid-evidence-review-to-find-solutions-in-government",
+   "title": "Using Rapid Evidence Review to Find Solutions in Government",
+   "date": "2023-03-30",
+   "recording": "https://www.youtube.com/watch?v=gKCogC0EduY"
+  },
+  {
+   "file": "conducting-effective-and-equitable-community-engagement-march-16.md",
+   "page": "https://innovate-us.org/conducting-effective-and-equitable-community-engagement-march-16",
+   "title": "Conducting Effective and Equitable Community Engagement",
+   "date": "2023-03-16",
+   "recording": "https://www.youtube.com/watch?v=4XK4YkJVJe4"
+  },
+  {
+   "file": "thinking-with-data-leveraging-analytics-to-better-define-and-solve-problems.md",
+   "page": "https://innovate-us.org/thinking-with-data-leveraging-analytics-to-better-define-and-solve-problems",
+   "title": "Thinking with Data: Leveraging Analytics to Better Define and Solve Problems",
+   "date": "2023-03-09",
+   "recording": "https://www.youtube.com/watch?v=_D2qL0P7rEg"
+  },
+  {
+   "file": "human-centered-design-february-21.md",
+   "page": "https://innovate-us.org/human-centered-design-february-21",
+   "title": "Human-Centered Design for Public Servants",
+   "date": "2023-02-21",
+   "recording": "https://www.youtube.com/watch?v=ggwy4Qcu6vs"
+  },
+  {
+   "file": "defining-your-problem-february-2.md",
+   "page": "https://innovate-us.org/defining-your-problem-february-2",
+   "title": "Defining Your Problem",
+   "date": "2023-02-02",
+   "recording": "https://www.youtube.com/watch?v=Kdd80zrDyAk"
+  },
+  {
+   "file": "results-framework-getting-important-work-done.md",
+   "page": "https://innovate-us.org/results-framework-getting-important-work-done",
+   "title": "Results Framework: Getting Important Work Done",
+   "date": "2023-01-19",
+   "recording": "https://www.youtube.com/watch?v=VR7iLmnDAtE"
+  },
+  {
+   "file": "effective-measurement-and-pilots-october-20.md",
+   "page": "https://innovate-us.org/effective-measurement-and-pilots-october-20",
+   "title": "Effective Measurement and Pilots",
+   "date": "2022-10-20",
+   "recording": "https://www.youtube.com/watch?v=sGHAt9bXyI0"
+  },
+  {
+   "file": "creating-a-performance-context-with-outcomes.md",
+   "page": "https://innovate-us.org/creating-a-performance-context-with-outcomes",
+   "title": "Creating a Performance Context with Outcomes, Foresight, Planning, and Risk Management",
+   "date": "2022-10-13",
+   "recording": "https://www.youtube.com/watch?v=WbVZW-RKFHs"
+  },
+  {
+   "file": "hacking-bureaucracy-october-6.md",
+   "page": "https://innovate-us.org/hacking-bureaucracy-october-6",
+   "title": "Hacking Bureaucracy",
+   "date": "2022-10-06",
+   "recording": "https://www.youtube.com/watch?v=o8_m4oJNWHc"
+  },
+  {
+   "file": "community-engagement-a-case-study-and-conversation-september-28.md",
+   "page": "https://innovate-us.org/community-engagement-a-case-study-and-conversation-september-28",
+   "title": "Community Engagement - A Case Study and Conversation",
+   "date": "2022-09-28",
+   "recording": "https://www.youtube.com/watch?v=vAKdtIBEVUk"
+  },
+  {
+   "file": "gaining-influnece-getting-buy-in-september-22.md",
+   "page": "https://innovate-us.org/gaining-influnece-getting-buy-in-september-22",
+   "title": "Gaining Influence and Getting Buy-In for Innovation",
+   "date": "2022-09-22",
+   "recording": "https://www.youtube.com/watch?v=FuEnjCZGTEI"
+  },
+  {
+   "file": "agile-project-management-september-15.md",
+   "page": "https://innovate-us.org/agile-project-management-september-15",
+   "title": "Introduction to Agile Project Management",
+   "date": "2022-09-15",
+   "recording": "https://www.youtube.com/watch?v=8ORKMROY8HI"
+  },
+  {
+   "file": "persuasive-memo-writing-september-8.md",
+   "page": "https://innovate-us.org/persuasive-memo-writing-september-8",
+   "title": "Persuasive Memo Writing",
+   "date": "2022-09-08",
+   "recording": "https://www.youtube.com/watch?v=-3oZBQJSTZU"
+  },
+  {
+   "file": "powerful-partnerships-august-11.md",
+   "page": "https://innovate-us.org/powerful-partnerships-august-11",
+   "title": "Powerful Partnerships",
+   "date": "2022-08-11",
+   "recording": "https://www.youtube.com/watch?v=U1lh6HyfsIo"
+  },
+  {
+   "file": "behavioral-insights-july-28.md",
+   "page": "https://innovate-us.org/behavioral-insights-july-28",
+   "title": "Behavioral Insights",
+   "date": "2022-07-28",
+   "recording": "https://www.youtube.com/watch?v=qQrWDdD2470"
+  },
+  {
+   "file": "behavioral-insights-july28.md",
+   "page": "https://innovate-us.org/behavioral-insights-july28",
+   "title": "Behavioral Insights",
+   "date": "2022-07-28",
+   "recording": "https://www.youtube.com/watch?v=qQrWDdD2470"
+  },
+  {
+   "file": "defining-problems-with-data-june-30.md",
+   "page": "https://innovate-us.org/defining-problems-with-data-june-30",
+   "title": "Defining Problems with Data",
+   "date": "2022-06-30",
+   "recording": "https://www.youtube.com/watch?v=C5QyBfCZPp8"
+  },
+  {
+   "file": "innovation-101-may-19.md",
+   "page": "https://innovate-us.org/innovation-101-may-19",
+   "title": "Innovation 101",
+   "date": "2022-05-19",
+   "recording": "https://www.youtube.com/watch?v=_GzpKEvWxaA"
+  },
+  {
+   "file": "how-to-create-and-cultivate-a-culture-of-innovation-may-5.md",
+   "page": "https://innovate-us.org/how-to-create-and-cultivate-a-culture-of-innovation-may-5",
+   "title": "How to Create and Cultivate a Culture of Innovation",
+   "date": "2022-05-05",
+   "recording": "https://www.youtube.com/watch?v=ey8bxb-J-EU"
+  },
+  {
+   "file": "sustainable-neighborhoods-network-april-26.md",
+   "page": "https://innovate-us.org/sustainable-neighborhoods-network-april-26",
+   "title": "Sustainable Neighborhoods Network",
+   "date": "2022-04-26",
+   "recording": "https://www.youtube.com/watch?v=JQD-ibaWeOs"
+  },
+  {
+   "file": "innovation-101-april-21.md",
+   "page": "https://innovate-us.org/innovation-101-april-21",
+   "title": "Innovation 101",
+   "date": "2022-04-21",
+   "recording": "https://www.youtube.com/watch?v=7l8HeneoMzQ"
+  },
+  {
+   "file": "behavioral-insights-april-14.md",
+   "page": "https://innovate-us.org/behavioral-insights-april-14",
+   "title": "Behavioral Insights",
+   "date": "2022-04-14",
+   "recording": "https://www.youtube.com/watch?v=0ljinThRuVM"
+  },
+  {
+   "file": "problem-definition-april-12.md",
+   "page": "https://innovate-us.org/problem-definition-april-12",
+   "title": "Problem Definition",
+   "date": "2022-04-12",
+   "recording": "https://www.youtube.com/watch?v=IM8tcVeyHMA"
+  },
+  {
+   "file": "fast-field-scanning-and-rapid-evidence-review-march-24.md",
+   "page": "https://innovate-us.org/fast-field-scanning-and-rapid-evidence-review-march-24",
+   "title": "Fast Field Scanning and Rapid Evidence Review",
+   "date": "2022-03-24",
+   "recording": "https://www.youtube.com/watch?v=gYgEwJbD-Ao"
+  },
+  {
+   "file": "all-you-wanted-to-know-about-artificial-intelligence-and-were-afraid-to-ask.md",
+   "page": "https://innovate-us.org/all-you-wanted-to-know-about-artificial-intelligence-and-were-afraid-to-ask",
+   "title": "All You Wanted to Know About Artificial Intelligence and Were Afraid to Ask",
+   "date": "2022-03-22",
+   "recording": "https://www.youtube.com/watch?v=xzKM1ibLeQU"
+  },
+  {
+   "file": "data-in-government-march-17.md",
+   "page": "https://innovate-us.org/data-in-government-march-17",
+   "title": "Data in Government",
+   "date": "2022-03-17",
+   "recording": "https://www.youtube.com/watch?v=0HglBhA1Ui8"
+  },
+  {
+   "file": "behavioral-insights-march-10.md",
+   "page": "https://innovate-us.org/behavioral-insights-march-10",
+   "title": "Behavioral Insights",
+   "date": "2022-03-10",
+   "recording": "https://www.youtube.com/watch?v=bEe2KsIMNfE"
+  },
+  {
+   "file": "defining-problems-with-people-human-centered-design-february-24.md",
+   "page": "https://innovate-us.org/defining-problems-with-people-human-centered-design-february-24",
+   "title": "Defining Problems with People: Human-Centered Design",
+   "date": "2022-02-24",
+   "recording": "https://www.youtube.com/watch?v=SVABlOSCWZo"
+  },
+  {
+   "file": "group-facilitation-and-conducting-workshops.md",
+   "page": "https://innovate-us.org/group-facilitation-and-conducting-workshops",
+   "title": "Group Facilitation and Conducting Workshops",
+   "date": "2022-02-15",
+   "recording": "https://www.youtube.com/watch?v=Ro5VE-9X2Ko"
+  },
+  {
+   "file": "data-in-government-february-10.md",
+   "page": "https://innovate-us.org/data-in-government-february-10",
+   "title": "Data in Government",
+   "date": "2022-02-10",
+   "recording": "https://www.youtube.com/watch?v=oltCyT1bdvg"
+  },
+  {
+   "file": "killer-memos-effective-memo-writing-february-8.md",
+   "page": "https://innovate-us.org/killer-memos-effective-memo-writing-february-8",
+   "title": "Killer Memos: Effective Memo Writing",
+   "date": "2022-02-08",
+   "recording": "https://www.youtube.com/watch?v=Ayc-utZunHI"
+  },
+  {
+   "file": "equitable-public-engagement-with-technology-february-3.md",
+   "page": "https://innovate-us.org/equitable-public-engagement-with-technology-february-3",
+   "title": "Equitable Public Engagement with Technology",
+   "date": "2022-02-03",
+   "recording": "https://www.youtube.com/watch?v=1XtvpCB8YxE"
+  },
+  {
+   "file": "human-centered-design-for-managers-february-1.md",
+   "page": "https://innovate-us.org/human-centered-design-for-managers-february-1",
+   "title": "Human-Centered Design for Managers",
+   "date": "2022-02-01",
+   "recording": "https://www.youtube.com/watch?v=GdOKiDXzCik"
+  },
+  {
+   "file": "what-now-how-the-role-of-public-servant-leader.md",
+   "page": "https://innovate-us.org/what-now-how-the-role-of-public-servant-leader",
+   "title": "What now? How the role of Public Servant Leader is Evolving Post Covid and the Digital Revolution",
+   "date": "2022-01-25",
+   "recording": "https://www.youtube.com/watch?v=3ej2Gi3dYsw"
+  },
+  {
+   "file": "killer-memos-effective-memo-writing-january-20.md",
+   "page": "https://innovate-us.org/killer-memos-effective-memo-writing-january-20",
+   "title": "Killer Memos: Effective Memo Writing",
+   "date": "2022-01-20",
+   "recording": "https://www.youtube.com/watch?v=ztQn_C8F2Lc"
+  },
+  {
+   "file": "killer-memos-december-7.md",
+   "page": "https://innovate-us.org/killer-memos-december-7",
+   "title": "Killer Memos: Effective Memo Writing",
+   "date": "2021-12-07",
+   "recording": "https://www.youtube.com/watch?v=ztQn_C8F2Lc"
+  },
+  {
+   "file": "innovating-in-the-public-interest-getting-started.md",
+   "page": "https://innovate-us.org/innovating-in-the-public-interest-getting-started",
+   "title": null,
+   "date": null,
+   "recording": null
+  },
+  {
+   "file": "innovating-in-the-public-interest-innovating-organizationally.md",
+   "page": "https://innovate-us.org/innovating-in-the-public-interest-innovating-organizationally",
+   "title": null,
+   "date": null,
+   "recording": null
+  },
+  {
+   "file": "strategic-storytelling-in-the-public-sector.md",
+   "page": "https://innovate-us.org/strategic-storytelling-in-the-public-sector",
+   "title": null,
+   "date": null,
+   "recording": null
+  },
+  {
+   "file": "using-ai-to-understand-public-sentiment.md",
+   "page": "https://innovate-us.org/using-ai-to-understand-public-sentiment",
+   "title": null,
+   "date": null,
+   "recording": null
+  }
+ ]
+}

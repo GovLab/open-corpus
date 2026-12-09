@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/ai-for-public-sector-procurement"
 enrol: "https://course.innovate-us.org/course/view.php?id=49"
 length: "5:11"
 transcript: "captions of the video"
+summary: "This video walks through five procurement stages, from planning and solicitation to vendor engagement, evaluation and award, and contract management, naming AI uses in each and noting that award decisions stay with people."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # The Procurement Lifecycle and Where AI Fits
 
 Course: [AI For Public Sector Procurement](../README.md) · Module: [3. AI Applications Across the Procurement Lifecycle](README.md) · video 1 of 1 · 5:11
+
+AI summary: This video walks through five procurement stages, from planning and solicitation to vendor engagement, evaluation and award, and contract management, naming AI uses in each and noting that award decisions stay with people.
 
 ## Transcript
 

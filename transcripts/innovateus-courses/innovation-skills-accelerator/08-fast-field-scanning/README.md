@@ -19,8 +19,8 @@ Introduces a set of research strategies that enable public servants to identify 
 
 ## Videos
 
-1. [Video 8.1: Introduction to Fast Field Scanning](01-introduction-to-fast-field-scanning.md) (11:02)
-2. [Video 8.2: Fast Field Scanning Part 2](02-fast-field-scanning-part-2.md) (8:14)
+1. [Video 8.1: Introduction to Fast Field Scanning](01-introduction-to-fast-field-scanning.md) (11:02): This video lays out fast field scanning for solutions tried elsewhere, using documentary sources such as news alerts, government reports, journals and solutions journalism, and ways to find and interview experts. (AI summary)
+2. [Video 8.2: Fast Field Scanning Part 2](02-fast-field-scanning-part-2.md) (8:14): This video outlines how to judge whether a solution worked, using systematic reviews and evidence clearinghouses, and whether it will transfer, contrasting Tennessee's class size experiment with California's failed replication. (AI summary)
 
 * * *
 

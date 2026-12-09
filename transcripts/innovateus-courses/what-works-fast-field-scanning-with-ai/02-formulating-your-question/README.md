@@ -19,10 +19,10 @@ Uses root cause analysis and the 5 whys exercise to frame and scope a specific p
 
 ## Videos
 
-1. [Video 2.1](01-video-2-1.md) (3:11)
-2. [Video 2.2](02-video-2-2.md) (7:43)
-3. [Video 2.3](03-video-2-3.md) (3:48)
-4. [Video 2.4](04-video-2-4.md) (5:46)
+1. [Video 2.1](01-video-2-1.md) (3:11): This video defines problem definition and argues for doing it before searching for solutions, using mask wearing during COVID-19 to show how different root causes point to different fixes. (AI summary)
+2. [Video 2.2](02-video-2-2.md) (7:43): This video breaks problem definition into four steps: narrowing the scope, finding root causes with the five whys, identifying who is most affected, and reframing, then checks the result with the LASSO test. (AI summary)
+3. [Video 2.3](03-video-2-3.md) (3:48): This video shows how to turn a problem definition into a search query using everyday keywords, wildcard and truncation symbols, and Boolean operators, with a search on dyslexia and literacy as the example. (AI summary)
+4. [Video 2.4](04-video-2-4.md) (5:46): This video demonstrates prompting ChatGPT to list root causes of low literacy among K-4 students in California and to draft a search prompt, and lists features of effective prompts such as clarity and context. (AI summary)
 
 * * *
 

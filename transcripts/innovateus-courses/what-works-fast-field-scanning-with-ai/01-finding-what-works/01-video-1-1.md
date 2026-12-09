@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai"
 enrol: "https://course.innovate-us.org/course/view.php?id=33"
 length: "8:56"
 transcript: "automatic captions of the video"
+summary: "This video introduces fast field scanning and its three stages, then follows Maria, a state education program manager, as she gathers evidence on early literacy from evidence sites, ChatGPT, Claude and experts."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 1.1
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · Module: [1. Finding what works](README.md) · video 1 of 2 · 8:56
+
+AI summary: This video introduces fast field scanning and its three stages, then follows Maria, a state education program manager, as she gathers evidence on early literacy from evidence sites, ChatGPT, Claude and experts.
 
 ## Automatic transcript
 

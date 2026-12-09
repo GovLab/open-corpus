@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai"
 enrol: "https://course.innovate-us.org/course/view.php?id=33"
 length: "8:31"
 transcript: "automatic captions of the video"
+summary: "This video details methods for evaluating solutions with the people affected: interviews, surveys such as New Jersey's emoticon pulse check, and service blueprinting, plus citizen juries and crowdsourced evidence."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 6.1
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · Module: [6. Participatory evaluation of what worked](README.md) · video 1 of 2 · 8:31
+
+AI summary: This video details methods for evaluating solutions with the people affected: interviews, surveys such as New Jersey's emoticon pulse check, and service blueprinting, plus citizen juries and crowdsourced evidence.
 
 ## Automatic transcript
 

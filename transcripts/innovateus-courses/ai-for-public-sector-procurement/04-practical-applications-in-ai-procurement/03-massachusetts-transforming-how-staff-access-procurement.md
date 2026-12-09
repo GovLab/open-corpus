@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/ai-for-public-sector-procurement"
 enrol: "https://course.innovate-us.org/course/view.php?id=49"
 length: "2:37"
 transcript: "captions of the video"
+summary: "This video presents ABE, the Assistive Buyers Engine, a generative AI assistant Massachusetts developed with a Northeastern University program so staff can ask plain-language questions across more than 80 procurement documents."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Massachusetts: Transforming How Staff Access Procurement Guidance
 
 Course: [AI For Public Sector Procurement](../README.md) · Module: [4. Practical Applications in AI Procurement](README.md) · video 3 of 6 · 2:37
+
+AI summary: This video presents ABE, the Assistive Buyers Engine, a generative AI assistant Massachusetts developed with a Northeastern University program so staff can ask plain-language questions across more than 80 procurement documents.
 
 ## Transcript
 

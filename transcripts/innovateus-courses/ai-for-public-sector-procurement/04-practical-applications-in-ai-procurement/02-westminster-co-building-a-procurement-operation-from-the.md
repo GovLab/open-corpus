@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/ai-for-public-sector-procurement"
 enrol: "https://course.innovate-us.org/course/view.php?id=49"
 length: "4:23"
 transcript: "captions of the video"
+summary: "This video recounts how the procurement manager of Westminster, Colorado, used AI to draft RFPs in hours instead of weeks and built a custom agent grounded in the municipal code, while keeping staff review of every draft."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Westminster, CO: Building a Procurement Operation from the Ground Up with AI
 
 Course: [AI For Public Sector Procurement](../README.md) · Module: [4. Practical Applications in AI Procurement](README.md) · video 2 of 6 · 4:23
+
+AI summary: This video recounts how the procurement manager of Westminster, Colorado, used AI to draft RFPs in hours instead of weeks and built a custom agent grounded in the municipal code, while keeping staff review of every draft.
 
 ## Transcript
 

@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/human-centered-design"
 enrol: "https://course.innovate-us.org/course/view.php?id=32"
 length: "4:29"
 transcript: "captions of the video"
+summary: "This video demonstrates the Five Whys tool on a statement about lower employee engagement since COVID-19 and reviews a five-point checklist adapted from the Stanford d.school for testing a problem statement."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 2.3: Tools for Problem Framing
 
 Course: [Human-Centered Design](../README.md) · Module: [2. Empathize](README.md) · video 3 of 7 · 4:29
+
+AI summary: This video demonstrates the Five Whys tool on a statement about lower employee engagement since COVID-19 and reviews a five-point checklist adapted from the Stanford d.school for testing a problem statement.
 
 ## Transcript
 

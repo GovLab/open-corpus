@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai"
 enrol: "https://course.innovate-us.org/course/view.php?id=33"
 length: "5:35"
 transcript: "automatic captions of the video"
+summary: "This video reviews news sources for finding solutions, including the Solutions Journalism Network's Story Tracker, New York Times Headway, the Philadelphia Citizen and Google News alerts, plus government research reports."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 3.1
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · Module: [3. Finding solutions from documents and data](README.md) · video 1 of 3 · 5:35
+
+AI summary: This video reviews news sources for finding solutions, including the Solutions Journalism Network's Story Tracker, New York Times Headway, the Philadelphia Citizen and Google News alerts, plus government research reports.
 
 ## Automatic transcript
 

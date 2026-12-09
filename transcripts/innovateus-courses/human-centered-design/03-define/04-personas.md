@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/human-centered-design"
 enrol: "https://course.innovate-us.org/course/view.php?id=32"
 length: "8:00"
 transcript: "captions of the video"
+summary: "This video defines personas as fictional characters built from customer research, gives steps for creating them, and shows examples from adult education, an Indiana workforce plan, and a city daycare agency."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 3.4: Personas
 
 Course: [Human-Centered Design](../README.md) · Module: [3. Define](README.md) · video 4 of 4 · 8:00
+
+AI summary: This video defines personas as fictional characters built from customer research, gives steps for creating them, and shows examples from adult education, an Indiana workforce plan, and a city daycare agency.
 
 ## Transcript
 
