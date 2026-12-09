@@ -30,7 +30,7 @@ Join us to hear from Joshua Schoop, director at the Day One Project, and cover s
 
 ## Moderators
 
-- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Change and the GovLab
+- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Social Change and the GovLab
 
 Recording: https://www.youtube.com/watch?v=ztQn_C8F2Lc
 
