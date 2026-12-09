@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/ai-for-public-sector-procurement"
 enrol: "https://course.innovate-us.org/course/view.php?id=49"
 length: "1:45"
 transcript: "captions of the video"
+summary: "This video defines AI as a set of tools for processing information and stresses two points for procurement teams: AI predicts patterns rather than exercising judgment, and its output depends on the prompts it is given."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # What Is AI?
 
 Course: [AI For Public Sector Procurement](../README.md) · Module: [2. Understanding AI's Potential for Public Procurement](README.md) · video 1 of 3 · 1:45
+
+AI summary: This video defines AI as a set of tools for processing information and stresses two points for procurement teams: AI predicts patterns rather than exercising judgment, and its output depends on the prompts it is given.
 
 ## Transcript
 

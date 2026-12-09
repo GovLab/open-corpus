@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/ai-for-public-sector-procurement"
 enrol: "https://course.innovate-us.org/course/view.php?id=49"
 length: "1:05"
 transcript: "captions of the video"
+summary: "This video previews a set of city and state case studies in which procurement teams used AI for specific problems, such as issuing an RFP in 24 hours or discovering that their data was not ready for AI."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Practical AI Applications in Procurement
 
 Course: [AI For Public Sector Procurement](../README.md) · Module: [4. Practical Applications in AI Procurement](README.md) · video 1 of 6 · 1:05
+
+AI summary: This video previews a set of city and state case studies in which procurement teams used AI for specific problems, such as issuing an RFP in 24 hours or discovering that their data was not ready for AI.
 
 ## Transcript
 

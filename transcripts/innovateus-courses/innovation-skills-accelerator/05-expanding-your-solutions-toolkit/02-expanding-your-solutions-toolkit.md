@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "11:44"
 transcript: "captions of the video"
+summary: "This video surveys newer solution types, including nudges, chatbots, open data, innovation fellowships and pull markets like the Orphan Drug Act, and details the three-phase Bridging the Word Gap prize challenge."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 5.2 Expanding Your Solutions Toolkit
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [5. Expanding Your Solutions Toolkit](README.md) · video 2 of 2 · 11:44
+
+AI summary: This video surveys newer solution types, including nudges, chatbots, open data, innovation fellowships and pull markets like the Orphan Drug Act, and details the three-phase Bridging the Word Gap prize challenge.
 
 ## Transcript
 

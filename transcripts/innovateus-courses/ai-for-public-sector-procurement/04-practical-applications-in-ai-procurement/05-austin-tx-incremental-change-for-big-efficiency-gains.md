@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/ai-for-public-sector-procurement"
 enrol: "https://course.innovate-us.org/course/view.php?id=49"
 length: "2:20"
 transcript: "captions of the video"
+summary: "This video shows how Austin, Texas, mapped its procurement workflows to find routine steps to streamline, including AI summaries of contract history that prepare managers for social service contract negotiations."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Austin, TX: Incremental Change for Big Efficiency Gains
 
 Course: [AI For Public Sector Procurement](../README.md) · Module: [4. Practical Applications in AI Procurement](README.md) · video 5 of 6 · 2:20
+
+AI summary: This video shows how Austin, Texas, mapped its procurement workflows to find routine steps to streamline, including AI summaries of contract history that prepare managers for social service contract negotiations.
 
 ## Transcript
 

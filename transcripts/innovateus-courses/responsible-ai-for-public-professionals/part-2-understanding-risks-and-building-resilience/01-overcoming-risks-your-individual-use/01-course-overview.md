@@ -9,6 +9,8 @@ url: "https://innovate-us.org/course/responsible-ai-for-public-professionals"
 enrol: "https://course.innovate-us.org/course/view.php?id=40"
 length: "1:14"
 transcript: "captions of the video"
+summary: "This lesson introduces the module and turns the focus from how to use GenAI toward the risks of misusing it."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

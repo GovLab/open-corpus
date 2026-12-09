@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai"
 enrol: "https://course.innovate-us.org/course/view.php?id=33"
 length: "5:06"
 transcript: "automatic captions of the video"
+summary: "This video uses Tennessee's 1980s class-size experiment and California's failed attempt to replicate it to explain support factors, the local conditions a solution needs in order to work elsewhere."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 1.2
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · Module: [1. Finding what works](README.md) · video 2 of 2 · 5:06
+
+AI summary: This video uses Tennessee's 1980s class-size experiment and California's failed attempt to replicate it to explain support factors, the local conditions a solution needs in order to work elsewhere.
 
 ## Automatic transcript
 

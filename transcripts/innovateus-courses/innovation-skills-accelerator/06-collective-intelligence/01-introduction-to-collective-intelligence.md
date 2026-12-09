@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "8:42"
 transcript: "captions of the video"
+summary: "This video distinguishes three kinds of collective intelligence: crowdsourcing, as in Napoleon's food preservation prize, collaboration on Helsinki's carbon neutrality plan, and co-creation in Athens and Lakewood, Colorado."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 6.1: Introduction to Collective Intelligence
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [6. Collective Intelligence](README.md) · video 1 of 2 · 8:42
+
+AI summary: This video distinguishes three kinds of collective intelligence: crowdsourcing, as in Napoleon's food preservation prize, collaboration on Helsinki's carbon neutrality plan, and co-creation in Athens and Lakewood, Colorado.
 
 ## Transcript
 

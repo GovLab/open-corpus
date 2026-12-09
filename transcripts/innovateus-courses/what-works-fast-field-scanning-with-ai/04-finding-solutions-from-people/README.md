@@ -19,10 +19,10 @@ One of the fastest ways to find what works is by talking to knowledgeable people
 
 ## Videos
 
-1. [Video 4.1](01-video-4-1.md) (2:34)
-2. [Video 4.2](02-video-4-2.md) (6:37)
-3. [Video 4.3](03-video-4-3.md) (7:02)
-4. [Video 4.4](04-video-4-4.md) (2:48)
+1. [Video 4.1](01-video-4-1.md) (2:34): This video makes the case for learning about solutions directly from people, citing a leader of Houston's Coalition for the Homeless who could explain why a housing first approach reduced homelessness there. (AI summary)
+2. [Video 4.2](02-video-4-2.md) (6:37): This video outlines whom to consult about solutions: government peers, practitioner networks and communities of practice, and academics found through Google Scholar, ScienceDirect and the Scholars Strategy Network. (AI summary)
+3. [Video 4.3](03-video-4-3.md) (7:02): This video covers finding experts through social media hashtags, Reddit and fediverse platforms, gives tips on timing expert interviews, and cites open innovation examples such as Challenge.gov and Lakewood, Colorado. (AI summary)
+4. [Video 4.4](04-video-4-4.md) (2:48): This video shows ChatGPT producing a list of academic and practitioner experts on early childhood literacy, warns that AI can invent biographical details that need checking, and recaps the module on learning from people. (AI summary)
 
 * * *
 

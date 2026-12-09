@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai"
 enrol: "https://course.innovate-us.org/course/view.php?id=33"
 length: "7:17"
 transcript: "automatic captions of the video"
+summary: "This video explains the evidence hierarchy, from systematic reviews and clearinghouses such as the Cochrane Library and Campbell Collaboration to randomized controlled trials, and sets out the limits of RCTs."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 5.2
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · Module: [5. Did it work?](README.md) · video 2 of 4 · 7:17
+
+AI summary: This video explains the evidence hierarchy, from systematic reviews and clearinghouses such as the Cochrane Library and Campbell Collaboration to randomized controlled trials, and sets out the limits of RCTs.
 
 ## Automatic transcript
 

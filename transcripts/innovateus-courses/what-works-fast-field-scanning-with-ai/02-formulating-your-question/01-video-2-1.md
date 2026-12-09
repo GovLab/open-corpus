@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai"
 enrol: "https://course.innovate-us.org/course/view.php?id=33"
 length: "3:11"
 transcript: "automatic captions of the video"
+summary: "This video defines problem definition and argues for doing it before searching for solutions, using mask wearing during COVID-19 to show how different root causes point to different fixes."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 2.1
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · Module: [2. Formulating your question](README.md) · video 1 of 4 · 3:11
+
+AI summary: This video defines problem definition and argues for doing it before searching for solutions, using mask wearing during COVID-19 to show how different root causes point to different fixes.
 
 ## Automatic transcript
 

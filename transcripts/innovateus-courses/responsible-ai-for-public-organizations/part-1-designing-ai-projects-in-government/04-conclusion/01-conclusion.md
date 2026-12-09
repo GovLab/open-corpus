@@ -9,6 +9,8 @@ url: "https://innovate-us.org/course/responsible-ai-for-public-organizations"
 enrol: "https://course.innovate-us.org/course/view.php?id=41"
 length: "1:26"
 transcript: "captions of the video"
+summary: "The conclusion video summarizes the key learning points from the course, including understanding different AI approaches, selecting and prioritizing impactful AI projects, ensuring data quality, developing an AI-ready workforce, and navigating ethical…"
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

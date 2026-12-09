@@ -9,6 +9,8 @@ url: "https://innovate-us.org/course/responsible-ai-for-public-sector-legal-prof
 enrol: "https://course.innovate-us.org/course/view.php?id=44"
 length: "5:09"
 transcript: "captions of the video"
+summary: "This video explores additional AI applications including roleplaying to prepare for legal arguments, coaching and tutoring on complex topics, analyzing data to identify patterns, and translating legal information to make it more accessible."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

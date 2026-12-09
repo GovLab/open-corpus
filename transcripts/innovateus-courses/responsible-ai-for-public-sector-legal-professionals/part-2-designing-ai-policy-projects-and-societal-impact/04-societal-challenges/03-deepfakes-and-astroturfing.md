@@ -9,6 +9,8 @@ url: "https://innovate-us.org/course/responsible-ai-for-public-sector-legal-prof
 enrol: "https://course.innovate-us.org/course/view.php?id=45"
 length: "5:28"
 transcript: "captions of the video"
+summary: "This video explores the challenges of AI-generated synthetic media (deepfakes) and mass-produced comments (astroturfing)."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

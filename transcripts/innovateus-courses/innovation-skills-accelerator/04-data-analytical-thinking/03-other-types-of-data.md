@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "6:34"
 transcript: "captions of the video"
+summary: "This video describes data gathered by residents, such as radiation readings after Fukushima and Louisville's sensor-equipped asthma inhalers, plus data collaboratives and four levels of analysis from descriptive to causal."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 4.3: Other Types of Data
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [4. Data Analytical Thinking](README.md) · video 3 of 4 · 6:34
+
+AI summary: This video describes data gathered by residents, such as radiation readings after Fukushima and Louisville's sensor-equipped asthma inhalers, plus data collaboratives and four levels of analysis from descriptive to causal.
 
 ## Transcript
 

@@ -9,6 +9,8 @@ url: "https://innovate-us.org/course/responsible-ai-for-public-organizations"
 enrol: "https://course.innovate-us.org/course/view.php?id=42"
 length: "4:49"
 transcript: "captions of the video"
+summary: "This video discusses four common causes of data quality issues in public sector organizations: poor validation due to outdated systems, lack of formal data governance programs, cultural factors, and lack of funding."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

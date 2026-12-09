@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "9:17"
 transcript: "captions of the video"
+summary: "This video walks through three steps of problem definition: writing a specific statement of what, when and where, asking why five times to reach actionable root causes, and listing who is most affected."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 2.2: How to engage in effective problem solving
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [2. Introduction to Problem Definition](README.md) · video 2 of 3 · 9:17
+
+AI summary: This video walks through three steps of problem definition: writing a specific statement of what, when and where, asking why five times to reach actionable root causes, and listing who is most affected.
 
 ## Transcript
 

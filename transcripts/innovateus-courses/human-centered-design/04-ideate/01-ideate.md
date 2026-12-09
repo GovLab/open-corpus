@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/human-centered-design"
 enrol: "https://course.innovate-us.org/course/view.php?id=32"
 length: "2:24"
 transcript: "captions of the video"
+summary: "This video begins the Ideate module on generating many ideas in a group, citing a state agency session where 25 people produced over 300 ideas in 20 minutes, and previews brainstorming and prioritization."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 4.1: Ideate
 
 Course: [Human-Centered Design](../README.md) · Module: [4. Ideate](README.md) · video 1 of 4 · 2:24
+
+AI summary: This video begins the Ideate module on generating many ideas in a group, citing a state agency session where 25 people produced over 300 ideas in 20 minutes, and previews brainstorming and prioritization.
 
 ## Transcript
 

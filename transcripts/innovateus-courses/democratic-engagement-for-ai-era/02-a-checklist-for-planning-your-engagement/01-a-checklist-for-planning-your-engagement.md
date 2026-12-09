@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/democratic-engagement-for-ai-era"
 enrol: "https://course.innovate-us.org/course/view.php?id=46"
 length: "3:06"
 transcript: "captions of the video"
+summary: "This video introduces the nine essential design decisions that shape whether an engagement produces meaningful, legitimate results."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

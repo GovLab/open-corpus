@@ -9,6 +9,8 @@ url: "https://innovate-us.org/course/responsible-ai-for-public-professionals"
 enrol: "https://course.innovate-us.org/course/view.php?id=39"
 length: "3:28"
 transcript: "captions of the video"
+summary: "GenAI's content analysis capabilities are explored, including summarizing documents, extracting key points, analyzing code, and assisting with modernizing legacy systems."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "8:37"
 transcript: "captions of the video"
+summary: "This video discusses how data helps define problems, from Boston's analysis of ambulance response times to forming a hypothesis, triangulating several sources, and starting with administrative data."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 4.1: Using data to define public problems
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [4. Data Analytical Thinking](README.md) · video 1 of 4 · 8:37
+
+AI summary: This video discusses how data helps define problems, from Boston's analysis of ambulance response times to forming a hypothesis, triangulating several sources, and starting with administrative data.
 
 ## Transcript
 

@@ -19,8 +19,8 @@ In this introduction, we explain why it is urgent and important to have a set of
 
 ## Videos
 
-1. [Video 1.1](01-video-1-1.md) (8:56)
-2. [Video 1.2](02-video-1-2.md) (5:06)
+1. [Video 1.1](01-video-1-1.md) (8:56): This video introduces fast field scanning and its three stages, then follows Maria, a state education program manager, as she gathers evidence on early literacy from evidence sites, ChatGPT, Claude and experts. (AI summary)
+2. [Video 1.2](02-video-1-2.md) (5:06): This video uses Tennessee's 1980s class-size experiment and California's failed attempt to replicate it to explain support factors, the local conditions a solution needs in order to work elsewhere. (AI summary)
 
 * * *
 

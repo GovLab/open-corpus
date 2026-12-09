@@ -9,6 +9,8 @@ url: "https://innovate-us.org/course/responsible-ai-for-public-organizations"
 enrol: "https://course.innovate-us.org/course/view.php?id=42"
 length: "3:23"
 transcript: "captions of the video"
+summary: "This video explores the impact of data quality issues on AI projects, highlighting how poor data quality can lead to wasted staff hours and wrong conclusions."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

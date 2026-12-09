@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/democratic-engagement-for-ai-era"
 enrol: "https://course.innovate-us.org/course/view.php?id=46"
 length: "5:28"
 transcript: "captions of the video"
+summary: "This video explores the tradeoffs between self-selection and targeted selection, and between representative and non-representative approaches."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

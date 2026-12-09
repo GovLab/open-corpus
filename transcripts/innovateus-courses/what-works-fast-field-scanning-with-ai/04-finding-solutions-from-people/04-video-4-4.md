@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai"
 enrol: "https://course.innovate-us.org/course/view.php?id=33"
 length: "2:48"
 transcript: "automatic captions of the video"
+summary: "This video shows ChatGPT producing a list of academic and practitioner experts on early childhood literacy, warns that AI can invent biographical details that need checking, and recaps the module on learning from people."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 4.4
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · Module: [4. Finding solutions from people](README.md) · video 4 of 4 · 2:48
+
+AI summary: This video shows ChatGPT producing a list of academic and practitioner experts on early childhood literacy, warns that AI can invent biographical details that need checking, and recaps the module on learning from people.
 
 ## Automatic transcript
 

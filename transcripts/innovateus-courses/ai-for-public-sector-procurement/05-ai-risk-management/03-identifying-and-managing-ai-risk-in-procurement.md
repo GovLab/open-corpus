@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/ai-for-public-sector-procurement"
 enrol: "https://course.innovate-us.org/course/view.php?id=49"
 length: "3:28"
 transcript: "captions of the video"
+summary: "This video reviews four categories of AI risk in procurement (quality, security, transparency, and organizational resistance), with mitigation steps for each and the roles of IT, legal, program staff, and leadership."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Identifying and Managing AI Risk in Procurement
 
 Course: [AI For Public Sector Procurement](../README.md) · Module: [5. AI Risk Management](README.md) · video 3 of 3 · 3:28
+
+AI summary: This video reviews four categories of AI risk in procurement (quality, security, transparency, and organizational resistance), with mitigation steps for each and the roles of IT, legal, program staff, and leadership.
 
 ## Transcript
 

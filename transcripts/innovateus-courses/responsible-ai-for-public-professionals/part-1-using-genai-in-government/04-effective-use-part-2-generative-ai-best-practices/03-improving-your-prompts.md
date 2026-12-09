@@ -9,6 +9,8 @@ url: "https://innovate-us.org/course/responsible-ai-for-public-professionals"
 enrol: "https://course.innovate-us.org/course/view.php?id=39"
 length: "3:43"
 transcript: "captions of the video"
+summary: "Five techniques to enhance GenAI interactions are explored: going step by step, dialogue with the AI, splitting up large tasks, context limit awareness, and directly asking what information the GenAI assistant needs."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

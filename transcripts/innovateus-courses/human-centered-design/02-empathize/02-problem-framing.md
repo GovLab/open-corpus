@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/human-centered-design"
 enrol: "https://course.innovate-us.org/course/view.php?id=32"
 length: "3:21"
 transcript: "captions of the video"
+summary: "This video explains problem framing through the slow elevator example, where asking employees revealed they were bored while waiting, and distinguishes people-centered problems from technical challenges."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 2.2: Problem Framing
 
 Course: [Human-Centered Design](../README.md) · Module: [2. Empathize](README.md) · video 2 of 7 · 3:21
+
+AI summary: This video explains problem framing through the slow elevator example, where asking employees revealed they were bored while waiting, and distinguishes people-centered problems from technical challenges.
 
 ## Transcript
 

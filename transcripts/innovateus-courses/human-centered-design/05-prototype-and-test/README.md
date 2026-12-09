@@ -19,8 +19,8 @@ Develop an understanding of rapid prototyping. Apply methods from the prototypin
 
 ## Videos
 
-1. [Video 5.1: Prototyping](01-prototyping.md) (6:24)
-2. [Video 5.2: Testing](02-testing.md) (5:30)
+1. [Video 5.1: Prototyping](01-prototyping.md) (6:24): This video argues for testing rough prototypes before implementation, with examples such as a flip chart of marketing messages and a cardboard community center, and a framework of what a product must, should, and could do. (AI summary)
+2. [Video 5.2: Testing](02-testing.md) (5:30): This video shows how to plan and learn from prototype tests, using recruitment messages for home child care providers and a paper-frame mock video in Detroit, and the PACE acronym: protect, amplify, change, eliminate. (AI summary)
 
 * * *
 

@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/democratic-engagement-for-ai-era"
 enrol: "https://course.innovate-us.org/course/view.php?id=46"
 length: "7:30"
 transcript: "captions of the video"
+summary: "This video addresses the most consequential step in engagement: turning input into action and communicating the results."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

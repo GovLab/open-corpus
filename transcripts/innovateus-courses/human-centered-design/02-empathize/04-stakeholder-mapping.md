@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/human-centered-design"
 enrol: "https://course.innovate-us.org/course/view.php?id=32"
 length: "5:07"
 transcript: "captions of the video"
+summary: "This video walks through a stakeholder map for a workplace connection project, sorting people by direct and indirect experience, subject expertise, power and influence, and community to decide whom to engage."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 2.4: Stakeholder Mapping
 
 Course: [Human-Centered Design](../README.md) · Module: [2. Empathize](README.md) · video 4 of 7 · 5:07
+
+AI summary: This video walks through a stakeholder map for a workplace connection project, sorting people by direct and indirect experience, subject expertise, power and influence, and community to decide whom to engage.
 
 ## Transcript
 

@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/ai-for-public-sector-procurement"
 enrol: "https://course.innovate-us.org/course/view.php?id=49"
 length: "2:37"
 transcript: "captions of the video"
+summary: "This video compares three ways to get started with AI tools: try features already in enterprise software or free versions, buy an AI-powered product, or build a custom solution, with the conditions that suit each."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Choosing the Right AI Tools
 
 Course: [AI For Public Sector Procurement](../README.md) · Module: [6. AI Implementation Strategies for Procurement Teams](README.md) · video 2 of 4 · 2:37
+
+AI summary: This video compares three ways to get started with AI tools: try features already in enterprise software or free versions, buy an AI-powered product, or build a custom solution, with the conditions that suit each.
 
 ## Transcript
 

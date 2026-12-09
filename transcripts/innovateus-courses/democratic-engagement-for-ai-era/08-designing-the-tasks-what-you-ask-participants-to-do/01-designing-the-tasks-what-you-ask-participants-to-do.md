@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/democratic-engagement-for-ai-era"
 enrol: "https://course.innovate-us.org/course/view.php?id=46"
 length: "10:05"
 transcript: "captions of the video"
+summary: "This video explains why task design determines whether participation produces usable results."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

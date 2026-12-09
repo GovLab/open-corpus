@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "8:06"
 transcript: "captions of the video"
+summary: "This video argues that a poorly defined problem leads to solutions that miss root causes, citing a school absenteeism texting plan, the 1995 Chicago heat wave, and a New Jersey survey of businesses before pandemic grants."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 2.1: Why Problem Definition Matters
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [2. Introduction to Problem Definition](README.md) · video 1 of 3 · 8:06
+
+AI summary: This video argues that a poorly defined problem leads to solutions that miss root causes, citing a school absenteeism texting plan, the 1995 Chicago heat wave, and a New Jersey survey of businesses before pandemic grants.
 
 ## Transcript
 

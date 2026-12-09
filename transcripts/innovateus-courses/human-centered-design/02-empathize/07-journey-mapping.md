@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/human-centered-design"
 enrol: "https://course.innovate-us.org/course/view.php?id=32"
 length: "7:32"
 transcript: "captions of the video"
+summary: "This video covers journey mapping with examples from USA.gov and the US Department of Veterans Affairs, three steps for creating a map, and a sample map of a work-from-home morning from starting work to lunch."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 2.7: Journey Mapping
 
 Course: [Human-Centered Design](../README.md) · Module: [2. Empathize](README.md) · video 7 of 7 · 7:32
+
+AI summary: This video covers journey mapping with examples from USA.gov and the US Department of Veterans Affairs, three steps for creating a map, and a sample map of a work-from-home morning from starting work to lunch.
 
 ## Transcript
 

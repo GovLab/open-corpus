@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/ai-for-public-sector-procurement"
 enrol: "https://course.innovate-us.org/course/view.php?id=49"
 length: "4:23"
 transcript: "captions of the video"
+summary: "This video lays out five components of a procurement AI action plan: discovery, alignment with strategic objectives, interdepartmental engagement, change management, and evaluation against baseline KPIs."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Strategy to Action: Building Your Procurement AI Plan
 
 Course: [AI For Public Sector Procurement](../README.md) · Module: [7. Strategy to Action: Building Your Procurement AI Plan](README.md) · video 1 of 3 · 4:23
+
+AI summary: This video lays out five components of a procurement AI action plan: discovery, alignment with strategic objectives, interdepartmental engagement, change management, and evaluation against baseline KPIs.
 
 ## Transcript
 

@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "8:54"
 transcript: "captions of the video"
+summary: "This video covers two human-centered design methods: interviewing, from sampling and recruiting to consent, with a worker safety reporting site as the example, and service blueprinting of a driver's license replacement."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 3.2: How to use Human Centered Design to Define a Problem
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [3. Human Centered Design](README.md) · video 2 of 3 · 8:54
+
+AI summary: This video covers two human-centered design methods: interviewing, from sampling and recruiting to consent, with a worker safety reporting site as the example, and service blueprinting of a driver's license replacement.
 
 ## Transcript
 

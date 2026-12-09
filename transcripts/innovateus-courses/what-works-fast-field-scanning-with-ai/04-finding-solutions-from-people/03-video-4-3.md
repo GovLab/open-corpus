@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai"
 enrol: "https://course.innovate-us.org/course/view.php?id=33"
 length: "7:02"
 transcript: "automatic captions of the video"
+summary: "This video covers finding experts through social media hashtags, Reddit and fediverse platforms, gives tips on timing expert interviews, and cites open innovation examples such as Challenge.gov and Lakewood, Colorado."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 4.3
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · Module: [4. Finding solutions from people](README.md) · video 3 of 4 · 7:02
+
+AI summary: This video covers finding experts through social media hashtags, Reddit and fediverse platforms, gives tips on timing expert interviews, and cites open innovation examples such as Challenge.gov and Lakewood, Colorado.
 
 ## Automatic transcript
 

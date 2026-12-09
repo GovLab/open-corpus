@@ -19,8 +19,8 @@ Introduces how public servants can use insights from behavioral sciences to impr
 
 ## Videos
 
-1. [Video 9.1: Introduction to Behavioral Insights](01-introduction-to-behavioral-insights.md) (3:47)
-2. [Video 9.2: Designing Your Own Behavioral Insights Program](02-designing-your-own-behavioral-insights-program.md) (11:53)
+1. [Video 9.1: Introduction to Behavioral Insights](01-introduction-to-behavioral-insights.md) (3:47): This video introduces behavioral insights and nudges, citing a Denver motor vehicles checklist that raised online plate renewals by 8 percent and the spread of government nudge units since the UK's in 2010. (AI summary)
+2. [Video 9.2: Designing Your Own Behavioral Insights Program](02-designing-your-own-behavioral-insights-program.md) (11:53): This video breaks down the EAST framework (easy, attractive, social, timely) with cases such as Louisville parking notices and New York City court date texts, and urges small pilots because nudges can backfire. (AI summary)
 
 * * *
 

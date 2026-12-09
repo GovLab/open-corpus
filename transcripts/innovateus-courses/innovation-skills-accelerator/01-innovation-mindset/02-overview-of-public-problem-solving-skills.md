@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "3:51"
 transcript: "captions of the video"
+summary: "This video previews the course's four parts (defining problems, identifying solutions, implementing them, and evaluating and scaling them) and recaps why an innovation pathway is the first thing to develop."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Overview of public problem solving skills
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [1. Innovation Mindset](README.md) · video 2 of 2 · 3:51
+
+AI summary: This video previews the course's four parts (defining problems, identifying solutions, implementing them, and evaluating and scaling them) and recaps why an innovation pathway is the first thing to develop.
 
 ## Transcript
 

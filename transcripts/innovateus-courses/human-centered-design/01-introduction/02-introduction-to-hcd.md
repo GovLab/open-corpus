@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/human-centered-design"
 enrol: "https://course.innovate-us.org/course/view.php?id=32"
 length: "3:44"
 transcript: "captions of the video"
+summary: "This video recounts how a GE Healthcare engineer turned frightening MRI scans for children into pirate and spaceship adventures, then defines human-centered design as starting with people while checking viability and feasibility."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 1.2: Introduction to HCD
 
 Course: [Human-Centered Design](../README.md) · Module: [1. Introduction](README.md) · video 2 of 3 · 3:44
+
+AI summary: This video recounts how a GE Healthcare engineer turned frightening MRI scans for children into pirate and spaceship adventures, then defines human-centered design as starting with people while checking viability and feasibility.
 
 ## Transcript
 

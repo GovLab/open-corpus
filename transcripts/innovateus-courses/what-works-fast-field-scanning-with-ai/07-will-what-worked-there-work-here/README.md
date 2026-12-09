@@ -19,8 +19,8 @@ Learn to identify supporting factors that contribute to making a solution succes
 
 ## Videos
 
-1. [Video 7.1](01-video-7-1.md) (2:57)
-2. [Video 7.2](02-video-7-2.md) (11:10)
+1. [Video 7.1](01-video-7-1.md) (2:57): This video revisits support factors through the Tennessee and California class-size example and introduces Policy Synth, an AI toolkit that pairs generative AI with collective intelligence in human-AI teaming. (AI summary)
+2. [Video 7.2](02-video-7-2.md) (11:10): This video walks through how Policy Synth uses AI agents to search the web for root causes of and solutions to low literacy, evolves and ranks them with a genetic algorithm and Elo scoring, and adds community input. (AI summary)
 
 * * *
 

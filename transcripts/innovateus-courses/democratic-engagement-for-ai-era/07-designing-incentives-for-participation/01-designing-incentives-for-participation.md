@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/democratic-engagement-for-ai-era"
 enrol: "https://course.innovate-us.org/course/view.php?id=46"
 length: "5:56"
 transcript: "captions of the video"
+summary: "This video distinguishes between intrinsic motivators — such as civic purpose and visible impact — and extrinsic rewards, and explains why the strongest incentive is showing people how their input will be used."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

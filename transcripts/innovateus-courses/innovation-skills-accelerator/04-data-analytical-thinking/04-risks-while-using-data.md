@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "5:49"
 transcript: "captions of the video"
+summary: "This video identifies risks in using data, among them incomplete data, biased machine learning and data dredging, and recounts how Maryland agencies were barred from sharing foster care and violent offender data."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 4.4: Risks while using data
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [4. Data Analytical Thinking](README.md) · video 4 of 4 · 5:49
+
+AI summary: This video identifies risks in using data, among them incomplete data, biased machine learning and data dredging, and recounts how Maryland agencies were barred from sharing foster care and violent offender data.
 
 ## Transcript
 

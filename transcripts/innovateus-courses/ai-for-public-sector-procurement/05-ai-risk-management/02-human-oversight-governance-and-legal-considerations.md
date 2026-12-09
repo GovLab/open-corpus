@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/ai-for-public-sector-procurement"
 enrol: "https://course.innovate-us.org/course/view.php?id=49"
 length: "2:57"
 transcript: "captions of the video"
+summary: "This video covers human-in-the-loop practices for procurement, such as review checklists and escalation protocols, and the rules teams should check, including open records laws, data privacy, and acceptable use policies."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Human Oversight, Governance, and Legal Considerations
 
 Course: [AI For Public Sector Procurement](../README.md) · Module: [5. AI Risk Management](README.md) · video 2 of 3 · 2:57
+
+AI summary: This video covers human-in-the-loop practices for procurement, such as review checklists and escalation protocols, and the rules teams should check, including open records laws, data privacy, and acceptable use policies.
 
 ## Transcript
 

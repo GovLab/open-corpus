@@ -9,6 +9,8 @@ url: "https://innovate-us.org/course/responsible-ai-for-public-professionals"
 enrol: "https://course.innovate-us.org/course/view.php?id=40"
 length: "4:12"
 transcript: "captions of the video"
+summary: "Five crucial behaviors for responsible GenAI use are presented: continuous learning, evaluation, maintaining human control, transparency, and prioritizing low-risk applications."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

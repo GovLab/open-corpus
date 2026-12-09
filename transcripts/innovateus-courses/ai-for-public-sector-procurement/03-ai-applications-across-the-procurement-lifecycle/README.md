@@ -19,7 +19,7 @@ Where AI can help at each stage of the procurement lifecycle — and where human
 
 ## Videos
 
-1. [The Procurement Lifecycle and Where AI Fits](01-the-procurement-lifecycle-and-where-ai-fits.md) (5:11)
+1. [The Procurement Lifecycle and Where AI Fits](01-the-procurement-lifecycle-and-where-ai-fits.md) (5:11): This video walks through five procurement stages, from planning and solicitation to vendor engagement, evaluation and award, and contract management, naming AI uses in each and noting that award decisions stay with people. (AI summary)
 
 * * *
 

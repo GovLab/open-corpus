@@ -1,15 +1,16 @@
 # InnovateUS courses: modules, reading text and video transcripts
 
-What the at-your-own-pace courses of InnovateUS (https://innovate-us.org/course) teach, as text: 8 courses, 74 modules and 182 videos with a transcript, as exported from the course site on 2026-12-09.
+What the at-your-own-pace courses of InnovateUS (https://innovate-us.org/course) teach, as text: 8 courses, 74 modules and 195 videos with a transcript, as exported from the course site on 2026-12-09.
 
 ## How this folder is organised
 
 - This page lists every course with what you will learn in it, its modules, each with a line on what it is about, and its videos.
-- One folder per course, named like its page: `<course>/` belongs to `https://innovate-us.org/course/<course>`. Its `README.md` has the description and the full list of contents, with a line on each video where the course describes its videos.
+- One folder per course, named like its page: `<course>/` belongs to `https://innovate-us.org/course/<course>`. Its `README.md` has the description and the full list of contents, with a line on what each video is about.
 - A course of several parts has one folder per part (`part-1-…`); each part is a course of its own on the course site.
 - One folder per module, numbered in course order (`01-…`). Its `README.md` says what the module is about, has its reading text and lists its videos.
 - One file per video, numbered in module order, with the video's summary and its transcript. Each paragraph of a transcript opens with its time in the video.
-- `index.json` holds the same structure (courses, parts, modules, videos, paths, summaries, lengths in seconds) for programs.
+- `index.json` holds the same structure (courses, parts, modules, videos, paths, summaries, lengths in seconds) for programs. For a video, `summary_by` says whose words the summary is (`course` or `ai`) and `automatic` whether speech recognition made the transcript.
+- A sentence marked "AI summary" was written by an AI model from the video's transcript, where the course itself does not describe the video; it is not the course's wording. Check it against the transcript before you rely on it.
 
 The transcripts are the captions of the course videos, joined into paragraphs; each paragraph opens with its time in the video. Captions can have errors in names and terms. The videos, the exercises, the self-assessments and the certificate are in the course itself. Quizzes and self-assessments are not reproduced. To search every course at once: `grep -ril "procurement" transcripts/innovateus-courses/`. The header of each file names its course, part and module.
 
@@ -328,7 +329,7 @@ Modules and videos:
 
 ### [The Innovation Skills Accelerator.](innovation-skills-accelerator/README.md)
 
-15 modules · 37 videos (3:13:38) · 24 with a transcript · Course page: https://innovate-us.org/course/innovation-skills-accelerator
+15 modules · 37 videos (4:30:31) · Course page: https://innovate-us.org/course/innovation-skills-accelerator
 
 Based on research with thousands of public servants across three continents, our problem-solving curriculum gives you the digital, data and innovation skills to deliver more effective, equitable and engaged policies and services.
 
@@ -381,23 +382,23 @@ Modules and videos:
     - [Video 10.1: Big Data and Artificial Intelligence](innovation-skills-accelerator/10-new-technologies-and-the-public-sector/01-big-data-and-artificial-intelligence.md) (8:27)
     - [Video 10.2: Artificial Intelligence, Chatbots and Blockchain](innovation-skills-accelerator/10-new-technologies-and-the-public-sector/02-artificial-intelligence-chatbots-and-blockchain.md) (7:45)
 - [11. Powerful Partnerships](innovation-skills-accelerator/11-powerful-partnerships/README.md): Introduces the benefits of partnerships in implementing projects, goes over the how-to's of partnership and collaboration with accompanying practical worksheets and guidance, and lays out the challenges of partnerships and how to mitigate them.
-    - Video 11.1 Reasons to Partner, no transcript yet
-    - Video 11.2 Creating Effective Partnerships, no transcript yet
+    - [Video 11.1 Reasons to Partner](innovation-skills-accelerator/11-powerful-partnerships/01-reasons-to-partner.md) (7:56)
+    - [Video 11.2 Creating Effective Partnerships](innovation-skills-accelerator/11-powerful-partnerships/02-creating-effective-partnerships.md) (8:33)
 - [12. Theory of Change](innovation-skills-accelerator/12-theory-of-change/README.md): Introduces the concept of a theory of change (also known as a logic model), teaches how to create a logic model, with accompanying practical worksheets and guidance, and lays out steps to implement a solution in practice, including how to break down the…
-    - Video 12.1: Designing an implementation plan, no transcript yet
-    - Video 12.2 Theory of Change and Logic Models, no transcript yet
+    - [Video 12.1: Designing an implementation plan](innovation-skills-accelerator/12-theory-of-change/01-designing-an-implementation-plan.md) (5:44)
+    - [Video 12.2 Theory of Change and Logic Models](innovation-skills-accelerator/12-theory-of-change/02-theory-of-change-and-logic-models.md) (8:13)
 - [13. Writing the Killer Memo](innovation-skills-accelerator/13-writing-the-killer-memo/README.md): Introduces strategies for persuasive memo writing in order to pitch your projects persuasively and teaches how to write an effective and persuasive letter
-    - Video 13.1: Why Memo Writing is So Important, no transcript yet
-    - Video 13.2: Going Through the Sections of Your Memo, no transcript yet
+    - [Video 13.1: Why Memo Writing is So Important](innovation-skills-accelerator/13-writing-the-killer-memo/01-why-memo-writing-is-so-important.md) (6:36)
+    - [Video 13.2: Going Through the Sections of Your Memo](innovation-skills-accelerator/13-writing-the-killer-memo/02-going-through-the-sections-of-your-memo.md) (3:51)
 - [14. Designing Pilots](innovation-skills-accelerator/14-designing-pilots/README.md): Introduces how and why to design experiments and pilots and also how to use more participatory and democratic techniques to measure the results and know how to scale the learnings.
-    - Video 14.1: Introduction to Pilots, no transcript yet
-    - Video 14.2 Why Pilots?, no transcript yet
-    - Video 14.3: Creating a Pilot, no transcript yet
-    - Video 14.4: Risks, no transcript yet
+    - [Video 14.1: Introduction to Pilots](innovation-skills-accelerator/14-designing-pilots/01-introduction-to-pilots.md) (3:56)
+    - [Video 14.2 Why Pilots?](innovation-skills-accelerator/14-designing-pilots/02-why-pilots.md) (4:27)
+    - [Video 14.3: Creating a Pilot](innovation-skills-accelerator/14-designing-pilots/03-creating-a-pilot.md) (5:08)
+    - [Video 14.4: Risks](innovation-skills-accelerator/14-designing-pilots/04-risks.md) (5:54)
 - [15. Designing Experiments](innovation-skills-accelerator/15-designing-experiments/README.md): Introduces how and why to design experiments and pilots and also how to use more participatory and democratic techniques to measure the results and know how to scale the learnings.
-    - Video 15.1: Introduction to Experiments, no transcript yet
-    - Video 15.2: Agile Approaches to Evaluation, no transcript yet
-    - Video 15.3: Measuring What Works, no transcript yet
+    - [Video 15.1: Introduction to Experiments](innovation-skills-accelerator/15-designing-experiments/01-introduction-to-experiments.md) (5:12)
+    - [Video 15.2: Agile Approaches to Evaluation](innovation-skills-accelerator/15-designing-experiments/02-agile-approaches-to-evaluation.md) (5:32)
+    - [Video 15.3: Measuring What Works](innovation-skills-accelerator/15-designing-experiments/03-measuring-what-works.md) (5:51)
 
 ### [What Works: Fast Field Scanning with AI](what-works-fast-field-scanning-with-ai/README.md)
 

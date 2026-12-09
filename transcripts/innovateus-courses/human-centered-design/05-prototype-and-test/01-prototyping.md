@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/human-centered-design"
 enrol: "https://course.innovate-us.org/course/view.php?id=32"
 length: "6:24"
 transcript: "captions of the video"
+summary: "This video argues for testing rough prototypes before implementation, with examples such as a flip chart of marketing messages and a cardboard community center, and a framework of what a product must, should, and could do."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 5.1: Prototyping
 
 Course: [Human-Centered Design](../README.md) · Module: [5. Prototype and Test](README.md) · video 1 of 2 · 6:24
+
+AI summary: This video argues for testing rough prototypes before implementation, with examples such as a flip chart of marketing messages and a cardboard community center, and a framework of what a product must, should, and could do.
 
 ## Transcript
 

@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/ai-for-public-sector-procurement"
 enrol: "https://course.innovate-us.org/course/view.php?id=49"
 length: "2:23"
 transcript: "captions of the video"
+summary: "This video profiles Bidbot, Boston's procurement assistant that draws only on curated city handbooks, templates, and legal guidance to help staff without procurement backgrounds, launched as a voluntary learning initiative."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Boston, MA: Putting Procurement Knowledge in Every Employee's Hands
 
 Course: [AI For Public Sector Procurement](../README.md) · Module: [4. Practical Applications in AI Procurement](README.md) · video 4 of 6 · 2:23
+
+AI summary: This video profiles Bidbot, Boston's procurement assistant that draws only on curated city handbooks, templates, and legal guidance to help staff without procurement backgrounds, launched as a voluntary learning initiative.
 
 ## Transcript
 

@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/ai-for-public-sector-procurement"
 enrol: "https://course.innovate-us.org/course/view.php?id=49"
 length: "4:11"
 transcript: "captions of the video"
+summary: "This video examines San Antonio's pilot of an AI contract analytics tool, paused because contract data was scattered across systems, which surfaced about $270,000 in missed annual discounts, and recaps the module's case studies."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # San Antonio, TX: When AI Catalyzes Better Operational Practices
 
 Course: [AI For Public Sector Procurement](../README.md) · Module: [4. Practical Applications in AI Procurement](README.md) · video 6 of 6 · 4:11
+
+AI summary: This video examines San Antonio's pilot of an AI contract analytics tool, paused because contract data was scattered across systems, which surfaced about $270,000 in missed annual discounts, and recaps the module's case studies.
 
 ## Transcript
 

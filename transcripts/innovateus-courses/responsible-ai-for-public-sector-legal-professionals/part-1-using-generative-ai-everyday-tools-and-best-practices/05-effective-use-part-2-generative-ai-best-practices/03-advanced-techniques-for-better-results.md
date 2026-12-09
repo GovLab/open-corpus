@@ -9,6 +9,8 @@ url: "https://innovate-us.org/course/responsible-ai-for-public-sector-legal-prof
 enrol: "https://course.innovate-us.org/course/view.php?id=44"
 length: "4:44"
 transcript: "captions of the video"
+summary: "This video explores six advanced strategies to enhance AI interactions, including sequential processing, letting AI help craft better prompts, engaging in dialogue, breaking complex tasks into stages, and understanding context window limitations."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

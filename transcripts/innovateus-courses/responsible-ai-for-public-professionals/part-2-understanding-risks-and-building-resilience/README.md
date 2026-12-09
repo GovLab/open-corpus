@@ -34,7 +34,7 @@ Explore risks associated with GenAI including privacy, hallucinations, and bias,
     - [Video 2.2 | Deep Fakes, Astroturfing & Private Ownership](02-societal-challenges/02-deep-fakes-astroturfing-and-private-ownership.md) (5:17): Deep fakes, astroturfing, and private ownership of GenAI models are discussed.
     - [Video 2.3 | Public Trust and the Future of AI](02-societal-challenges/03-public-trust-and-the-future-of-ai.md) (5:12): Public trust, responsible AI principles, and the future of the technology are discussed.
 - [Course Conclusion](03-course-conclusion/README.md): The final module summarizes the key learning points of the course, mitigating AI risks and navigating societal challenges.
-    - [Course Conclusion](03-course-conclusion/01-course-conclusion.md) (2:34)
+    - [Course Conclusion](03-course-conclusion/01-course-conclusion.md) (2:34): This video summarizes the course, from GenAI basics, ten application areas, and prompt engineering to managing data privacy, hallucination, and bias risks and societal issues such as deepfakes, and suggests further courses. (AI summary)
 
 * * *
 

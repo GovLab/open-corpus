@@ -56,7 +56,10 @@ The bundled `references/` are a copy from the day the skill was installed. The r
 `https://github.com/GovLab/open-corpus` holds the current lists (Reboot Democracy and InnovateUS update
 within the hour) and, in `transcripts/innovateus-workshops/`, the transcript of every recorded InnovateUS
 workshop. `transcripts/innovateus-courses/` holds what the InnovateUS courses teach: every module's text
-and every video's transcript.
+and every video's transcript. `index.json` at the root of the repository says what it holds as JSON: every
+list with its number of entries and its dates, and each transcript folder with its size and its own
+`index.json` (one entry per workshop transcript; every course with its modules and videos). Read it when a
+program, not a person, needs to know what is there.
 
 - If you can run commands, fetch both in one step:
   `git clone --depth 1 https://github.com/GovLab/open-corpus.git /tmp/open-corpus`
@@ -119,8 +122,7 @@ which module, and quote it:
 
 - `README.md` is the index: every course with what you will learn in it, its parts, its modules, each with a
   line on what it is about, and its videos. Read it first to find the course and the module; `index.json`
-  has the same structure. A course's own `README.md` adds a line on each video, where the course describes
-  its videos.
+  has the same structure. A course's own `README.md` adds a line on what each video is about.
 - `<course>/` is one course, named like its page (`https://innovate-us.org/course/<course>`). A course of
   several parts has a folder per part.
 - Each module is a folder: its `README.md` says what the module is about, has its reading text and lists its
@@ -131,8 +133,12 @@ Search all courses with `grep -ril "prompt" /tmp/open-corpus/transcripts/innovat
 each file names its course, part and module. If you cannot run commands, open a course's `[transcript]`
 link in `courses.md`: the whole course in one file.
 
-The transcripts are the videos' captions. A file whose header says "automatic captions" can have misheard
-names and terms. Quizzes and exercises are not included. Cite the course page, name the module and video,
+A line marked "AI summary" was written by an AI model from the video's transcript, because the course does
+not describe that video (`summary_by` in a video's header and in `index.json` says whose words a summary
+is). Use it to find the right video, then read the transcript; never quote it as the course's wording.
+
+The transcripts are the videos' captions. A file whose header says "automatic captions" was made by speech
+recognition and can have misheard names and terms. Quizzes and exercises are not included. Cite the course page, name the module and video,
 and give the time; the videos cannot be linked, as they need an enrolment.
 
 ## Guided start

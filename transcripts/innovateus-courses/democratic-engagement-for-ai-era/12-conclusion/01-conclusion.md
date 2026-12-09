@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/democratic-engagement-for-ai-era"
 enrol: "https://course.innovate-us.org/course/view.php?id=46"
 length: "1:26"
 transcript: "captions of the video"
+summary: "This final video reviews the key lessons from the course and reinforces that effective engagement depends on clear goals, thoughtful design, human judgment, and a commitment to act on what communities contribute."
+summary_by: "the course"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---

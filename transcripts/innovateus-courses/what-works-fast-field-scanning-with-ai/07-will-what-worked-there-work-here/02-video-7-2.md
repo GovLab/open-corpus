@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai"
 enrol: "https://course.innovate-us.org/course/view.php?id=33"
 length: "11:10"
 transcript: "automatic captions of the video"
+summary: "This video walks through how Policy Synth uses AI agents to search the web for root causes of and solutions to low literacy, evolves and ranks them with a genetic algorithm and Elo scoring, and adds community input."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 7.2
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · Module: [7. Will what worked “there” work “here”](README.md) · video 2 of 2 · 11:10
+
+AI summary: This video walks through how Policy Synth uses AI agents to search the web for root causes of and solutions to low literacy, evolves and ranks them with a genetic algorithm and Elo scoring, and adds community input.
 
 ## Automatic transcript
 

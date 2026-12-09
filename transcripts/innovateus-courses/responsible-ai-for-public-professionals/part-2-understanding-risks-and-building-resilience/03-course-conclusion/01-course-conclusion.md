@@ -9,6 +9,8 @@ url: "https://innovate-us.org/course/responsible-ai-for-public-professionals"
 enrol: "https://course.innovate-us.org/course/view.php?id=40"
 length: "2:34"
 transcript: "captions of the video"
+summary: "This video summarizes the course, from GenAI basics, ten application areas, and prompt engineering to managing data privacy, hallucination, and bias risks and societal issues such as deepfakes, and suggests further courses."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -16,6 +18,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Course Conclusion
 
 Course: [Responsible AI for Public Professionals](../../README.md) · [Part 2: Understanding Risks and Building Resilience](../README.md) · Module: [Course Conclusion](README.md) · video 1 of 1 · 2:34
+
+AI summary: This video summarizes the course, from GenAI basics, ten application areas, and prompt engineering to managing data privacy, hallucination, and bias risks and societal issues such as deepfakes, and suggests further courses.
 
 ## Transcript
 

@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/human-centered-design"
 enrol: "https://course.innovate-us.org/course/view.php?id=32"
 length: "4:17"
 transcript: "captions of the video"
+summary: "This video presents the empathy map, a grid of what a customer is doing, saying, thinking, and feeling, with sample interview questions and a completed map from an interview with a hybrid employee."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 2.6: Empathy Mapping
 
 Course: [Human-Centered Design](../README.md) · Module: [2. Empathize](README.md) · video 6 of 7 · 4:17
+
+AI summary: This video presents the empathy map, a grid of what a customer is doing, saying, thinking, and feeling, with sample interview questions and a completed map from an interview with a hybrid employee.
 
 ## Transcript
 

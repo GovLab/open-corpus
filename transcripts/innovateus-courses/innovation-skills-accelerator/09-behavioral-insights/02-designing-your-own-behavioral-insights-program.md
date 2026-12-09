@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "11:53"
 transcript: "captions of the video"
+summary: "This video breaks down the EAST framework (easy, attractive, social, timely) with cases such as Louisville parking notices and New York City court date texts, and urges small pilots because nudges can backfire."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 9.2: Designing Your Own Behavioral Insights Program
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [9. Behavioral Insights](README.md) · video 2 of 2 · 11:53
+
+AI summary: This video breaks down the EAST framework (easy, attractive, social, timely) with cases such as Louisville parking notices and New York City court date texts, and urges small pilots because nudges can backfire.
 
 ## Transcript
 

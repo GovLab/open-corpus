@@ -8,6 +8,8 @@ url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 length: "6:05"
 transcript: "captions of the video"
+summary: "This video completes the nine-question engagement checklist: defining small clear tasks as in the NIH All of Us study, setting criteria to judge input as in a New Jersey employee challenge, and acting on and reporting results."
+summary_by: "an AI model, from the transcript"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -15,6 +17,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 # Video 7.2: A Checklist for Equitable Engagement Part 2
 
 Course: [The Innovation Skills Accelerator.](../README.md) · Module: [7. Equitable Engagement](README.md) · video 2 of 2 · 6:05
+
+AI summary: This video completes the nine-question engagement checklist: defining small clear tasks as in the NIH All of Us study, setting criteria to judge input as in a New Jersey employee challenge, and acting on and reporting results.
 
 ## Transcript
 

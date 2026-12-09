@@ -6,6 +6,7 @@ course: "The Innovation Skills Accelerator."
 url: "https://innovate-us.org/course/innovation-skills-accelerator"
 enrol: "https://course.innovate-us.org/course/view.php?id=31"
 videos: "2"
+video_time: "13:57"
 source: "InnovateUS (innovate-us.org)"
 licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as stated on innovate-us.org"
 ---
@@ -18,8 +19,8 @@ Introduces the concept of a theory of change (also known as a logic model), teac
 
 ## Videos
 
-1. Video 12.1: Designing an implementation plan. No transcript is available for this video yet.
-2. Video 12.2 Theory of Change and Logic Models. No transcript is available for this video yet.
+1. [Video 12.1: Designing an implementation plan](01-designing-an-implementation-plan.md) (5:44): This video describes how to plan implementation with a task checklist and by working backwards from the end result, using organ donation policy options, New Jersey's lifelong learning accounts pilot and the Heilmeier Catechism. (AI summary)
+2. [Video 12.2 Theory of Change and Logic Models](02-theory-of-change-and-logic-models.md) (8:13): This video explains how a logic model or theory of change links resources, activities, outputs, outcomes and impact, shows Kellogg Foundation and Nesta worksheets, and advises anticipating the blockers it calls no machines. (AI summary)
 
 * * *
 

@@ -1,0 +1,150 @@
+{
+ "name": "GovLab Open Corpus",
+ "about": "What The GovLab, Reboot Democracy (rebootdemocracy.ai) and InnovateUS (innovate-us.org) have published on AI, democracy, public-sector innovation, data and collective intelligence, prepared for AI assistants. This file says what the repository holds; README.md says the same for readers. Paths are relative to the root of the repository.",
+ "repository": "https://github.com/GovLab/open-corpus",
+ "raw": "https://raw.githubusercontent.com/GovLab/open-corpus/main/",
+ "readme": "README.md",
+ "licence": "LICENSE",
+ "skill": {
+  "name": "govlab-open-corpus",
+  "instructions": "govlab-open-corpus/SKILL.md",
+  "references": "govlab-open-corpus/references/",
+  "download": "govlab-open-corpus.zip"
+ },
+ "lists": [
+  {
+   "path": "govlab-open-corpus/references/blog-posts.md",
+   "title": "Reboot Democracy: blog posts",
+   "entries": 367,
+   "from": "2023-06",
+   "to": "2026-12"
+  },
+  {
+   "path": "govlab-open-corpus/references/news-digests.md",
+   "title": "Reboot Democracy: weekly news digests",
+   "entries": 118,
+   "from": "2024-01",
+   "to": "2026-11"
+  },
+  {
+   "path": "govlab-open-corpus/references/workshops.md",
+   "title": "InnovateUS: workshops",
+   "entries": 396,
+   "recordings": 315,
+   "from": "2021-12",
+   "to": "2027-03"
+  },
+  {
+   "path": "govlab-open-corpus/references/courses.md",
+   "title": "InnovateUS: courses",
+   "entries": 10,
+   "from": null,
+   "to": null
+  },
+  {
+   "path": "govlab-open-corpus/references/innovateus-articles.md",
+   "title": "InnovateUS: news, research and resources",
+   "entries": 59,
+   "from": "2023-06",
+   "to": "2026-12"
+  },
+  {
+   "path": "govlab-open-corpus/references/govlab-case-studies.md",
+   "title": "GovLab: case studies",
+   "entries": 346,
+   "from": "2016-01",
+   "to": "2022-11"
+  },
+  {
+   "path": "govlab-open-corpus/references/govlab-publications.md",
+   "title": "GovLab: publications and reports",
+   "entries": 90,
+   "from": "2012-12",
+   "to": "2026-04"
+  },
+  {
+   "path": "govlab-open-corpus/references/govlab-projects.md",
+   "title": "GovLab and Burnes Center: projects and initiatives",
+   "entries": 176,
+   "from": null,
+   "to": null
+  },
+  {
+   "path": "govlab-open-corpus/references/govlab-crowdsourcing.md",
+   "title": "GovLab: Smarter Crowdsourcing and City Challenges",
+   "entries": 53,
+   "from": "2016-08",
+   "to": "2023-08"
+  },
+  {
+   "path": "govlab-open-corpus/references/govlab-courses-and-tools.md",
+   "title": "GovLab: courses, lectures, worksheets and tools",
+   "entries": 161,
+   "recordings": 63,
+   "from": "2017-10",
+   "to": "2020-06"
+  },
+  {
+   "path": "govlab-open-corpus/references/govlab-videos.md",
+   "title": "GovLab and Burnes Center: lectures and interviews",
+   "entries": 186,
+   "recordings": 149,
+   "from": "2018-09",
+   "to": "2026-12"
+  },
+  {
+   "path": "govlab-open-corpus/references/govlab-blog-2019-onwards.md",
+   "title": "GovLab: blog posts, 2019 onwards",
+   "entries": 243,
+   "from": "2019-01",
+   "to": "2026-09"
+  },
+  {
+   "path": "govlab-open-corpus/references/govlab-blog-2015-2018.md",
+   "title": "GovLab: blog posts, 2015 to 2018",
+   "entries": 386,
+   "from": "2015-01",
+   "to": "2018-12"
+  },
+  {
+   "path": "govlab-open-corpus/references/govlab-blog-2012-2014.md",
+   "title": "GovLab: blog posts, 2012 to 2014",
+   "entries": 519,
+   "from": "2012-09",
+   "to": "2014-12"
+  },
+  {
+   "path": "govlab-open-corpus/references/start-here.md",
+   "title": "Start here: key works, glossary and who's who",
+   "entries": 57,
+   "from": null,
+   "to": null
+  }
+ ],
+ "transcripts": [
+  {
+   "id": "innovateus-workshops",
+   "title": "Transcripts of the recorded InnovateUS workshops",
+   "path": "transcripts/innovateus-workshops/",
+   "files": 319,
+   "file": "<name>.md",
+   "page": "https://innovate-us.org/<name>",
+   "index": "transcripts/innovateus-workshops/index.json",
+   "list": "govlab-open-corpus/references/workshops.md",
+   "guide": "transcripts/README.md"
+  },
+  {
+   "id": "innovateus-courses",
+   "title": "InnovateUS courses: modules, reading text and video transcripts",
+   "path": "transcripts/innovateus-courses/",
+   "courses": 8,
+   "videos": 195,
+   "file": "<course>/<module>/<video>.md",
+   "page": "https://innovate-us.org/course/<course>",
+   "index": "transcripts/innovateus-courses/index.json",
+   "readme": "transcripts/innovateus-courses/README.md",
+   "list": "govlab-open-corpus/references/courses.md",
+   "guide": "transcripts/README.md"
+  }
+ ]
+}

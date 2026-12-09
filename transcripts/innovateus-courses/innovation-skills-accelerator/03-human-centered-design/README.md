@@ -19,9 +19,9 @@ Introduces the benefits and limitations of human centered design, a set of metho
 
 ## Videos
 
-1. [Video 3.1: Why is Human Centered Design Important?](01-why-is-human-centered-design-important.md) (7:54)
-2. [Video 3.2: How to use Human Centered Design to Define a Problem](02-how-to-use-human-centered-design-to-define-a-problem.md) (8:54)
-3. [Video 3.3: Risks and Limitations of Human Centered Design](03-risks-and-limitations-of-human-centered-design.md) (11:12)
+1. [Video 3.1: Why is Human Centered Design Important?](01-why-is-human-centered-design-important.md) (7:54): This video defines human-centered design and traces its origins, then illustrates it with Code for America's redesign of California's online food stamp application and Austin's advisory council of unhoused residents. (AI summary)
+2. [Video 3.2: How to use Human Centered Design to Define a Problem](02-how-to-use-human-centered-design-to-define-a-problem.md) (8:54): This video covers two human-centered design methods: interviewing, from sampling and recruiting to consent, with a worker safety reporting site as the example, and service blueprinting of a driver's license replacement. (AI summary)
+3. [Video 3.3: Risks and Limitations of Human Centered Design](03-risks-and-limitations-of-human-centered-design.md) (11:12): This video reviews limits of human-centered design: overreliance on empathy, impact that is hard to measure, as with California food stamp enrollment, unheard marginalized groups, missing follow-up, and unmet expectations. (AI summary)
 
 * * *
 

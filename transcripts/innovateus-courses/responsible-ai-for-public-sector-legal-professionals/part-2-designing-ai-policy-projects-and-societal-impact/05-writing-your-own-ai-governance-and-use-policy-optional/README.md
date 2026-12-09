@@ -22,7 +22,7 @@ This optional module guides legal professionals on how to develop and implement 
 
 ## Videos
 
-1. [Module 5: Writing your own AI governance and use policy (optional)](01-writing-your-own-ai-governance-and-use-policy-optional.md) (14:18)
+1. [Module 5: Writing your own AI governance and use policy (optional)](01-writing-your-own-ai-governance-and-use-policy-optional.md) (14:18): This video walks through developing an AI acceptable use policy for a government legal office in three stages (groundwork, core components, implementation and evaluation), with examples from Boston, New Jersey, and California. (AI summary)
 
 * * *
 
