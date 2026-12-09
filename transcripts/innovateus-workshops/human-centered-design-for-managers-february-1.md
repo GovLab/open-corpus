@@ -26,7 +26,7 @@ Join us to hear from Chaney Emanavin, the Innovation Director for the Center for
 
 ## Speakers
 
-- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Change and the GovLab
+- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Social Change and the GovLab
 - **Chaeny Emanavin**, Former Innovation Director, Center for Data Insights and Innovation, California Health and Human Services
 
 Recording: https://www.youtube.com/watch?v=GdOKiDXzCik
