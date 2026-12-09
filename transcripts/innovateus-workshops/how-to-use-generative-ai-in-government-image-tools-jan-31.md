@@ -26,7 +26,7 @@ Join us for this 90-minute virtual training with Beth Noveck, New Jersey's Chief
 
 ## Speakers
 
-- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Change and the GovLab
+- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Social Change and the GovLab
 
 Recording: https://www.youtube.com/watch?v=U18KYc_4DJI
 
