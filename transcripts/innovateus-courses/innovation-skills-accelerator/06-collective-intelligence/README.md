@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [The Innovation Skills Accelerator.](../README.md) · module 6 of 15
 
+Introduces how co-creation, collaboration, and crowdsourcing can be used to define problems and identify solutions and available tools to put collective intelligence into practice.
+
 ## Videos
 
 1. [Video 6.1: Introduction to Collective Intelligence](01-introduction-to-collective-intelligence.md) (8:42)

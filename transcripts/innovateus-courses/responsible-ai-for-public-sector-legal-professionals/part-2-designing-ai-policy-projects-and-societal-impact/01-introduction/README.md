@@ -16,11 +16,13 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Responsible AI for Public Sector Legal Professionals](../../README.md) · [Part 2: Designing AI Policy, Projects, and Societal Impact](../README.md) · module 1 of 6
 
+Overview of the course, including its learning objectives and relevance for legal professionals in the public sector. The opening explains why you will want and need to know about AI. Suitable for government lawyers and legal staff at all levels, the course explores how AI is transforming the legal profession and how lawyers can responsibly use AI to better serve the public.
+
 This module provides an overview of the course, including its learning objectives and relevance for legal professionals in the public sector. In this course, we’ll broaden our perspective to examine the organizational, policy, and societal dimensions of AI implementation.
 
 ## Videos
 
-1. [Video 1.1: Introduction to Responsible AI for Public Sector Legal Professionals Part 2](01-introduction-to-responsible-ai-for-public-sector-legal.md) (4:19)
+1. [Video 1.1: Introduction to Responsible AI for Public Sector Legal Professionals Part 2](01-introduction-to-responsible-ai-for-public-sector-legal.md) (4:19): This video introduces the second part of the curriculum, which broadens the focus from individual AI use to organizational, policy, and societal dimensions.
 
 * * *
 

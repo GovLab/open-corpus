@@ -15,9 +15,11 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Designing Democratic Engagement with AI](../README.md) · module 4 of 12
 
+Why clear ownership is essential for turning public input into real decisions and lasting impact.
+
 ## Videos
 
-1. [Video 4: Ensuring Ownership, Accountability and Action](01-ensuring-ownership-accountability-and-action.md) (5:17)
+1. [Video 4: Ensuring Ownership, Accountability and Action](01-ensuring-ownership-accountability-and-action.md) (5:17): This video examines who should be accountable for designing, running, and acting on engagement processes.
 
 * * *
 

@@ -20,7 +20,7 @@ The final module summarizes learnings from across the course about the safe and 
 
 ## Videos
 
-1. [Video 6.1: Wrapping Up Part 1](01-wrapping-up-part-1.md) (4:51)
+1. [Video 6.1: Wrapping Up Part 1](01-wrapping-up-part-1.md) (4:51): This video summarizes the key concepts covered in the first part of the course on Responsible AI for Public Sector Legal Professionals.
 
 * * *
 

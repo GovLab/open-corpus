@@ -14,6 +14,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [The Innovation Skills Accelerator.](../README.md) · module 15 of 15
 
+Introduces how and why to design experiments and pilots and also how to use more participatory and democratic techniques to measure the results and know how to scale the learnings.
+
 ## Videos
 
 1. Video 15.1: Introduction to Experiments. No transcript is available for this video yet.

@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · module 6 of 8
 
+Getting others involved in the process of evaluating what works can help to ensure an intervention is effective. In this module, we focus on participatory evaluation with an emphasis on the perspectives of those most affected by the problem. We show you how GenAI can be used to make the process of public listening more efficient.
+
 ## Videos
 
 1. [Video 6.1](01-video-6-1.md) (8:31)

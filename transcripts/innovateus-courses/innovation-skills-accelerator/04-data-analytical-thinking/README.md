@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [The Innovation Skills Accelerator.](../README.md) · module 4 of 15
 
+Introduces how data can be used to help solve public problems, defines a process for applying data analytical thinking, and identifies key risks and mitigations when using data to solve public problems.
+
 ## Videos
 
 1. [Video 4.1: Using data to define public problems](01-using-data-to-define-public-problems.md) (8:37)

@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [AI For Public Sector Procurement](../README.md) · module 4 of 7
 
+How four jurisdictions turned to AI to solve real procurement problems, and what they learned along the way.
+
 ## Videos
 
 1. [Practical AI Applications in Procurement](01-practical-ai-applications-in-procurement.md) (1:05)

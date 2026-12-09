@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Human-Centered Design](../README.md) · module 3 of 5
 
+Develop an understanding of the data synthesis, including affinity mapping. Learn to apply methods from the define process step to develop a “How Might We” statement and personas.
+
 ## Videos
 
 1. [Video 3.1: Define](01-define.md) (1:40)

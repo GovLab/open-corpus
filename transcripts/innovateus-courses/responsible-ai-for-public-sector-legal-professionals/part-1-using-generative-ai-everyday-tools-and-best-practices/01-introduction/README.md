@@ -20,7 +20,7 @@ Overview of the course, including its learning objectives and relevance for lega
 
 ## Videos
 
-1. [Video 1.1: Introduction](01-introduction.md) (4:18)
+1. [Video 1.1: Introduction](01-introduction.md) (4:18): This video introduces how AI can help public sector legal professionals address challenges with limited resources.
 
 * * *
 

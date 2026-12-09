@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [The Innovation Skills Accelerator.](../README.md) · module 8 of 15
 
+Introduces a set of research strategies that enable public servants to identify and evaluate solutions in place in other jurisdictions and adapt them to our context and community.
+
 ## Videos
 
 1. [Video 8.1: Introduction to Fast Field Scanning](01-introduction-to-fast-field-scanning.md) (11:02)

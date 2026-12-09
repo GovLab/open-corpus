@@ -15,9 +15,11 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Designing Democratic Engagement with AI](../README.md) · module 11 of 12
 
+How to map the full engagement journey — from planning through implementation — into a clear, sequenced project plan.
+
 ## Videos
 
-1. [Video 11: Designing Your Project Plan](01-designing-your-project-plan.md) (7:14)
+1. [Video 11: Designing Your Project Plan](01-designing-your-project-plan.md) (7:14): This video explains how to design a project plan by working backward from the decision you need to make.
 
 * * *
 

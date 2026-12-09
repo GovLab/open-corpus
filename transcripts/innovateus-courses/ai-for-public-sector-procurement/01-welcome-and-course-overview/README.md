@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [AI For Public Sector Procurement](../README.md) · module 1 of 7
 
+An orientation to the course, who it's for, and its core principle: AI on tap, not on top.
+
 ## Videos
 
 1. [Welcome and Course Overview](01-welcome-and-course-overview.md) (3:44)

@@ -1,6 +1,6 @@
 ---
 name: govlab-open-corpus
-description: Answers questions about AI and democracy, how governments use and govern AI, public engagement, collective intelligence, data collaboration and public-sector innovation from the GovLab Open Corpus (The GovLab's case studies, publications, projects, courses and blog; Reboot Democracy articles and weekly digests; InnovateUS workshops, courses and news), citing the original pages. Use when someone asks for examples, case studies, research, readings, training or workshops on these topics, asks what The GovLab, Reboot Democracy or InnovateUS have published, asks what a GovLab term means (data collaboratives, data stewards, CrowdLaw, AI Localism, Smarter Crowdsourcing and the like), asks what was said in or across InnovateUS workshops (their recordings' transcripts), or wants a guided way into these topics.
+description: Answers questions about AI and democracy, how governments use and govern AI, public engagement, collective intelligence, data collaboration and public-sector innovation from the GovLab Open Corpus (The GovLab's case studies, publications, projects, courses and blog; Reboot Democracy articles and weekly digests; InnovateUS workshops, courses and news), citing the original pages. Use when someone asks for examples, case studies, research, readings, training or workshops on these topics, asks what The GovLab, Reboot Democracy or InnovateUS have published, asks what a GovLab term means (data collaboratives, data stewards, CrowdLaw, AI Localism, Smarter Crowdsourcing and the like), asks what was said in or across InnovateUS workshops (their recordings' transcripts), asks what an InnovateUS course teaches or where it covers a topic (its modules and the transcripts of its videos), or wants a guided way into these topics.
 ---
 
 # GovLab Open Corpus guide
@@ -117,11 +117,15 @@ A course page on innovate-us.org describes a course; the lessons themselves are 
 a free enrolment. `transcripts/innovateus-courses/` has their text, so you can say what a course covers, in
 which module, and quote it:
 
-- `README.md` lists every course with its parts, modules and videos; `index.json` has the same structure.
+- `README.md` is the index: every course with what you will learn in it, its parts, its modules, each with a
+  line on what it is about, and its videos. Read it first to find the course and the module; `index.json`
+  has the same structure. A course's own `README.md` adds a line on each video, where the course describes
+  its videos.
 - `<course>/` is one course, named like its page (`https://innovate-us.org/course/<course>`). A course of
   several parts has a folder per part.
-- Each module is a folder: its `README.md` has the module's reading text and lists its videos. Each video is
-  a file with its summary and transcript; every paragraph starts with its time in the video.
+- Each module is a folder: its `README.md` says what the module is about, has its reading text and lists its
+  videos. Each video is a file with its summary and transcript; every paragraph starts with its time in the
+  video.
 
 Search all courses with `grep -ril "prompt" /tmp/open-corpus/transcripts/innovateus-courses/`; the header of
 each file names its course, part and module. If you cannot run commands, open a course's `[transcript]`

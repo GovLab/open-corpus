@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [The Innovation Skills Accelerator.](../README.md) · module 1 of 15
 
+Introduces the concept of public problem solving - a set of strategies to understand problems and to take solutions from idea to implementation.
+
 ## Videos
 
 1. [Innovation Pathways](01-innovation-pathways.md) (8:11)

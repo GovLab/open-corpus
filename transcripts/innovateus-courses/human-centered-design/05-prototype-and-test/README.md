@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Human-Centered Design](../README.md) · module 5 of 5
 
+Develop an understanding of rapid prototyping. Apply methods from the prototyping and testing process to prototype and test a concept with a person who will be impacted.
+
 ## Videos
 
 1. [Video 5.1: Prototyping](01-prototyping.md) (6:24)

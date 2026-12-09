@@ -14,6 +14,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [The Innovation Skills Accelerator.](../README.md) · module 12 of 15
 
+Introduces the concept of a theory of change (also known as a logic model), teaches how to create a logic model, with accompanying practical worksheets and guidance, and lays out steps to implement a solution in practice, including how to break down the solution into milestones and deliverables
+
 ## Videos
 
 1. Video 12.1: Designing an implementation plan. No transcript is available for this video yet.

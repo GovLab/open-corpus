@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · module 5 of 8
 
+Finding solutions is half the battle. You next need to know if those interventions actually solved a problem. Learn about the concept of evidence hierarchy and explore how sources such as evidence clearinghouses and systematic reviews help you to identify the best quality evidence of what works or doesn’t. We will show you how to use GenAI and bring in diverse human perspectives to enhance your search for evidence.
+
 ## Videos
 
 1. [Video 5.1](01-video-5-1.md) (2:34)

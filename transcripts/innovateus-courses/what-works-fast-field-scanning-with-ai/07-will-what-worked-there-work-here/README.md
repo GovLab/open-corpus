@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · module 7 of 8
 
+Learn to identify supporting factors that contribute to making a solution successful in your community. Explores the use of “Policy Synth,” a free AI toolkit to search for and evaluate solutions using a combination of artificial and collective intelligence.
+
 ## Videos
 
 1. [Video 7.1](01-video-7-1.md) (2:57)

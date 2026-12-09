@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [The Innovation Skills Accelerator.](../README.md) · module 10 of 15
 
+Introduces several new technologies that are enabling new ways of working in government - namely, big data, artificial intelligence and machine learning, blockchain, predictive analytics, chatbots and voice assistants.
+
 ## Videos
 
 1. [Video 10.1: Big Data and Artificial Intelligence](01-big-data-and-artificial-intelligence.md) (8:27)

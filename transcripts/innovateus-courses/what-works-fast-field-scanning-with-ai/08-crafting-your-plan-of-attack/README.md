@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · module 8 of 8
 
+Finally, make a compelling case for your recommended solution and develop your plan for systematically searching for solutions.
+
 ## Videos
 
 1. [Video 8.1](01-video-8-1.md) (4:56)

@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Human-Centered Design](../README.md) · module 2 of 5
 
+Gain experience applying human-centered design tools to solve a problem.
+
 ## Videos
 
 1. [Video 2.1: Empathize](01-empathize.md) (2:06)

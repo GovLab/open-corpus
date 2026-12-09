@@ -16,6 +16,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Responsible AI for Public Professionals](../../README.md) · [Part 2: Understanding Risks and Building Resilience](../README.md) · module 3 of 3
 
+The final module summarizes the key learning points of the course, mitigating AI risks and navigating societal challenges. Participants are encouraged to continue their learning journey through additional resources and courses on advanced topics and organizational AI deployment. The course conclusion emphasizes the importance of harnessing the power of GenAI responsibly and effectively in public sector roles.
+
 ## Videos
 
 1. [Course Conclusion](01-course-conclusion.md) (2:34)

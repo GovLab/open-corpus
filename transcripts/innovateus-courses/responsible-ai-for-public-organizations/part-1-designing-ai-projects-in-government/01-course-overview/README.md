@@ -24,7 +24,7 @@ Disclaimer: The commercial tools mentioned in this course are for illustrative p
 
 ## Videos
 
-1. [Video 1.1: Course Overview](01-course-overview.md) (3:14)
+1. [Video 1.1: Course Overview](01-course-overview.md) (3:14): This module introduces the course and provides an overview of the key topics covered, including different AI approaches and selecting impactful projects.
 
 * * *
 

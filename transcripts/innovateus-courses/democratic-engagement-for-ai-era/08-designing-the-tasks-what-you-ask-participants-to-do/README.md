@@ -15,9 +15,11 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Designing Democratic Engagement with AI](../README.md) · module 8 of 12
 
+How to define clear tasks, write effective instructions, and pick the right platform for your engagement goals.
+
 ## Videos
 
-1. [Video 8: Designing the Tasks: What You Ask Participants to Do](01-designing-the-tasks-what-you-ask-participants-to-do.md) (10:05)
+1. [Video 8: Designing the Tasks: What You Ask Participants to Do](01-designing-the-tasks-what-you-ask-participants-to-do.md) (10:05): This video explains why task design determines whether participation produces usable results.
 
 * * *
 

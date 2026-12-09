@@ -15,9 +15,11 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Designing Democratic Engagement with AI](../README.md) · module 10 of 12
 
+How to close the loop by acting on public input and showing participants that their contributions mattered.
+
 ## Videos
 
-1. [Video 10: Using What the Group Creates](01-using-what-the-group-creates.md) (7:30)
+1. [Video 10: Using What the Group Creates](01-using-what-the-group-creates.md) (7:30): This video addresses the most consequential step in engagement: turning input into action and communicating the results.
 
 * * *
 

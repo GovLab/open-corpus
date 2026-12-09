@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Human-Centered Design](../README.md) · module 4 of 5
 
+Apply methods from the ideate process to generate and evaluate ideas and develop a concept solution.
+
 ## Videos
 
 1. [Video 4.1: Ideate](01-ideate.md) (2:24)

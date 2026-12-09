@@ -15,9 +15,11 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Designing Democratic Engagement with AI](../README.md) · module 6 of 12
 
+How to design outreach that reaches beyond the usual suspects and lowers barriers to participation.
+
 ## Videos
 
-1. [Video 6: Designing Outreach Strategies](01-designing-outreach-strategies.md) (6:13)
+1. [Video 6: Designing Outreach Strategies](01-designing-outreach-strategies.md) (6:13): This video covers how to combine online and in-person outreach methods to reach the people your engagement is designed to involve.
 
 * * *
 

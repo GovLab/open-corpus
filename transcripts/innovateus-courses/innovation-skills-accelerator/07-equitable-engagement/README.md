@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [The Innovation Skills Accelerator.](../README.md) · module 7 of 15
 
+Introduces a practical guide for how to engage communities in identifying solutions, with an emphasis on how to reach underrepresented voices and communities.
+
 ## Videos
 
 1. [Video 7.1: A Checklist for Equitable Engagement Part 1](01-a-checklist-for-equitable-engagement-part-1.md) (11:48)

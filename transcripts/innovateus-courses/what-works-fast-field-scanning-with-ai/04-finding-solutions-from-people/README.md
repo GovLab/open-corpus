@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · module 4 of 8
 
+One of the fastest ways to find what works is by talking to knowledgeable people with experience. But how do you form a strategy for deciding whom to talk to and when? And how can you get faster at connecting with academics, civil servants, and others with on-the-ground know-how? We will show you how to supplement your desk research by accessing practitioner and academic networks, scanning social media and the emerging ‘fediverse,’ and how to use GenAI to identify knowledgeable individuals and organizations.
+
 ## Videos
 
 1. [Video 4.1](01-video-4-1.md) (2:34)

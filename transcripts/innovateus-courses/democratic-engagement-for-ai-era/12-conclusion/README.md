@@ -15,9 +15,11 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Designing Democratic Engagement with AI](../README.md) · module 12 of 12
 
+A recap of the nine-step framework and an invitation to put these principles into practice.
+
 ## Videos
 
-1. [Video 12: Conclusion](01-conclusion.md) (1:26)
+1. [Video 12: Conclusion](01-conclusion.md) (1:26): This final video reviews the key lessons from the course and reinforces that effective engagement depends on clear goals, thoughtful design, human judgment, and a commitment to act on what communities contribute.
 
 * * *
 

@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [AI For Public Sector Procurement](../README.md) · module 6 of 7
 
+How to assess readiness, pick a first use case and the right tools, and anticipate common roadblocks to adoption.
+
 ## Videos
 
 1. [Choosing the Right AI Starting Point](01-choosing-the-right-ai-starting-point.md) (1:49)

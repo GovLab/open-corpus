@@ -15,9 +15,11 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Designing Democratic Engagement with AI](../README.md) · module 9 of 12
 
+How to organize, analyze, and evaluate public input so it can inform real decisions.
+
 ## Videos
 
-1. [Video 9: Reviewing Inputs](01-reviewing-inputs.md) (8:22)
+1. [Video 9: Reviewing Inputs](01-reviewing-inputs.md) (8:22): This video walks through how to design a review process — from setting clear evaluation criteria to deciding who reviews contributions.
 
 * * *
 

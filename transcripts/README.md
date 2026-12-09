@@ -48,12 +48,13 @@ The second line lists the workshops in which a word comes up.
 text and the transcript of every video. The courses themselves run on the course site, behind a free
 enrolment; the course pages are on https://innovate-us.org/course.
 
-- [innovateus-courses/README.md](innovateus-courses/README.md) lists every course with its parts, modules
-  and videos, and `innovateus-courses/index.json` holds the same structure for programs.
+- [innovateus-courses/README.md](innovateus-courses/README.md) is the index: every course with what you
+  will learn in it, its parts, its modules, each with a line on what it is about, and its videos.
+  `innovateus-courses/index.json` holds the same structure for programs.
 - One folder per course, named like its page: `human-centered-design/` belongs to
   https://innovate-us.org/course/human-centered-design. A course of several parts has a folder per part.
-- One folder per module, numbered in course order, with a `README.md` (the module's reading text and its
-  videos), and one file per video with its summary and transcript.
+- One folder per module, numbered in course order, with a `README.md` (what the module is about, its
+  reading text and its videos), and one file per video with its summary and transcript.
 - The same course in one file is on its page's address plus `.md`.
 
 The transcripts are the captions of the videos; each paragraph starts with its time in the video. A file

@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · module 1 of 8
 
+In this introduction, we explain why it is urgent and important to have a set of agile methods for finding and evaluating what works and why it is vital to ensure that what works in one community can also work for yours. This introduction provides a general overview of the three key stages of fast-field scanning: discover, evaluate, and implement, and introduces you to the topics we will cover in each module.
+
 ## Videos
 
 1. [Video 1.1](01-video-1-1.md) (8:56)

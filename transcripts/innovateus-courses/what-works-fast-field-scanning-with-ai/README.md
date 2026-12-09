@@ -15,8 +15,6 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 InnovateUS course · at your own pace · 8 modules · 24 videos (2:03:31)
 
-This course is designed to help public professionals accelerate the process of finding and implementing urgently-needed evidence-based solutions to public problems. This course is brought to you in partnership with Results for America and Solutions Journalism Network.
-
 This course is designed to help public professionals accelerate the process of finding and implementing urgently-needed evidence-based solutions to public problems. Public professionals will also learn methods for researching, evaluating, and identifying what works and determining whether solutions that worked in one jurisdiction will work in their communities.
 
  
@@ -44,35 +42,35 @@ The course is free and at your own pace on the InnovateUS course site, where its
 
 The transcripts are the captions of the course videos, joined into paragraphs; each paragraph opens with its time in the video. Captions can have errors in names and terms. The videos, the exercises, the self-assessments and the certificate are in the course itself. Each module is a folder with its reading text; each video is a file with its transcript. The whole course in one file: https://innovate-us.org/course/what-works-fast-field-scanning-with-ai.md
 
-- [1. Finding what works](01-finding-what-works/README.md)
+- [1. Finding what works](01-finding-what-works/README.md): In this introduction, we explain why it is urgent and important to have a set of agile methods for finding and evaluating what works and why it is vital to ensure that what works in one community can also work for yours.
     - [Video 1.1](01-finding-what-works/01-video-1-1.md) (8:56)
     - [Video 1.2](01-finding-what-works/02-video-1-2.md) (5:06)
-- [2. Formulating your question](02-formulating-your-question/README.md)
+- [2. Formulating your question](02-formulating-your-question/README.md): Uses root cause analysis and the 5 whys exercise to frame and scope a specific problem that is within your authority to act upon.
     - [Video 2.1](02-formulating-your-question/01-video-2-1.md) (3:11)
     - [Video 2.2](02-formulating-your-question/02-video-2-2.md) (7:43)
     - [Video 2.3](02-formulating-your-question/03-video-2-3.md) (3:48)
     - [Video 2.4](02-formulating-your-question/04-video-2-4.md) (5:46)
-- [3. Finding solutions from documents and data](03-finding-solutions-from-documents-and-data/README.md)
+- [3. Finding solutions from documents and data](03-finding-solutions-from-documents-and-data/README.md): In this set of videos, we leverage your problem definition to help you scavenge for solutions from documentary and data sources, including news searches and catalogs of evidence-based interventions.
     - [Video 3.1](03-finding-solutions-from-documents-and-data/01-video-3-1.md) (5:35)
     - [Video 3.2](03-finding-solutions-from-documents-and-data/02-video-3-2.md) (3:54)
     - [Video 3.3](03-finding-solutions-from-documents-and-data/03-video-3-3.md) (3:05)
-- [4. Finding solutions from people](04-finding-solutions-from-people/README.md)
+- [4. Finding solutions from people](04-finding-solutions-from-people/README.md): One of the fastest ways to find what works is by talking to knowledgeable people with experience.
     - [Video 4.1](04-finding-solutions-from-people/01-video-4-1.md) (2:34)
     - [Video 4.2](04-finding-solutions-from-people/02-video-4-2.md) (6:37)
     - [Video 4.3](04-finding-solutions-from-people/03-video-4-3.md) (7:02)
     - [Video 4.4](04-finding-solutions-from-people/04-video-4-4.md) (2:48)
-- [5. Did it work?](05-did-it-work/README.md)
+- [5. Did it work?](05-did-it-work/README.md): Finding solutions is half the battle. You next need to know if those interventions actually solved a problem.
     - [Video 5.1](05-did-it-work/01-video-5-1.md) (2:34)
     - [Video 5.2](05-did-it-work/02-video-5-2.md) (7:17)
     - [Video 5.3](05-did-it-work/03-video-5-3.md) (3:54)
     - [Video 5.4](05-did-it-work/04-video-5-4.md) (2:15)
-- [6. Participatory evaluation of what worked](06-participatory-evaluation-of-what-worked/README.md)
+- [6. Participatory evaluation of what worked](06-participatory-evaluation-of-what-worked/README.md): Getting others involved in the process of evaluating what works can help to ensure an intervention is effective.
     - [Video 6.1](06-participatory-evaluation-of-what-worked/01-video-6-1.md) (8:31)
     - [Video 6.2](06-participatory-evaluation-of-what-worked/02-video-6-2.md) (3:04)
-- [7. Will what worked “there” work “here”](07-will-what-worked-there-work-here/README.md)
+- [7. Will what worked “there” work “here”](07-will-what-worked-there-work-here/README.md): Learn to identify supporting factors that contribute to making a solution successful in your community.
     - [Video 7.1](07-will-what-worked-there-work-here/01-video-7-1.md) (2:57)
     - [Video 7.2](07-will-what-worked-there-work-here/02-video-7-2.md) (11:10)
-- [8. Crafting your plan of attack](08-crafting-your-plan-of-attack/README.md)
+- [8. Crafting your plan of attack](08-crafting-your-plan-of-attack/README.md): Finally, make a compelling case for your recommended solution and develop your plan for systematically searching for solutions.
     - [Video 8.1](08-crafting-your-plan-of-attack/01-video-8-1.md) (4:56)
     - [Video 8.2](08-crafting-your-plan-of-attack/02-video-8-2.md) (8:15)
     - [Video 8.3](08-crafting-your-plan-of-attack/03-video-8-3.md) (2:33)

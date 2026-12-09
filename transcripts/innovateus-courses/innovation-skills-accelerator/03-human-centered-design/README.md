@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [The Innovation Skills Accelerator.](../README.md) · module 3 of 15
 
+Introduces the benefits and limitations of human centered design, a set of methods that enables public servants to gather valuable input from citizens to better understand problems.
+
 ## Videos
 
 1. [Video 3.1: Why is Human Centered Design Important?](01-why-is-human-centered-design-important.md) (7:54)

@@ -20,10 +20,10 @@ This module provides a comprehensive introduction to artificial intelligence (AI
 
 ## Videos
 
-1. [Video 2.1: What is AI](01-what-is-ai.md) (6:35)
-2. [Video 2.2: Three types of machine learning](02-three-types-of-machine-learning.md) (5:42)
-3. [Video 2.3: Choosing an AI algorithm](03-choosing-an-ai-algorithm.md) (6:30)
-4. [Video 2.4: Generative AI](04-generative-ai.md) (7:42)
+1. [Video 2.1: What is AI](01-what-is-ai.md) (6:35): This video provides a jargon-free introduction to artificial intelligence (AI), machine learning, and generative AI.
+2. [Video 2.2: Three types of machine learning](02-three-types-of-machine-learning.md) (5:42): This video explores the three main methods to machine learning: supervised learning, unsupervised learning, and reinforcement learning.
+3. [Video 2.3: Choosing an AI algorithm](03-choosing-an-ai-algorithm.md) (6:30): This video delves into the crucial decision of choosing the right algorithm for an AI project, highlighting the trade-off between performance and interpretability.
+4. [Video 2.4: Generative AI](04-generative-ai.md) (7:42): This video focuses on the differences between generative AI and traditional machine learning.
 
 * * *
 

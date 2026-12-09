@@ -9,6 +9,7 @@
    "url": "https://innovate-us.org/course/ai-for-public-sector-procurement",
    "copy": "https://innovate-us.org/course/ai-for-public-sector-procurement.md",
    "path": "ai-for-public-sector-procurement/README.md",
+   "summary": "Developed in collaboration with Partners for Public Good with support from the National Association for State Procurement Officials, this course will equip procurement and other public sector professionals with the skills to use Generative AI to improve competitiveness, effectiveness and efficiency in procurement.",
    "modules": 7,
    "videos": 21,
    "transcribed": 21,
@@ -22,147 +23,175 @@
       {
        "title": "1. Welcome and Course Overview",
        "path": "ai-for-public-sector-procurement/01-welcome-and-course-overview/README.md",
+       "summary": "An orientation to the course, who it's for, and its core principle: AI on tap, not on top.",
        "videos": [
         {
          "title": "Welcome and Course Overview",
          "path": "ai-for-public-sector-procurement/01-welcome-and-course-overview/01-welcome-and-course-overview.md",
-         "seconds": 224
+         "seconds": 224,
+         "summary": null
         }
        ]
       },
       {
        "title": "2. Understanding AI's Potential for Public Procurement",
        "path": "ai-for-public-sector-procurement/02-understanding-ais-potential-for-public-procurement/README.md",
+       "summary": "What AI is, how it can support procurement work, and how the profession will change as AI becomes part of government operations.",
        "videos": [
         {
          "title": "What Is AI?",
          "path": "ai-for-public-sector-procurement/02-understanding-ais-potential-for-public-procurement/01-what-is-ai.md",
-         "seconds": 105
+         "seconds": 105,
+         "summary": null
         },
         {
          "title": "Why AI Matters in Procurement",
          "path": "ai-for-public-sector-procurement/02-understanding-ais-potential-for-public-procurement/02-why-ai-matters-in-procurement.md",
-         "seconds": 143
+         "seconds": 143,
+         "summary": null
         },
         {
          "title": "Working With AI: Limits, Roles, and What Changes",
          "path": "ai-for-public-sector-procurement/02-understanding-ais-potential-for-public-procurement/03-working-with-ai-limits-roles-and-what-changes.md",
-         "seconds": 125
+         "seconds": 125,
+         "summary": null
         }
        ]
       },
       {
        "title": "3. AI Applications Across the Procurement Lifecycle",
        "path": "ai-for-public-sector-procurement/03-ai-applications-across-the-procurement-lifecycle/README.md",
+       "summary": "Where AI can help at each stage of the procurement lifecycle — and where human judgment must stay in charge.",
        "videos": [
         {
          "title": "The Procurement Lifecycle and Where AI Fits",
          "path": "ai-for-public-sector-procurement/03-ai-applications-across-the-procurement-lifecycle/01-the-procurement-lifecycle-and-where-ai-fits.md",
-         "seconds": 311
+         "seconds": 311,
+         "summary": null
         }
        ]
       },
       {
        "title": "4. Practical Applications in AI Procurement",
        "path": "ai-for-public-sector-procurement/04-practical-applications-in-ai-procurement/README.md",
+       "summary": "How four jurisdictions turned to AI to solve real procurement problems, and what they learned along the way.",
        "videos": [
         {
          "title": "Practical AI Applications in Procurement",
          "path": "ai-for-public-sector-procurement/04-practical-applications-in-ai-procurement/01-practical-ai-applications-in-procurement.md",
-         "seconds": 65
+         "seconds": 65,
+         "summary": null
         },
         {
          "title": "Westminster, CO: Building a Procurement Operation from the Ground Up with AI",
          "path": "ai-for-public-sector-procurement/04-practical-applications-in-ai-procurement/02-westminster-co-building-a-procurement-operation-from-the.md",
-         "seconds": 263
+         "seconds": 263,
+         "summary": null
         },
         {
          "title": "Massachusetts: Transforming How Staff Access Procurement Guidance",
          "path": "ai-for-public-sector-procurement/04-practical-applications-in-ai-procurement/03-massachusetts-transforming-how-staff-access-procurement.md",
-         "seconds": 157
+         "seconds": 157,
+         "summary": null
         },
         {
          "title": "Boston, MA: Putting Procurement Knowledge in Every Employee's Hands",
          "path": "ai-for-public-sector-procurement/04-practical-applications-in-ai-procurement/04-boston-ma-putting-procurement-knowledge-in-every-employees.md",
-         "seconds": 143
+         "seconds": 143,
+         "summary": null
         },
         {
          "title": "Austin, TX: Incremental Change for Big Efficiency Gains",
          "path": "ai-for-public-sector-procurement/04-practical-applications-in-ai-procurement/05-austin-tx-incremental-change-for-big-efficiency-gains.md",
-         "seconds": 140
+         "seconds": 140,
+         "summary": null
         },
         {
          "title": "San Antonio, TX: When AI Catalyzes Better Operational Practices",
          "path": "ai-for-public-sector-procurement/04-practical-applications-in-ai-procurement/06-san-antonio-tx-when-ai-catalyzes-better-operational.md",
-         "seconds": 251
+         "seconds": 251,
+         "summary": null
         }
        ]
       },
       {
        "title": "5. AI Risk Management",
        "path": "ai-for-public-sector-procurement/05-ai-risk-management/README.md",
+       "summary": "How to identify and manage the risks of AI adoption through strong governance and consistent human oversight.",
        "videos": [
         {
          "title": "Introduction to AI Risk Management",
          "path": "ai-for-public-sector-procurement/05-ai-risk-management/01-introduction-to-ai-risk-management.md",
-         "seconds": 58
+         "seconds": 58,
+         "summary": null
         },
         {
          "title": "Human Oversight, Governance, and Legal Considerations",
          "path": "ai-for-public-sector-procurement/05-ai-risk-management/02-human-oversight-governance-and-legal-considerations.md",
-         "seconds": 177
+         "seconds": 177,
+         "summary": null
         },
         {
          "title": "Identifying and Managing AI Risk in Procurement",
          "path": "ai-for-public-sector-procurement/05-ai-risk-management/03-identifying-and-managing-ai-risk-in-procurement.md",
-         "seconds": 208
+         "seconds": 208,
+         "summary": null
         }
        ]
       },
       {
        "title": "6. AI Implementation Strategies for Procurement Teams",
        "path": "ai-for-public-sector-procurement/06-ai-implementation-strategies-for-procurement-teams/README.md",
+       "summary": "How to assess readiness, pick a first use case and the right tools, and anticipate common roadblocks to adoption.",
        "videos": [
         {
          "title": "Choosing the Right AI Starting Point",
          "path": "ai-for-public-sector-procurement/06-ai-implementation-strategies-for-procurement-teams/01-choosing-the-right-ai-starting-point.md",
-         "seconds": 109
+         "seconds": 109,
+         "summary": null
         },
         {
          "title": "Choosing the Right AI Tools",
          "path": "ai-for-public-sector-procurement/06-ai-implementation-strategies-for-procurement-teams/02-choosing-the-right-ai-tools.md",
-         "seconds": 157
+         "seconds": 157,
+         "summary": null
         },
         {
          "title": "Leveraging AI in Your Procurement Systems",
          "path": "ai-for-public-sector-procurement/06-ai-implementation-strategies-for-procurement-teams/03-leveraging-ai-in-your-procurement-systems.md",
-         "seconds": 237
+         "seconds": 237,
+         "summary": null
         },
         {
          "title": "Anticipating Organizational AI Roadblocks",
          "path": "ai-for-public-sector-procurement/06-ai-implementation-strategies-for-procurement-teams/04-anticipating-organizational-ai-roadblocks.md",
-         "seconds": 215
+         "seconds": 215,
+         "summary": null
         }
        ]
       },
       {
        "title": "7. Strategy to Action: Building Your Procurement AI Plan",
        "path": "ai-for-public-sector-procurement/07-strategy-to-action-building-your-procurement-ai-plan/README.md",
+       "summary": "How to turn AI experimentation into an accountable plan, from discovery and alignment through change management and measurement.",
        "videos": [
         {
          "title": "Strategy to Action: Building Your Procurement AI Plan",
          "path": "ai-for-public-sector-procurement/07-strategy-to-action-building-your-procurement-ai-plan/01-strategy-to-action-building-your-procurement-ai-plan.md",
-         "seconds": 263
+         "seconds": 263,
+         "summary": null
         },
         {
          "title": "An AI Action Plan in Action: The Green Bell Province Example",
          "path": "ai-for-public-sector-procurement/07-strategy-to-action-building-your-procurement-ai-plan/02-an-ai-action-plan-in-action-the-green-bell-province-example.md",
-         "seconds": 131
+         "seconds": 131,
+         "summary": null
         },
         {
          "title": "Wrapping Up AI for Government Procurement",
          "path": "ai-for-public-sector-procurement/07-strategy-to-action-building-your-procurement-ai-plan/03-wrapping-up-ai-for-government-procurement.md",
-         "seconds": 158
+         "seconds": 158,
+         "summary": null
         }
        ]
       }
@@ -176,6 +205,7 @@
    "url": "https://innovate-us.org/course/democratic-engagement-for-ai-era",
    "copy": "https://innovate-us.org/course/democratic-engagement-for-ai-era.md",
    "path": "democratic-engagement-for-ai-era/README.md",
+   "summary": "This free, self-paced course equips you with the skills to design, run and learn from meaningful engagement with communities.",
    "modules": 12,
    "videos": 12,
    "transcribed": 12,
@@ -189,132 +219,156 @@
       {
        "title": "1. Why Engagement Matters Today",
        "path": "democratic-engagement-for-ai-era/01-why-engagement-matters-today/README.md",
+       "summary": "Why public engagement is essential for effective governance and how AI can make it easier to do well.",
        "videos": [
         {
          "title": "Video 1: Why Engagement Matters Today",
          "path": "democratic-engagement-for-ai-era/01-why-engagement-matters-today/01-why-engagement-matters-today.md",
-         "seconds": 323
+         "seconds": 323,
+         "summary": "This video explains how well-designed public engagement improves the legitimacy and effectiveness of decision-making for institutions, leaders, and the public."
         }
        ]
       },
       {
        "title": "2. A Checklist for Planning Your Engagement",
        "path": "democratic-engagement-for-ai-era/02-a-checklist-for-planning-your-engagement/README.md",
+       "summary": "Introduces a framework for designing effective public engagement from idea to impact.",
        "videos": [
         {
          "title": "Video 2: A Checklist for Planning Your Engagement",
          "path": "democratic-engagement-for-ai-era/02-a-checklist-for-planning-your-engagement/01-a-checklist-for-planning-your-engagement.md",
-         "seconds": 186
+         "seconds": 186,
+         "summary": "This video introduces the nine essential design decisions that shape whether an engagement produces meaningful, legitimate results."
         }
        ]
       },
       {
        "title": "3. Defining Goals for Engagement and Action",
        "path": "democratic-engagement-for-ai-era/03-defining-goals-for-engagement-and-action/README.md",
+       "summary": "How clear, realistic goals guide both participants and institutions toward meaningful engagement outcomes.",
        "videos": [
         {
          "title": "Video 3: Defining Goals for Engagement and Action",
          "path": "democratic-engagement-for-ai-era/03-defining-goals-for-engagement-and-action/01-defining-goals-for-engagement-and-action.md",
-         "seconds": 445
+         "seconds": 445,
+         "summary": "This video explains why goal-setting is the foundation of effective public engagement."
         }
        ]
       },
       {
        "title": "4. Ensuring Ownership, Accountability and Action",
        "path": "democratic-engagement-for-ai-era/04-ensuring-ownership-accountability-and-action/README.md",
+       "summary": "Why clear ownership is essential for turning public input into real decisions and lasting impact.",
        "videos": [
         {
          "title": "Video 4: Ensuring Ownership, Accountability and Action",
          "path": "democratic-engagement-for-ai-era/04-ensuring-ownership-accountability-and-action/01-ensuring-ownership-accountability-and-action.md",
-         "seconds": 317
+         "seconds": 317,
+         "summary": "This video examines who should be accountable for designing, running, and acting on engagement processes."
         }
        ]
       },
       {
        "title": "5. Identifying Participants",
        "path": "democratic-engagement-for-ai-era/05-identifying-participants/README.md",
+       "summary": "How to match participants to your engagement goals by combining different selection approaches.",
        "videos": [
         {
          "title": "Video 5: Identifying Participants",
          "path": "democratic-engagement-for-ai-era/05-identifying-participants/01-identifying-participants.md",
-         "seconds": 328
+         "seconds": 328,
+         "summary": "This video explores the tradeoffs between self-selection and targeted selection, and between representative and non-representative approaches."
         }
        ]
       },
       {
        "title": "6. Designing Outreach Strategies",
        "path": "democratic-engagement-for-ai-era/06-designing-outreach-strategies/README.md",
+       "summary": "How to design outreach that reaches beyond the usual suspects and lowers barriers to participation.",
        "videos": [
         {
          "title": "Video 6: Designing Outreach Strategies",
          "path": "democratic-engagement-for-ai-era/06-designing-outreach-strategies/01-designing-outreach-strategies.md",
-         "seconds": 373
+         "seconds": 373,
+         "summary": "This video covers how to combine online and in-person outreach methods to reach the people your engagement is designed to involve."
         }
        ]
       },
       {
        "title": "7. Designing Incentives for Participation",
        "path": "democratic-engagement-for-ai-era/07-designing-incentives-for-participation/README.md",
+       "summary": "How to motivate participation through a combination of intrinsic and extrinsic incentives and reducing barriers to participation.",
        "videos": [
         {
          "title": "Video 7: Designing Incentives for Participation",
          "path": "democratic-engagement-for-ai-era/07-designing-incentives-for-participation/01-designing-incentives-for-participation.md",
-         "seconds": 356
+         "seconds": 356,
+         "summary": "This video distinguishes between intrinsic motivators — such as civic purpose and visible impact — and extrinsic rewards, and explains why the strongest incentive is showing people how their input will be used."
         }
        ]
       },
       {
        "title": "8. Designing the Tasks: What You Ask Participants to Do",
        "path": "democratic-engagement-for-ai-era/08-designing-the-tasks-what-you-ask-participants-to-do/README.md",
+       "summary": "How to define clear tasks, write effective instructions, and pick the right platform for your engagement goals.",
        "videos": [
         {
          "title": "Video 8: Designing the Tasks: What You Ask Participants to Do",
          "path": "democratic-engagement-for-ai-era/08-designing-the-tasks-what-you-ask-participants-to-do/01-designing-the-tasks-what-you-ask-participants-to-do.md",
-         "seconds": 605
+         "seconds": 605,
+         "summary": "This video explains why task design determines whether participation produces usable results."
         }
        ]
       },
       {
        "title": "9. Reviewing Inputs",
        "path": "democratic-engagement-for-ai-era/09-reviewing-inputs/README.md",
+       "summary": "How to organize, analyze, and evaluate public input so it can inform real decisions.",
        "videos": [
         {
          "title": "Video 9: Reviewing Inputs",
          "path": "democratic-engagement-for-ai-era/09-reviewing-inputs/01-reviewing-inputs.md",
-         "seconds": 502
+         "seconds": 502,
+         "summary": "This video walks through how to design a review process — from setting clear evaluation criteria to deciding who reviews contributions."
         }
        ]
       },
       {
        "title": "10. Using What the Group Creates",
        "path": "democratic-engagement-for-ai-era/10-using-what-the-group-creates/README.md",
+       "summary": "How to close the loop by acting on public input and showing participants that their contributions mattered.",
        "videos": [
         {
          "title": "Video 10: Using What the Group Creates",
          "path": "democratic-engagement-for-ai-era/10-using-what-the-group-creates/01-using-what-the-group-creates.md",
-         "seconds": 450
+         "seconds": 450,
+         "summary": "This video addresses the most consequential step in engagement: turning input into action and communicating the results."
         }
        ]
       },
       {
        "title": "11. Designing Your Project Plan",
        "path": "democratic-engagement-for-ai-era/11-designing-your-project-plan/README.md",
+       "summary": "How to map the full engagement journey — from planning through implementation — into a clear, sequenced project plan.",
        "videos": [
         {
          "title": "Video 11: Designing Your Project Plan",
          "path": "democratic-engagement-for-ai-era/11-designing-your-project-plan/01-designing-your-project-plan.md",
-         "seconds": 434
+         "seconds": 434,
+         "summary": "This video explains how to design a project plan by working backward from the decision you need to make."
         }
        ]
       },
       {
        "title": "12. Conclusion",
        "path": "democratic-engagement-for-ai-era/12-conclusion/README.md",
+       "summary": "A recap of the nine-step framework and an invitation to put these principles into practice.",
        "videos": [
         {
          "title": "Video 12: Conclusion",
          "path": "democratic-engagement-for-ai-era/12-conclusion/01-conclusion.md",
-         "seconds": 86
+         "seconds": 86,
+         "summary": "This final video reviews the key lessons from the course and reinforces that effective engagement depends on clear goals, thoughtful design, human judgment, and a commitment to act on what communities contribute."
         }
        ]
       }
@@ -328,6 +382,7 @@
    "url": "https://innovate-us.org/course/human-centered-design",
    "copy": "https://innovate-us.org/course/human-centered-design.md",
    "path": "human-centered-design/README.md",
+   "summary": "Designed by Virginia Hamilton, this course gives participants a substantive overview of the human-centered design framework and offers opportunities to practice applying concepts from the course to your work.",
    "modules": 5,
    "videos": 20,
    "transcribed": 20,
@@ -341,130 +396,155 @@
       {
        "title": "1. Introduction",
        "path": "human-centered-design/01-introduction/README.md",
+       "summary": "Develop an understanding of the human-centered design process, including processes and design tools for each step.",
        "videos": [
         {
          "title": "Video 1.1: Introduction to the Course",
          "path": "human-centered-design/01-introduction/01-introduction-to-the-course.md",
-         "seconds": 241
+         "seconds": 241,
+         "summary": null
         },
         {
          "title": "Video 1.2: Introduction to HCD",
          "path": "human-centered-design/01-introduction/02-introduction-to-hcd.md",
-         "seconds": 224
+         "seconds": 224,
+         "summary": null
         },
         {
          "title": "Video 1.3: HCD Process Overview",
          "path": "human-centered-design/01-introduction/03-hcd-process-overview.md",
-         "seconds": 311
+         "seconds": 311,
+         "summary": null
         }
        ]
       },
       {
        "title": "2. Empathize",
        "path": "human-centered-design/02-empathize/README.md",
+       "summary": "Gain experience applying human-centered design tools to solve a problem.",
        "videos": [
         {
          "title": "Video 2.1: Empathize",
          "path": "human-centered-design/02-empathize/01-empathize.md",
-         "seconds": 126
+         "seconds": 126,
+         "summary": null
         },
         {
          "title": "Video 2.2: Problem Framing",
          "path": "human-centered-design/02-empathize/02-problem-framing.md",
-         "seconds": 201
+         "seconds": 201,
+         "summary": null
         },
         {
          "title": "Video 2.3: Tools for Problem Framing",
          "path": "human-centered-design/02-empathize/03-tools-for-problem-framing.md",
-         "seconds": 269
+         "seconds": 269,
+         "summary": null
         },
         {
          "title": "Video 2.4: Stakeholder Mapping",
          "path": "human-centered-design/02-empathize/04-stakeholder-mapping.md",
-         "seconds": 307
+         "seconds": 307,
+         "summary": null
         },
         {
          "title": "Video 2.5: Empathy Interviews",
          "path": "human-centered-design/02-empathize/05-empathy-interviews.md",
-         "seconds": 305
+         "seconds": 305,
+         "summary": null
         },
         {
          "title": "Video 2.6: Empathy Mapping",
          "path": "human-centered-design/02-empathize/06-empathy-mapping.md",
-         "seconds": 257
+         "seconds": 257,
+         "summary": null
         },
         {
          "title": "Video 2.7: Journey Mapping",
          "path": "human-centered-design/02-empathize/07-journey-mapping.md",
-         "seconds": 452
+         "seconds": 452,
+         "summary": null
         }
        ]
       },
       {
        "title": "3. Define",
        "path": "human-centered-design/03-define/README.md",
+       "summary": "Develop an understanding of the data synthesis, including affinity mapping.",
        "videos": [
         {
          "title": "Video 3.1: Define",
          "path": "human-centered-design/03-define/01-define.md",
-         "seconds": 100
+         "seconds": 100,
+         "summary": null
         },
         {
          "title": "Video 3.2: Data Synthesis",
          "path": "human-centered-design/03-define/02-data-synthesis.md",
-         "seconds": 322
+         "seconds": 322,
+         "summary": null
         },
         {
          "title": "Video 3.3: How Might We Questions",
          "path": "human-centered-design/03-define/03-how-might-we-questions.md",
-         "seconds": 352
+         "seconds": 352,
+         "summary": null
         },
         {
          "title": "Video 3.4: Personas",
          "path": "human-centered-design/03-define/04-personas.md",
-         "seconds": 480
+         "seconds": 480,
+         "summary": null
         }
        ]
       },
       {
        "title": "4. Ideate",
        "path": "human-centered-design/04-ideate/README.md",
+       "summary": "Apply methods from the ideate process to generate and evaluate ideas and develop a concept solution.",
        "videos": [
         {
          "title": "Video 4.1: Ideate",
          "path": "human-centered-design/04-ideate/01-ideate.md",
-         "seconds": 144
+         "seconds": 144,
+         "summary": null
         },
         {
          "title": "Video 4.2: Brainstorming Overview",
          "path": "human-centered-design/04-ideate/02-brainstorming-overview.md",
-         "seconds": 175
+         "seconds": 175,
+         "summary": null
         },
         {
          "title": "Video 4.3: Brainstorming Methods",
          "path": "human-centered-design/04-ideate/03-brainstorming-methods.md",
-         "seconds": 251
+         "seconds": 251,
+         "summary": null
         },
         {
          "title": "Video 4.4: Prioritizing Solutions",
          "path": "human-centered-design/04-ideate/04-prioritizing-solutions.md",
-         "seconds": 249
+         "seconds": 249,
+         "summary": null
         }
        ]
       },
       {
        "title": "5. Prototype and Test",
        "path": "human-centered-design/05-prototype-and-test/README.md",
+       "summary": "Develop an understanding of rapid prototyping. Apply methods from the prototyping and testing process to prototype and test a concept with a person who will be impacted.",
        "videos": [
         {
          "title": "Video 5.1: Prototyping",
          "path": "human-centered-design/05-prototype-and-test/01-prototyping.md",
-         "seconds": 384
+         "seconds": 384,
+         "summary": null
         },
         {
          "title": "Video 5.2: Testing",
          "path": "human-centered-design/05-prototype-and-test/02-testing.md",
-         "seconds": 330
+         "seconds": 330,
+         "summary": null
         }
        ]
       }
@@ -478,6 +558,7 @@
    "url": "https://innovate-us.org/course/responsible-ai-for-public-organizations",
    "copy": "https://innovate-us.org/course/responsible-ai-for-public-organizations.md",
    "path": "responsible-ai-for-public-organizations/README.md",
+   "summary": "This two-part course guides public sector professionals through building impactful, responsible AI initiatives.",
    "modules": 8,
    "videos": 24,
    "transcribed": 24,
@@ -491,74 +572,88 @@
       {
        "title": "Module 1: Course overview",
        "path": "responsible-ai-for-public-organizations/part-1-designing-ai-projects-in-government/01-course-overview/README.md",
+       "summary": "This module introduces the course and provides an overview of the key topics covered, including different AI approaches and selecting impactful projects.",
        "videos": [
         {
          "title": "Video 1.1: Course Overview",
          "path": "responsible-ai-for-public-organizations/part-1-designing-ai-projects-in-government/01-course-overview/01-course-overview.md",
-         "seconds": 194
+         "seconds": 194,
+         "summary": "This module introduces the course and provides an overview of the key topics covered, including different AI approaches and selecting impactful projects."
         }
        ]
       },
       {
        "title": "Module 2: Overview of AI approaches",
        "path": "responsible-ai-for-public-organizations/part-1-designing-ai-projects-in-government/02-overview-of-ai-approaches/README.md",
+       "summary": "This module provides a comprehensive introduction to artificial intelligence (AI), machine learning, and generative AI.",
        "videos": [
         {
          "title": "Video 2.1: What is AI",
          "path": "responsible-ai-for-public-organizations/part-1-designing-ai-projects-in-government/02-overview-of-ai-approaches/01-what-is-ai.md",
-         "seconds": 395
+         "seconds": 395,
+         "summary": "This video provides a jargon-free introduction to artificial intelligence (AI), machine learning, and generative AI."
         },
         {
          "title": "Video 2.2: Three types of machine learning",
          "path": "responsible-ai-for-public-organizations/part-1-designing-ai-projects-in-government/02-overview-of-ai-approaches/02-three-types-of-machine-learning.md",
-         "seconds": 342
+         "seconds": 342,
+         "summary": "This video explores the three main methods to machine learning: supervised learning, unsupervised learning, and reinforcement learning."
         },
         {
          "title": "Video 2.3: Choosing an AI algorithm",
          "path": "responsible-ai-for-public-organizations/part-1-designing-ai-projects-in-government/02-overview-of-ai-approaches/03-choosing-an-ai-algorithm.md",
-         "seconds": 390
+         "seconds": 390,
+         "summary": "This video delves into the crucial decision of choosing the right algorithm for an AI project, highlighting the trade-off between performance and interpretability."
         },
         {
          "title": "Video 2.4: Generative AI",
          "path": "responsible-ai-for-public-organizations/part-1-designing-ai-projects-in-government/02-overview-of-ai-approaches/04-generative-ai.md",
-         "seconds": 462
+         "seconds": 462,
+         "summary": "This video focuses on the differences between generative AI and traditional machine learning."
         }
        ]
       },
       {
        "title": "Module 3: Surfacing and selecting AI projects for scale",
        "path": "responsible-ai-for-public-organizations/part-1-designing-ai-projects-in-government/03-surfacing-and-selecting-ai-projects-for-scale/README.md",
+       "summary": "This module focuses on identifying and prioritizing AI projects that deliver meaningful results for the organization and the public.",
        "videos": [
         {
          "title": "Video 3.1: Three methods to surface AI use cases",
          "path": "responsible-ai-for-public-organizations/part-1-designing-ai-projects-in-government/03-surfacing-and-selecting-ai-projects-for-scale/01-three-methods-to-surface-ai-use-cases.md",
-         "seconds": 509
+         "seconds": 509,
+         "summary": "This video introduces the importance of identifying and prioritizing AI projects that deliver meaningful results for the organization and the public."
         },
         {
          "title": "Video 3.2: Three methods to surface AI use cases (cont.)",
          "path": "responsible-ai-for-public-organizations/part-1-designing-ai-projects-in-government/03-surfacing-and-selecting-ai-projects-for-scale/02-three-methods-to-surface-ai-use-cases-cont.md",
-         "seconds": 477
+         "seconds": 477,
+         "summary": "This video focuses on surfacing promising AI projects through structured bottom-up experimentation using generative AI."
         },
         {
          "title": "Video 3.3: Selection criteria",
          "path": "responsible-ai-for-public-organizations/part-1-designing-ai-projects-in-government/03-surfacing-and-selecting-ai-projects-for-scale/03-selection-criteria.md",
-         "seconds": 341
+         "seconds": 341,
+         "summary": "This video explores the criteria for evaluating and selecting AI projects, including data control and quality, resource allocation, stakeholder buy-in, ethical considerations, and complexity vs. value."
         },
         {
          "title": "Video 3.4: Pilots",
          "path": "responsible-ai-for-public-organizations/part-1-designing-ai-projects-in-government/03-surfacing-and-selecting-ai-projects-for-scale/04-pilots.md",
-         "seconds": 312
+         "seconds": 312,
+         "summary": "This video emphasizes the importance of starting with small pilots or 'betas' to test the feasibility, viability, and safety of AI projects before wider-scale deployments."
         }
        ]
       },
       {
        "title": "Conclusion",
        "path": "responsible-ai-for-public-organizations/part-1-designing-ai-projects-in-government/04-conclusion/README.md",
+       "summary": "The conclusion summarizes the key learning points from the course, including understanding different AI approaches and selecting and prioritizing impactful AI projects.",
        "videos": [
         {
          "title": "Video 4.1: Conclusion",
          "path": "responsible-ai-for-public-organizations/part-1-designing-ai-projects-in-government/04-conclusion/01-conclusion.md",
-         "seconds": 86
+         "seconds": 86,
+         "summary": "The conclusion video summarizes the key learning points from the course, including understanding different AI approaches, selecting and prioritizing impactful AI projects, ensuring data quality, developing an AI-ready workforce, and navigating ethical…"
         }
        ]
       }
@@ -572,94 +667,112 @@
       {
        "title": "Module 1: AI foundations: Data quality",
        "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/01-ai-foundations-data-quality/README.md",
+       "summary": "This module emphasizes the critical role of data quality in AI projects, explaining why it is especially impactful for AI systems.",
        "videos": [
         {
          "title": "Video 1.1: Six dimensions of data quality",
          "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/01-ai-foundations-data-quality/01-six-dimensions-of-data-quality.md",
-         "seconds": 383
+         "seconds": 383,
+         "summary": "This video introduces the critical role of data quality in AI projects, emphasizing that data is the fuel that powers AI models."
         },
         {
          "title": "Video 1.2: Data Quality in AI",
          "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/01-ai-foundations-data-quality/02-data-quality-in-ai.md",
-         "seconds": 203
+         "seconds": 203,
+         "summary": "This video explores the impact of data quality issues on AI projects, highlighting how poor data quality can lead to wasted staff hours and wrong conclusions."
         },
         {
          "title": "Video 1.3: Four common causes",
          "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/01-ai-foundations-data-quality/03-four-common-causes.md",
-         "seconds": 289
+         "seconds": 289,
+         "summary": "This video discusses four common causes of data quality issues in public sector organizations: poor validation due to outdated systems, lack of formal data governance programs, cultural factors, and lack of funding."
         },
         {
          "title": "Video 1.4: Practical next steps",
          "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/01-ai-foundations-data-quality/04-practical-next-steps.md",
-         "seconds": 244
+         "seconds": 244,
+         "summary": "This video emphasizes the importance of taking practical steps to improve data quality for responsible and ethical AI deployment."
         }
        ]
       },
       {
        "title": "Module 2: AI foundations: People & talent",
        "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/02-ai-foundations-people-and-talent/README.md",
+       "summary": "This module discusses the importance of understanding different types of AI organizations and their talent needs for making informed decisions about an organization's AI strategy.",
        "videos": [
         {
          "title": "Video 2.1: Three organization types",
          "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/02-ai-foundations-people-and-talent/01-three-organization-types.md",
-         "seconds": 355
+         "seconds": 355,
+         "summary": "This video discusses three organization types: AI innovators, AI implementers, and AI adopters, and explains their different talent requirements."
         },
         {
          "title": "Video 2.2: Data governance and AI ethics roles",
          "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/02-ai-foundations-people-and-talent/02-data-governance-and-ai-ethics-roles.md",
-         "seconds": 340
+         "seconds": 340,
+         "summary": "This video explores the key competencies required for AI talent, particularly Data governance and AI ethics roles."
         },
         {
          "title": "Video 2.3: AI project team roles",
          "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/02-ai-foundations-people-and-talent/03-ai-project-team-roles.md",
-         "seconds": 477
+         "seconds": 477,
+         "summary": "This video explores the key competencies required for AI talent, particularly in the critical role of data scientist."
         },
         {
          "title": "Video 2.4: Training and recruiting talent",
          "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/02-ai-foundations-people-and-talent/04-training-and-recruiting-talent.md",
-         "seconds": 337
+         "seconds": 337,
+         "summary": "This video discusses three main avenues for developing an AI-ready workforce: training existing staff, hiring new talent, and seeking outside assistance."
         }
        ]
       },
       {
        "title": "Module 3: Ethical risk frameworks & toolkits",
        "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/03-ethical-risk-frameworks-and-toolkits/README.md",
+       "summary": "This module introduces the critical importance of robust AI risk management and the role of the National Institute of Standards and Technology (NIST) AI Risk Management Framework (AI RMF) in ensuring responsible and safe AI deployment.",
        "videos": [
         {
          "title": "Video 3.1: Risk in the AI RMF",
          "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/03-ethical-risk-frameworks-and-toolkits/01-risk-in-the-ai-rmf.md",
-         "seconds": 310
+         "seconds": 310,
+         "summary": "This video introduces the critical importance of robust AI risk management and the role of the National Institute of Standards and Technology (NIST) AI Risk Management Framework (AI RMF) in ensuring responsible and safe AI deployment."
         },
         {
          "title": "Video 3.2: 7 characteristics of trustworthy AI",
          "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/03-ethical-risk-frameworks-and-toolkits/02-7-characteristics-of-trustworthy-ai.md",
-         "seconds": 369
+         "seconds": 369,
+         "summary": "This video explores the seven key characteristics of trustworthy AI identified in the AI Risk Management Framework (AI RMF)."
         },
         {
          "title": "Video 3.3: 4 functions",
          "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/03-ethical-risk-frameworks-and-toolkits/03-4-functions.md",
-         "seconds": 302
+         "seconds": 302,
+         "summary": "This video discusses the four functions (Govern, Map, Measure, and Manage) outlined in the AI Risk Management Framework (AI RMF) that can help reduce risk and maximize benefits in each of the seven characteristics of trustworthy AI."
         },
         {
          "title": "Video 3.4: Generative AI",
          "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/03-ethical-risk-frameworks-and-toolkits/04-generative-ai.md",
-         "seconds": 273
+         "seconds": 273,
+         "summary": "This video discusses the unique risks posed by Generative AI (GenAI) and the additional guidance provided by NIST to address these challenges."
         },
         {
          "title": "Video 3.5: Practical next steps",
          "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/03-ethical-risk-frameworks-and-toolkits/05-practical-next-steps.md",
-         "seconds": 385
+         "seconds": 385,
+         "summary": "This video focuses on practical next steps for implementing AI risk management in an organization."
         }
        ]
       },
       {
        "title": "Conclusion",
        "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/04-conclusion/README.md",
+       "summary": null,
        "videos": [
         {
          "title": "Video 4.1: Conclusion",
          "path": "responsible-ai-for-public-organizations/part-2-implementing-ai-projects-in-government/04-conclusion/01-conclusion.md",
-         "seconds": 51
+         "seconds": 51,
+         "summary": "The conclusion video summarizes the key learning points from the course, including understanding different AI approaches, selecting and prioritizing impactful AI projects, ensuring data quality, developing an AI-ready workforce, and navigating ethical…"
         }
        ]
       }
@@ -673,6 +786,7 @@
    "url": "https://innovate-us.org/course/responsible-ai-for-public-professionals",
    "copy": "https://innovate-us.org/course/responsible-ai-for-public-professionals.md",
    "path": "responsible-ai-for-public-professionals/README.md",
+   "summary": "Through hands-on activities, these free courses showcase the practical ways you can use generative artificial intelligence (GenAI) in your work as a public professional.",
    "modules": 7,
    "videos": 22,
    "transcribed": 22,
@@ -686,89 +800,106 @@
       {
        "title": "Module 1: Course Overview",
        "path": "responsible-ai-for-public-professionals/part-1-using-genai-in-government/01-course-overview/README.md",
+       "summary": "This module introduces the course and highlights the transformative potential of Generative AI (GenAI) in the public sector.",
        "videos": [
         {
          "title": "Video 1.1 | Course Overview",
          "path": "responsible-ai-for-public-professionals/part-1-using-genai-in-government/01-course-overview/01-course-overview.md",
-         "seconds": 170
+         "seconds": 170,
+         "summary": "The course introduction highlights the potential of Generative AI (GenAI) to revolutionize work in the public sector."
         }
        ]
       },
       {
        "title": "Module 2: Explaining Generative AI: What it is",
        "path": "responsible-ai-for-public-professionals/part-1-using-genai-in-government/02-explaining-generative-ai-what-it-is/README.md",
+       "summary": "In this module, participants will learn about artificial intelligence (AI) and generative AI (GenAI) in simple terms.",
        "videos": [
         {
          "title": "Video 2.1 | Understanding AI",
          "path": "responsible-ai-for-public-professionals/part-1-using-genai-in-government/02-explaining-generative-ai-what-it-is/01-understanding-ai.md",
-         "seconds": 282
+         "seconds": 282,
+         "summary": "The video explains artificial intelligence (AI) and generative AI (GenAI) in simple terms."
         },
         {
          "title": "Video 2.2 | Content Creation",
          "path": "responsible-ai-for-public-professionals/part-1-using-genai-in-government/02-explaining-generative-ai-what-it-is/02-content-creation.md",
-         "seconds": 180
+         "seconds": 180,
+         "summary": "This segment showcases GenAI's content creation capabilities with examples such as drafting letters, generating interview questions, and creating images."
         },
         {
          "title": "Video 2.3 | Content Analysis",
          "path": "responsible-ai-for-public-professionals/part-1-using-genai-in-government/02-explaining-generative-ai-what-it-is/03-content-analysis.md",
-         "seconds": 208
+         "seconds": 208,
+         "summary": "GenAI's content analysis capabilities are explored, including summarizing documents, extracting key points, analyzing code, and assisting with modernizing legacy systems."
         },
         {
          "title": "Video 2.4 | Implications for Governing",
          "path": "responsible-ai-for-public-professionals/part-1-using-genai-in-government/02-explaining-generative-ai-what-it-is/04-implications-for-governing.md",
-         "seconds": 106
+         "seconds": 106,
+         "summary": "This video introduces how GenAI can help create governments that are more conversational, accessible, responsive, and evidence-based."
         }
        ]
       },
       {
        "title": "Module 3: Effective use part 1: How Generative AI can help your day-to-day",
        "path": "responsible-ai-for-public-professionals/part-1-using-genai-in-government/03-effective-use-part-1-how-generative-ai-can-help-your-day-to/README.md",
+       "summary": "This module provides a systematic understanding of GenAI's application to public sector work.",
        "videos": [
         {
          "title": "Video 3.1 | Drafting, Brainstorming and Editing",
          "path": "responsible-ai-for-public-professionals/part-1-using-genai-in-government/03-effective-use-part-1-how-generative-ai-can-help-your-day-to/01-drafting-brainstorming-and-editing.md",
-         "seconds": 169
+         "seconds": 169,
+         "summary": "This video explores three of the ten key areas where GenAI can assist: drafting content, brainstorming ideas, proofreading and editing."
         },
         {
          "title": "Video 3.2 | Summarising and Synthesising",
          "path": "responsible-ai-for-public-professionals/part-1-using-genai-in-government/03-effective-use-part-1-how-generative-ai-can-help-your-day-to/02-summarising-and-synthesising.md",
-         "seconds": 86
+         "seconds": 86,
+         "summary": "This video explores three of the ten key areas where GenAI can assist: summarizing, labeling, and researching."
         },
         {
          "title": "Video 3.3 | Conversational, Coding, and Data Analysis Uses",
          "path": "responsible-ai-for-public-professionals/part-1-using-genai-in-government/03-effective-use-part-1-how-generative-ai-can-help-your-day-to/03-conversational-coding-and-data-analysis-uses.md",
-         "seconds": 283
+         "seconds": 283,
+         "summary": "The remaining four key areas are covered: engaging in role-play for preparation, accelerating learning, coding, and formatting information."
         },
         {
          "title": "Video 3.4 | Tips For Using GenAI",
          "path": "responsible-ai-for-public-professionals/part-1-using-genai-in-government/03-effective-use-part-1-how-generative-ai-can-help-your-day-to/04-tips-for-using-genai.md",
-         "seconds": 122
+         "seconds": 122,
+         "summary": "This video reviews four helpful tips for engaging with generative AI tools."
         }
        ]
       },
       {
        "title": "Module 4: Effective use part 2: Generative AI best practices",
        "path": "responsible-ai-for-public-professionals/part-1-using-genai-in-government/04-effective-use-part-2-generative-ai-best-practices/README.md",
+       "summary": "Focusing on prompt engineering, this module teaches participants how to craft effective instructions for GenAI.",
        "videos": [
         {
          "title": "Video 4.1 | Prompting overview",
          "path": "responsible-ai-for-public-professionals/part-1-using-genai-in-government/04-effective-use-part-2-generative-ai-best-practices/01-prompting-overview.md",
-         "seconds": 58
+         "seconds": 58,
+         "summary": "This video introduces you to the role of prompting in generative AI."
         },
         {
          "title": "Video 4.2 | Five Parts of a Good Prompt",
          "path": "responsible-ai-for-public-professionals/part-1-using-genai-in-government/04-effective-use-part-2-generative-ai-best-practices/02-five-parts-of-a-good-prompt.md",
-         "seconds": 143
+         "seconds": 143,
+         "summary": "This video introduces a prompting framework with five components: Instruction, Role, Context, Format, and Example."
         },
         {
          "title": "Video 4.3 | Improving Your Prompts",
          "path": "responsible-ai-for-public-professionals/part-1-using-genai-in-government/04-effective-use-part-2-generative-ai-best-practices/03-improving-your-prompts.md",
-         "seconds": 223
+         "seconds": 223,
+         "summary": "Five techniques to enhance GenAI interactions are explored: going step by step, dialogue with the AI, splitting up large tasks, context limit awareness, and directly asking what information the GenAI assistant needs."
         },
         {
          "title": "Course Conclusion",
          "path": "responsible-ai-for-public-professionals/part-1-using-genai-in-government/04-effective-use-part-2-generative-ai-best-practices/04-course-conclusion.md",
-         "seconds": 99
+         "seconds": 99,
+         "summary": "The course conclusion summarizes the key learning points, including understanding GenAI, and mastering prompt engineering."
         }
        ]
       }
@@ -782,63 +913,75 @@
       {
        "title": "Module 1: Overcoming risks: Your individual use.",
        "path": "responsible-ai-for-public-professionals/part-2-understanding-risks-and-building-resilience/01-overcoming-risks-your-individual-use/README.md",
+       "summary": "This module addresses the responsible use of GenAI by discussing potential risks and mitigation strategies.",
        "videos": [
         {
          "title": "Course Overview",
          "path": "responsible-ai-for-public-professionals/part-2-understanding-risks-and-building-resilience/01-overcoming-risks-your-individual-use/01-course-overview.md",
-         "seconds": 74
+         "seconds": 74,
+         "summary": "This lesson introduces the module and turns the focus from how to use GenAI toward the risks of misusing it."
         },
         {
          "title": "Video 1.1 | Data Privacy",
          "path": "responsible-ai-for-public-professionals/part-2-understanding-risks-and-building-resilience/01-overcoming-risks-your-individual-use/02-data-privacy.md",
-         "seconds": 148
+         "seconds": 148,
+         "summary": "The module addresses the responsible use of GenAI by discussing potential risks and mitigation strategies."
         },
         {
          "title": "Video 1.2 | Hallucinations and Accuracy",
          "path": "responsible-ai-for-public-professionals/part-2-understanding-risks-and-building-resilience/01-overcoming-risks-your-individual-use/03-hallucinations-and-accuracy.md",
-         "seconds": 189
+         "seconds": 189,
+         "summary": "Hallucinations, or inaccurate outputs, are explored in depth."
         },
         {
          "title": "Video 1.3 | Bias",
          "path": "responsible-ai-for-public-professionals/part-2-understanding-risks-and-building-resilience/01-overcoming-risks-your-individual-use/04-bias.md",
-         "seconds": 216
+         "seconds": 216,
+         "summary": "Bias in GenAI is discussed, stemming from biased training data."
         },
         {
          "title": "Video 1.4 | Mitigating Risks Responsibly",
          "path": "responsible-ai-for-public-professionals/part-2-understanding-risks-and-building-resilience/01-overcoming-risks-your-individual-use/05-mitigating-risks-responsibly.md",
-         "seconds": 252
+         "seconds": 252,
+         "summary": "Five crucial behaviors for responsible GenAI use are presented: continuous learning, evaluation, maintaining human control, transparency, and prioritizing low-risk applications."
         }
        ]
       },
       {
        "title": "Module 2: Societal Challenges",
        "path": "responsible-ai-for-public-professionals/part-2-understanding-risks-and-building-resilience/02-societal-challenges/README.md",
+       "summary": "In this module, participants will explore the broader societal risks and uncertainties surrounding GenAI.",
        "videos": [
         {
          "title": "Video 2.1 | Copyright",
          "path": "responsible-ai-for-public-professionals/part-2-understanding-risks-and-building-resilience/02-societal-challenges/01-copyright.md",
-         "seconds": 157
+         "seconds": 157,
+         "summary": "Broader societal risks and uncertainties surrounding GenAI are introduced."
         },
         {
          "title": "Video 2.2 | Deep Fakes, Astroturfing & Private Ownership",
          "path": "responsible-ai-for-public-professionals/part-2-understanding-risks-and-building-resilience/02-societal-challenges/02-deep-fakes-astroturfing-and-private-ownership.md",
-         "seconds": 317
+         "seconds": 317,
+         "summary": "Deep fakes, astroturfing, and private ownership of GenAI models are discussed."
         },
         {
          "title": "Video 2.3 | Public Trust and the Future of AI",
          "path": "responsible-ai-for-public-professionals/part-2-understanding-risks-and-building-resilience/02-societal-challenges/03-public-trust-and-the-future-of-ai.md",
-         "seconds": 312
+         "seconds": 312,
+         "summary": "Public trust, responsible AI principles, and the future of the technology are discussed."
         }
        ]
       },
       {
        "title": "Course Conclusion",
        "path": "responsible-ai-for-public-professionals/part-2-understanding-risks-and-building-resilience/03-course-conclusion/README.md",
+       "summary": "The final module summarizes the key learning points of the course, mitigating AI risks and navigating societal challenges.",
        "videos": [
         {
          "title": "Course Conclusion",
          "path": "responsible-ai-for-public-professionals/part-2-understanding-risks-and-building-resilience/03-course-conclusion/01-course-conclusion.md",
-         "seconds": 154
+         "seconds": 154,
+         "summary": null
         }
        ]
       }
@@ -852,6 +995,7 @@
    "url": "https://innovate-us.org/course/responsible-ai-for-public-sector-legal-professionals",
    "copy": "https://innovate-us.org/course/responsible-ai-for-public-sector-legal-professionals.md",
    "path": "responsible-ai-for-public-sector-legal-professionals/README.md",
+   "summary": "This two-part course is designed for public sector legal professionals at all levels who are interested in learning more about safe and responsible individual use of GenAI tools.",
    "modules": 12,
    "videos": 35,
    "transcribed": 35,
@@ -865,136 +1009,162 @@
       {
        "title": "Module 1: Introduction",
        "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/01-introduction/README.md",
+       "summary": "Overview of the course, including its learning objectives and relevance for legal professionals in the public sector.",
        "videos": [
         {
          "title": "Video 1.1: Introduction",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/01-introduction/01-introduction.md",
-         "seconds": 258
+         "seconds": 258,
+         "summary": "This video introduces how AI can help public sector legal professionals address challenges with limited resources."
         }
        ]
       },
       {
        "title": "Module 2: Explaining GenAI and machine learning",
        "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/02-explaining-genai-and-machine-learning/README.md",
+       "summary": "Describes the basics and capabilities of GenAI and machine learning and how these technologies differ.",
        "videos": [
         {
          "title": "Video 2.1: Introducing AI for Public Sector Legal Practice",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/02-explaining-genai-and-machine-learning/01-introducing-ai-for-public-sector-legal-practice.md",
-         "seconds": 243
+         "seconds": 243,
+         "summary": "This video explains why AI matters for public sector legal professionals and how it can address challenges faced by legal offices."
         },
         {
          "title": "Video 2.2: Understanding AI and machine learning",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/02-explaining-genai-and-machine-learning/02-understanding-ai-and-machine-learning.md",
-         "seconds": 257
+         "seconds": 257,
+         "summary": "This video provides a simple explanation of artificial intelligence and machine learning."
         },
         {
          "title": "Video 2.3: Understanding Generative AI",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/02-explaining-genai-and-machine-learning/03-understanding-generative-ai.md",
-         "seconds": 277
+         "seconds": 277,
+         "summary": "This video explores what generative AI can do and how these tools work."
         },
         {
          "title": "Video 2.4: Practical applications of GenAI",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/02-explaining-genai-and-machine-learning/04-practical-applications-of-genai.md",
-         "seconds": 365
+         "seconds": 365,
+         "summary": "This video demonstrates practical ways generative AI can enhance legal work through creating content and analyzing information."
         },
         {
          "title": "Video 2.5: Transforming public legal services with GenAI",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/02-explaining-genai-and-machine-learning/05-transforming-public-legal-services-with-genai.md",
-         "seconds": 315
+         "seconds": 315,
+         "summary": "This video examines how generative AI can create public legal services that are more conversational, accessible, responsive, and evidence-based."
         }
        ]
       },
       {
        "title": "Module 3: Overcoming risks: Your individual use",
        "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/03-overcoming-risks-your-individual-use/README.md",
+       "summary": "Reviews ethical risks, including hallucination, mistakes, and privacy concerns, that are relevant to using GenAI in the context of public sector legal practice.",
        "videos": [
         {
          "title": "Video 3.1: Using GenAI Responsibly - Introduction to Risks",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/03-overcoming-risks-your-individual-use/01-using-genai-responsibly-introduction-to-risks.md",
-         "seconds": 136
+         "seconds": 136,
+         "summary": "This video introduces the risks associated with using generative AI tools in legal work."
         },
         {
          "title": "Video 3.2: Understanding Data Privacy Risks",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/03-overcoming-risks-your-individual-use/02-understanding-data-privacy-risks.md",
-         "seconds": 287
+         "seconds": 287,
+         "summary": "This video focuses on privacy concerns when using AI tools, especially with sensitive legal information."
         },
         {
          "title": "Video 3.3: Preventing Hallucinations in GenAI",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/03-overcoming-risks-your-individual-use/03-preventing-hallucinations-in-genai.md",
-         "seconds": 384
+         "seconds": 384,
+         "summary": "This video explains AI \"hallucinations\" - when systems confidently produce incorrect information."
         },
         {
          "title": "Video 3.4: Addressing Bias in GenAI",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/03-overcoming-risks-your-individual-use/04-addressing-bias-in-genai.md",
-         "seconds": 419
+         "seconds": 419,
+         "summary": "This video examines bias in AI systems, how bias enters AI systems through training data and processing methods, and provides practical approaches for recognizing and mitigating bias in AI-generated content."
         },
         {
          "title": "Video 3.5: Five Key Behaviors for Responsible AI Use",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/03-overcoming-risks-your-individual-use/05-five-key-behaviors-for-responsible-ai-use.md",
-         "seconds": 291
+         "seconds": 291,
+         "summary": "This video outlines five essential principles for using AI responsibly: prioritizing low-risk uses, keeping AI as a support tool, critically evaluating outputs, maintaining transparency about AI use, and continuing to learn best practices from others."
         }
        ]
       },
       {
        "title": "Module 4: Effective use part 1: How GenAI can help your day-to-day work",
        "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/04-effective-use-part-1-how-genai-can-help-your-day-to-day-work/README.md",
+       "summary": "Introduces typical use cases compatible with GenAI in public sector legal applications.",
        "videos": [
         {
          "title": "Video 4.1: Introduction to Using GenAI in Your Work",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/04-effective-use-part-1-how-genai-can-help-your-day-to-day-work/01-introduction-to-using-genai-in-your-work.md",
-         "seconds": 386
+         "seconds": 386,
+         "summary": "This video introduces how generative AI can streamline daily tasks for legal professionals."
         },
         {
          "title": "Video 4.2: Content Analysis with GenAI",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/04-effective-use-part-1-how-genai-can-help-your-day-to-day-work/02-content-analysis-with-genai.md",
-         "seconds": 350
+         "seconds": 350,
+         "summary": "This video demonstrates how AI can help analyze existing content through summarization, categorizing information, and enhancing research."
         },
         {
          "title": "Video 4.3: More GenAI Applications for Legal Professionals",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/04-effective-use-part-1-how-genai-can-help-your-day-to-day-work/03-more-genai-applications-for-legal-professionals.md",
-         "seconds": 309
+         "seconds": 309,
+         "summary": "This video explores additional AI applications including roleplaying to prepare for legal arguments, coaching and tutoring on complex topics, analyzing data to identify patterns, and translating legal information to make it more accessible."
         },
         {
          "title": "Video 4.4: Four Tips for Effective GenAI Use",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/04-effective-use-part-1-how-genai-can-help-your-day-to-day-work/04-four-tips-for-effective-genai-use.md",
-         "seconds": 224
+         "seconds": 224,
+         "summary": "This video provides practical advice for implementing AI tools effectively: starting with internal tasks, breaking down complex jobs into smaller tasks, setting realistic expectations about AI capabilities, and adopting an experimental approach to learn what…"
         }
        ]
       },
       {
        "title": "Module 5: Effective use part 2: Generative AI best practices",
        "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/05-effective-use-part-2-generative-ai-best-practices/README.md",
+       "summary": "Offers best practices for using GenAI with skills like prompt engineering, complemented by interactive exercises to test and confirm any acquired knowledge.",
        "videos": [
         {
          "title": "Video 5.1: Introduction to Prompt Engineering for Legal Professionals",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/05-effective-use-part-2-generative-ai-best-practices/01-introduction-to-prompt-engineering-for-legal-professionals.md",
-         "seconds": 134
+         "seconds": 134,
+         "summary": "This video explains the critical skill of writing effective prompts to guide AI tools."
         },
         {
          "title": "Video 5.2: The Five Components of Effective Prompts",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/05-effective-use-part-2-generative-ai-best-practices/02-the-five-components-of-effective-prompts.md",
-         "seconds": 414
+         "seconds": 414,
+         "summary": "This video breaks down the essential elements of strong prompts: Instruction, Role, Context, Format, and Example."
         },
         {
          "title": "Video 5.3: Advanced Techniques for Better Results",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/05-effective-use-part-2-generative-ai-best-practices/03-advanced-techniques-for-better-results.md",
-         "seconds": 284
+         "seconds": 284,
+         "summary": "This video explores six advanced strategies to enhance AI interactions, including sequential processing, letting AI help craft better prompts, engaging in dialogue, breaking complex tasks into stages, and understanding context window limitations."
         },
         {
          "title": "Video 5.4: Ensuring Accuracy with Retrieval Augmented Generation (RAG)",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/05-effective-use-part-2-generative-ai-best-practices/04-ensuring-accuracy-with-retrieval-augmented-generation-rag.md",
-         "seconds": 546
+         "seconds": 546,
+         "summary": "This video tackles the challenge of ensuring accuracy in AI outputs by demonstrating Retrieval Augmented Generation (RAG)."
         }
        ]
       },
       {
        "title": "Module 6: Conclusion",
        "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/06-conclusion/README.md",
+       "summary": "The final module summarizes learnings from across the course about the safe and responsible individual use of GenAI tools and their value for public sector legal professionals.",
        "videos": [
         {
          "title": "Video 6.1: Wrapping Up Part 1",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-1-using-generative-ai-everyday-tools-and-best-practices/06-conclusion/01-wrapping-up-part-1.md",
-         "seconds": 291
+         "seconds": 291,
+         "summary": "This video summarizes the key concepts covered in the first part of the course on Responsible AI for Public Sector Legal Professionals."
         }
        ]
       }
@@ -1008,111 +1178,132 @@
       {
        "title": "Module 1: Introduction",
        "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/01-introduction/README.md",
+       "summary": "Overview of the course, including its learning objectives and relevance for legal professionals in the public sector.",
        "videos": [
         {
          "title": "Video 1.1: Introduction to Responsible AI for Public Sector Legal Professionals Part 2",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/01-introduction/01-introduction-to-responsible-ai-for-public-sector-legal.md",
-         "seconds": 259
+         "seconds": 259,
+         "summary": "This video introduces the second part of the curriculum, which broadens the focus from individual AI use to organizational, policy, and societal dimensions."
         }
        ]
       },
       {
        "title": "Module 2: Overcoming risks: Data governance",
        "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/02-overcoming-risks-data-governance/README.md",
+       "summary": "Discusses best practices for data segregation and the use of “walled gardens.”",
        "videos": [
         {
          "title": "Video 2.1: Introduction to AI Data Governance",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/02-overcoming-risks-data-governance/01-introduction-to-ai-data-governance.md",
-         "seconds": 101
+         "seconds": 101,
+         "summary": "This video introduces the concept of data governance for AI systems in public sector legal offices."
         },
         {
          "title": "Video 2.2: Building Effective Data Governance for AI",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/02-overcoming-risks-data-governance/02-building-effective-data-governance-for-ai.md",
-         "seconds": 385
+         "seconds": 385,
+         "summary": "This video explains the unique challenges of protecting sensitive information in AI systems."
         },
         {
          "title": "Video 2.3: Protecting Sensitive Information in AI Systems",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/02-overcoming-risks-data-governance/03-protecting-sensitive-information-in-ai-systems.md",
-         "seconds": 491
+         "seconds": 491,
+         "summary": "This video focuses on distinguishing sensitive from non-sensitive information and establishing appropriate safeguards."
         },
         {
          "title": "Video 2.4: Evaluating and Selecting AI Vendors",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/02-overcoming-risks-data-governance/04-evaluating-and-selecting-ai-vendors.md",
-         "seconds": 448
+         "seconds": 448,
+         "summary": "This video provides guidance on ensuring AI vendors meet data security and privacy needs."
         }
        ]
       },
       {
        "title": "Module 3: Designing your own projects: From concept to creation",
        "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/03-designing-your-own-projects-from-concept-to-creation/README.md",
+       "summary": "Guides learners through the process of identifying problems within their own work that AI tools can help to solve.",
        "videos": [
         {
          "title": "Video 3.1: Creating a Custom GPT",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/03-designing-your-own-projects-from-concept-to-creation/01-creating-a-custom-gpt.md",
-         "seconds": 418
+         "seconds": 418,
+         "summary": "This video demonstrates how to build a specialized AI assistant for legal work."
         },
         {
          "title": "Video 3.2: Brief Bank Case Study",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/03-designing-your-own-projects-from-concept-to-creation/02-brief-bank-case-study.md",
-         "seconds": 266
+         "seconds": 266,
+         "summary": "This video examines how the New Jersey Office of the Public Defender partnered with Princeton University to develop an AI-powered brief bank."
         },
         {
          "title": "Video 3.3: Complaint Processing Case Study",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/03-designing-your-own-projects-from-concept-to-creation/03-complaint-processing-case-study.md",
-         "seconds": 134
+         "seconds": 134,
+         "summary": "This video explores how the New Jersey Office of the Attorney General's Division on Civil Rights is using AI to handle increased caseloads."
         },
         {
          "title": "Video 3.4: Building Your Own",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/03-designing-your-own-projects-from-concept-to-creation/04-building-your-own.md",
-         "seconds": 224
+         "seconds": 224,
+         "summary": "This video extracts key takeaways from the case studies to guide viewers in developing their own AI projects."
         }
        ]
       },
       {
        "title": "Module 4: Societal challenges",
        "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/04-societal-challenges/README.md",
+       "summary": "Explores the ethical implications of employing GenAI at a societal level and dissects potential challenges like copyright infringement, deepfakes, astroturfing, issues related to private platforms, and the challenge of developing effective and proactive AI…",
        "videos": [
         {
          "title": "Video 4.1: Introduction to Societal and Ethical Issues",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/04-societal-challenges/01-introduction-to-societal-and-ethical-issues.md",
-         "seconds": 134
+         "seconds": 134,
+         "summary": "This video introduces the broader societal and ethical issues arising from generative AI."
         },
         {
          "title": "Video 4.2: Copyright",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/04-societal-challenges/02-copyright.md",
-         "seconds": 223
+         "seconds": 223,
+         "summary": "This video examines copyright issues related to AI, including whether AI-generated outputs qualify for copyright protection and whether AI companies can use copyrighted materials for training."
         },
         {
          "title": "Video 4.3: Deepfakes and Astroturfing",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/04-societal-challenges/03-deepfakes-and-astroturfing.md",
-         "seconds": 328
+         "seconds": 328,
+         "summary": "This video explores the challenges of AI-generated synthetic media (deepfakes) and mass-produced comments (astroturfing)."
         },
         {
          "title": "Video 4.4: Private Ownership of AI tools",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/04-societal-challenges/04-private-ownership-of-ai-tools.md",
-         "seconds": 203
+         "seconds": 203,
+         "summary": "This video addresses concerns about AI development being concentrated among a few technology companies."
         }
        ]
       },
       {
        "title": "Module 5: Writing your own AI governance and use policy (optional)",
        "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/05-writing-your-own-ai-governance-and-use-policy-optional/README.md",
+       "summary": "Guides legal professionals on how to develop and implement an AI acceptable use policy for their office in line with best practices for data governance when using AI tools.",
        "videos": [
         {
          "title": "Module 5: Writing your own AI governance and use policy (optional)",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/05-writing-your-own-ai-governance-and-use-policy-optional/01-writing-your-own-ai-governance-and-use-policy-optional.md",
-         "seconds": 858
+         "seconds": 858,
+         "summary": null
         }
        ]
       },
       {
        "title": "Conclusion",
        "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/06-conclusion/README.md",
+       "summary": "The final module summarizes learnings from across the course about the safe and responsible design of AI policies and projects and their social impact.",
        "videos": [
         {
          "title": "Conclusion: Wrapping up",
          "path": "responsible-ai-for-public-sector-legal-professionals/part-2-designing-ai-policy-projects-and-societal-impact/06-conclusion/01-conclusion-wrapping-up.md",
-         "seconds": 277
+         "seconds": 277,
+         "summary": "This video summarizes the key concepts from the course on designing AI systems, developing sound data governance, creating innovative projects, and addressing societal impacts."
         }
        ]
       }
@@ -1126,6 +1317,7 @@
    "url": "https://innovate-us.org/course/innovation-skills-accelerator",
    "copy": "https://innovate-us.org/course/innovation-skills-accelerator.md",
    "path": "innovation-skills-accelerator/README.md",
+   "summary": "Based on research with thousands of public servants across three continents, our problem-solving curriculum gives you the digital, data and innovation skills to deliver more effective, equitable and engaged policies and services.",
    "modules": 15,
    "videos": 37,
    "transcribed": 24,
@@ -1139,275 +1331,327 @@
       {
        "title": "1. Innovation Mindset",
        "path": "innovation-skills-accelerator/01-innovation-mindset/README.md",
+       "summary": "Introduces the concept of public problem solving - a set of strategies to understand problems and to take solutions from idea to implementation.",
        "videos": [
         {
          "title": "Innovation Pathways",
          "path": "innovation-skills-accelerator/01-innovation-mindset/01-innovation-pathways.md",
-         "seconds": 491
+         "seconds": 491,
+         "summary": null
         },
         {
          "title": "Overview of public problem solving skills",
          "path": "innovation-skills-accelerator/01-innovation-mindset/02-overview-of-public-problem-solving-skills.md",
-         "seconds": 231
+         "seconds": 231,
+         "summary": null
         }
        ]
       },
       {
        "title": "2. Introduction to Problem Definition",
        "path": "innovation-skills-accelerator/02-introduction-to-problem-definition/README.md",
+       "summary": "Introduces the concept of problem definition, why it matters, and will teach viewers how to effectively define a problem, including developing a hypothesis, defining root causes, and reframing the problem.",
        "videos": [
         {
          "title": "Video 2.1: Why Problem Definition Matters",
          "path": "innovation-skills-accelerator/02-introduction-to-problem-definition/01-why-problem-definition-matters.md",
-         "seconds": 486
+         "seconds": 486,
+         "summary": null
         },
         {
          "title": "Video 2.2: How to engage in effective problem solving",
          "path": "innovation-skills-accelerator/02-introduction-to-problem-definition/02-how-to-engage-in-effective-problem-solving.md",
-         "seconds": 557
+         "seconds": 557,
+         "summary": null
         },
         {
          "title": "Video 2.3: What is Problem Definition",
          "path": "innovation-skills-accelerator/02-introduction-to-problem-definition/03-what-is-problem-definition.md",
-         "seconds": 472
+         "seconds": 472,
+         "summary": null
         }
        ]
       },
       {
        "title": "3. Human Centered Design",
        "path": "innovation-skills-accelerator/03-human-centered-design/README.md",
+       "summary": "Introduces the benefits and limitations of human centered design, a set of methods that enables public servants to gather valuable input from citizens to better understand problems.",
        "videos": [
         {
          "title": "Video 3.1: Why is Human Centered Design Important?",
          "path": "innovation-skills-accelerator/03-human-centered-design/01-why-is-human-centered-design-important.md",
-         "seconds": 474
+         "seconds": 474,
+         "summary": null
         },
         {
          "title": "Video 3.2: How to use Human Centered Design to Define a Problem",
          "path": "innovation-skills-accelerator/03-human-centered-design/02-how-to-use-human-centered-design-to-define-a-problem.md",
-         "seconds": 534
+         "seconds": 534,
+         "summary": null
         },
         {
          "title": "Video 3.3: Risks and Limitations of Human Centered Design",
          "path": "innovation-skills-accelerator/03-human-centered-design/03-risks-and-limitations-of-human-centered-design.md",
-         "seconds": 672
+         "seconds": 672,
+         "summary": null
         }
        ]
       },
       {
        "title": "4. Data Analytical Thinking",
        "path": "innovation-skills-accelerator/04-data-analytical-thinking/README.md",
+       "summary": "Introduces how data can be used to help solve public problems, defines a process for applying data analytical thinking, and identifies key risks and mitigations when using data to solve public problems.",
        "videos": [
         {
          "title": "Video 4.1: Using data to define public problems",
          "path": "innovation-skills-accelerator/04-data-analytical-thinking/01-using-data-to-define-public-problems.md",
-         "seconds": 517
+         "seconds": 517,
+         "summary": null
         },
         {
          "title": "Video 4.2: Using Open Data",
          "path": "innovation-skills-accelerator/04-data-analytical-thinking/02-using-open-data.md",
-         "seconds": 402
+         "seconds": 402,
+         "summary": null
         },
         {
          "title": "Video 4.3: Other Types of Data",
          "path": "innovation-skills-accelerator/04-data-analytical-thinking/03-other-types-of-data.md",
-         "seconds": 394
+         "seconds": 394,
+         "summary": null
         },
         {
          "title": "Video 4.4: Risks while using data",
          "path": "innovation-skills-accelerator/04-data-analytical-thinking/04-risks-while-using-data.md",
-         "seconds": 349
+         "seconds": 349,
+         "summary": null
         }
        ]
       },
       {
        "title": "5. Expanding Your Solutions Toolkit",
        "path": "innovation-skills-accelerator/05-expanding-your-solutions-toolkit/README.md",
+       "summary": "Provides an overview of the tools and methods available to government to address public problems",
        "videos": [
         {
          "title": "Video 5.1 Traditional Tools for Public Problem Solving",
          "path": "innovation-skills-accelerator/05-expanding-your-solutions-toolkit/01-traditional-tools-for-public-problem-solving.md",
-         "seconds": 245
+         "seconds": 245,
+         "summary": null
         },
         {
          "title": "Video 5.2 Expanding Your Solutions Toolkit",
          "path": "innovation-skills-accelerator/05-expanding-your-solutions-toolkit/02-expanding-your-solutions-toolkit.md",
-         "seconds": 704
+         "seconds": 704,
+         "summary": null
         }
        ]
       },
       {
        "title": "6. Collective Intelligence",
        "path": "innovation-skills-accelerator/06-collective-intelligence/README.md",
+       "summary": "Introduces how co-creation, collaboration, and crowdsourcing can be used to define problems and identify solutions and available tools to put collective intelligence into practice.",
        "videos": [
         {
          "title": "Video 6.1: Introduction to Collective Intelligence",
          "path": "innovation-skills-accelerator/06-collective-intelligence/01-introduction-to-collective-intelligence.md",
-         "seconds": 522
+         "seconds": 522,
+         "summary": null
         },
         {
          "title": "Video 6.2: Collective Intelligence in Practice",
          "path": "innovation-skills-accelerator/06-collective-intelligence/02-collective-intelligence-in-practice.md",
-         "seconds": 427
+         "seconds": 427,
+         "summary": null
         }
        ]
       },
       {
        "title": "7. Equitable Engagement",
        "path": "innovation-skills-accelerator/07-equitable-engagement/README.md",
+       "summary": "Introduces a practical guide for how to engage communities in identifying solutions, with an emphasis on how to reach underrepresented voices and communities.",
        "videos": [
         {
          "title": "Video 7.1: A Checklist for Equitable Engagement Part 1",
          "path": "innovation-skills-accelerator/07-equitable-engagement/01-a-checklist-for-equitable-engagement-part-1.md",
-         "seconds": 708
+         "seconds": 708,
+         "summary": null
         },
         {
          "title": "Video 7.2: A Checklist for Equitable Engagement Part 2",
          "path": "innovation-skills-accelerator/07-equitable-engagement/02-a-checklist-for-equitable-engagement-part-2.md",
-         "seconds": 365
+         "seconds": 365,
+         "summary": null
         }
        ]
       },
       {
        "title": "8. Fast Field Scanning",
        "path": "innovation-skills-accelerator/08-fast-field-scanning/README.md",
+       "summary": "Introduces a set of research strategies that enable public servants to identify and evaluate solutions in place in other jurisdictions and adapt them to our context and community.",
        "videos": [
         {
          "title": "Video 8.1: Introduction to Fast Field Scanning",
          "path": "innovation-skills-accelerator/08-fast-field-scanning/01-introduction-to-fast-field-scanning.md",
-         "seconds": 662
+         "seconds": 662,
+         "summary": null
         },
         {
          "title": "Video 8.2: Fast Field Scanning Part 2",
          "path": "innovation-skills-accelerator/08-fast-field-scanning/02-fast-field-scanning-part-2.md",
-         "seconds": 494
+         "seconds": 494,
+         "summary": null
         }
        ]
       },
       {
        "title": "9. Behavioral Insights",
        "path": "innovation-skills-accelerator/09-behavioral-insights/README.md",
+       "summary": "Introduces how public servants can use insights from behavioral sciences to improve the delivery of policies and public services.",
        "videos": [
         {
          "title": "Video 9.1: Introduction to Behavioral Insights",
          "path": "innovation-skills-accelerator/09-behavioral-insights/01-introduction-to-behavioral-insights.md",
-         "seconds": 227
+         "seconds": 227,
+         "summary": null
         },
         {
          "title": "Video 9.2: Designing Your Own Behavioral Insights Program",
          "path": "innovation-skills-accelerator/09-behavioral-insights/02-designing-your-own-behavioral-insights-program.md",
-         "seconds": 713
+         "seconds": 713,
+         "summary": null
         }
        ]
       },
       {
        "title": "10. New Technologies and the Public Sector",
        "path": "innovation-skills-accelerator/10-new-technologies-and-the-public-sector/README.md",
+       "summary": "Introduces several new technologies that are enabling new ways of working in government - namely, big data, artificial intelligence and machine learning, blockchain, predictive analytics, chatbots and voice assistants.",
        "videos": [
         {
          "title": "Video 10.1: Big Data and Artificial Intelligence",
          "path": "innovation-skills-accelerator/10-new-technologies-and-the-public-sector/01-big-data-and-artificial-intelligence.md",
-         "seconds": 507
+         "seconds": 507,
+         "summary": null
         },
         {
          "title": "Video 10.2: Artificial Intelligence, Chatbots and Blockchain",
          "path": "innovation-skills-accelerator/10-new-technologies-and-the-public-sector/02-artificial-intelligence-chatbots-and-blockchain.md",
-         "seconds": 465
+         "seconds": 465,
+         "summary": null
         }
        ]
       },
       {
        "title": "11. Powerful Partnerships",
        "path": "innovation-skills-accelerator/11-powerful-partnerships/README.md",
+       "summary": "Introduces the benefits of partnerships in implementing projects, goes over the how-to's of partnership and collaboration with accompanying practical worksheets and guidance, and lays out the challenges of partnerships and how to mitigate them.",
        "videos": [
         {
          "title": "Video 11.1 Reasons to Partner",
          "path": null,
-         "seconds": null
+         "seconds": null,
+         "summary": null
         },
         {
          "title": "Video 11.2 Creating Effective Partnerships",
          "path": null,
-         "seconds": null
+         "seconds": null,
+         "summary": null
         }
        ]
       },
       {
        "title": "12. Theory of Change",
        "path": "innovation-skills-accelerator/12-theory-of-change/README.md",
+       "summary": "Introduces the concept of a theory of change (also known as a logic model), teaches how to create a logic model, with accompanying practical worksheets and guidance, and lays out steps to implement a solution in practice, including how to break down the…",
        "videos": [
         {
          "title": "Video 12.1: Designing an implementation plan",
          "path": null,
-         "seconds": null
+         "seconds": null,
+         "summary": null
         },
         {
          "title": "Video 12.2 Theory of Change and Logic Models",
          "path": null,
-         "seconds": null
+         "seconds": null,
+         "summary": null
         }
        ]
       },
       {
        "title": "13. Writing the Killer Memo",
        "path": "innovation-skills-accelerator/13-writing-the-killer-memo/README.md",
+       "summary": "Introduces strategies for persuasive memo writing in order to pitch your projects persuasively and teaches how to write an effective and persuasive letter",
        "videos": [
         {
          "title": "Video 13.1: Why Memo Writing is So Important",
          "path": null,
-         "seconds": null
+         "seconds": null,
+         "summary": null
         },
         {
          "title": "Video 13.2: Going Through the Sections of Your Memo",
          "path": null,
-         "seconds": null
+         "seconds": null,
+         "summary": null
         }
        ]
       },
       {
        "title": "14. Designing Pilots",
        "path": "innovation-skills-accelerator/14-designing-pilots/README.md",
+       "summary": "Introduces how and why to design experiments and pilots and also how to use more participatory and democratic techniques to measure the results and know how to scale the learnings.",
        "videos": [
         {
          "title": "Video 14.1: Introduction to Pilots",
          "path": null,
-         "seconds": null
+         "seconds": null,
+         "summary": null
         },
         {
          "title": "Video 14.2 Why Pilots?",
          "path": null,
-         "seconds": null
+         "seconds": null,
+         "summary": null
         },
         {
          "title": "Video 14.3: Creating a Pilot",
          "path": null,
-         "seconds": null
+         "seconds": null,
+         "summary": null
         },
         {
          "title": "Video 14.4: Risks",
          "path": null,
-         "seconds": null
+         "seconds": null,
+         "summary": null
         }
        ]
       },
       {
        "title": "15. Designing Experiments",
        "path": "innovation-skills-accelerator/15-designing-experiments/README.md",
+       "summary": "Introduces how and why to design experiments and pilots and also how to use more participatory and democratic techniques to measure the results and know how to scale the learnings.",
        "videos": [
         {
          "title": "Video 15.1: Introduction to Experiments",
          "path": null,
-         "seconds": null
+         "seconds": null,
+         "summary": null
         },
         {
          "title": "Video 15.2: Agile Approaches to Evaluation",
          "path": null,
-         "seconds": null
+         "seconds": null,
+         "summary": null
         },
         {
          "title": "Video 15.3: Measuring What Works",
          "path": null,
-         "seconds": null
+         "seconds": null,
+         "summary": null
         }
        ]
       }
@@ -1421,6 +1665,7 @@
    "url": "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai",
    "copy": "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai.md",
    "path": "what-works-fast-field-scanning-with-ai/README.md",
+   "summary": "This course is designed to help public professionals accelerate the process of finding and implementing urgently-needed evidence-based solutions to public problems.",
    "modules": 8,
    "videos": 24,
    "transcribed": 24,
@@ -1434,168 +1679,200 @@
       {
        "title": "1. Finding what works",
        "path": "what-works-fast-field-scanning-with-ai/01-finding-what-works/README.md",
+       "summary": "In this introduction, we explain why it is urgent and important to have a set of agile methods for finding and evaluating what works and why it is vital to ensure that what works in one community can also work for yours.",
        "videos": [
         {
          "title": "Video 1.1",
          "path": "what-works-fast-field-scanning-with-ai/01-finding-what-works/01-video-1-1.md",
-         "seconds": 536
+         "seconds": 536,
+         "summary": null
         },
         {
          "title": "Video 1.2",
          "path": "what-works-fast-field-scanning-with-ai/01-finding-what-works/02-video-1-2.md",
-         "seconds": 306
+         "seconds": 306,
+         "summary": null
         }
        ]
       },
       {
        "title": "2. Formulating your question",
        "path": "what-works-fast-field-scanning-with-ai/02-formulating-your-question/README.md",
+       "summary": "Uses root cause analysis and the 5 whys exercise to frame and scope a specific problem that is within your authority to act upon.",
        "videos": [
         {
          "title": "Video 2.1",
          "path": "what-works-fast-field-scanning-with-ai/02-formulating-your-question/01-video-2-1.md",
-         "seconds": 191
+         "seconds": 191,
+         "summary": null
         },
         {
          "title": "Video 2.2",
          "path": "what-works-fast-field-scanning-with-ai/02-formulating-your-question/02-video-2-2.md",
-         "seconds": 463
+         "seconds": 463,
+         "summary": null
         },
         {
          "title": "Video 2.3",
          "path": "what-works-fast-field-scanning-with-ai/02-formulating-your-question/03-video-2-3.md",
-         "seconds": 228
+         "seconds": 228,
+         "summary": null
         },
         {
          "title": "Video 2.4",
          "path": "what-works-fast-field-scanning-with-ai/02-formulating-your-question/04-video-2-4.md",
-         "seconds": 346
+         "seconds": 346,
+         "summary": null
         }
        ]
       },
       {
        "title": "3. Finding solutions from documents and data",
        "path": "what-works-fast-field-scanning-with-ai/03-finding-solutions-from-documents-and-data/README.md",
+       "summary": "In this set of videos, we leverage your problem definition to help you scavenge for solutions from documentary and data sources, including news searches and catalogs of evidence-based interventions.",
        "videos": [
         {
          "title": "Video 3.1",
          "path": "what-works-fast-field-scanning-with-ai/03-finding-solutions-from-documents-and-data/01-video-3-1.md",
-         "seconds": 335
+         "seconds": 335,
+         "summary": null
         },
         {
          "title": "Video 3.2",
          "path": "what-works-fast-field-scanning-with-ai/03-finding-solutions-from-documents-and-data/02-video-3-2.md",
-         "seconds": 234
+         "seconds": 234,
+         "summary": null
         },
         {
          "title": "Video 3.3",
          "path": "what-works-fast-field-scanning-with-ai/03-finding-solutions-from-documents-and-data/03-video-3-3.md",
-         "seconds": 185
+         "seconds": 185,
+         "summary": null
         }
        ]
       },
       {
        "title": "4. Finding solutions from people",
        "path": "what-works-fast-field-scanning-with-ai/04-finding-solutions-from-people/README.md",
+       "summary": "One of the fastest ways to find what works is by talking to knowledgeable people with experience.",
        "videos": [
         {
          "title": "Video 4.1",
          "path": "what-works-fast-field-scanning-with-ai/04-finding-solutions-from-people/01-video-4-1.md",
-         "seconds": 154
+         "seconds": 154,
+         "summary": null
         },
         {
          "title": "Video 4.2",
          "path": "what-works-fast-field-scanning-with-ai/04-finding-solutions-from-people/02-video-4-2.md",
-         "seconds": 397
+         "seconds": 397,
+         "summary": null
         },
         {
          "title": "Video 4.3",
          "path": "what-works-fast-field-scanning-with-ai/04-finding-solutions-from-people/03-video-4-3.md",
-         "seconds": 422
+         "seconds": 422,
+         "summary": null
         },
         {
          "title": "Video 4.4",
          "path": "what-works-fast-field-scanning-with-ai/04-finding-solutions-from-people/04-video-4-4.md",
-         "seconds": 168
+         "seconds": 168,
+         "summary": null
         }
        ]
       },
       {
        "title": "5. Did it work?",
        "path": "what-works-fast-field-scanning-with-ai/05-did-it-work/README.md",
+       "summary": "Finding solutions is half the battle. You next need to know if those interventions actually solved a problem.",
        "videos": [
         {
          "title": "Video 5.1",
          "path": "what-works-fast-field-scanning-with-ai/05-did-it-work/01-video-5-1.md",
-         "seconds": 154
+         "seconds": 154,
+         "summary": null
         },
         {
          "title": "Video 5.2",
          "path": "what-works-fast-field-scanning-with-ai/05-did-it-work/02-video-5-2.md",
-         "seconds": 437
+         "seconds": 437,
+         "summary": null
         },
         {
          "title": "Video 5.3",
          "path": "what-works-fast-field-scanning-with-ai/05-did-it-work/03-video-5-3.md",
-         "seconds": 234
+         "seconds": 234,
+         "summary": null
         },
         {
          "title": "Video 5.4",
          "path": "what-works-fast-field-scanning-with-ai/05-did-it-work/04-video-5-4.md",
-         "seconds": 135
+         "seconds": 135,
+         "summary": null
         }
        ]
       },
       {
        "title": "6. Participatory evaluation of what worked",
        "path": "what-works-fast-field-scanning-with-ai/06-participatory-evaluation-of-what-worked/README.md",
+       "summary": "Getting others involved in the process of evaluating what works can help to ensure an intervention is effective.",
        "videos": [
         {
          "title": "Video 6.1",
          "path": "what-works-fast-field-scanning-with-ai/06-participatory-evaluation-of-what-worked/01-video-6-1.md",
-         "seconds": 511
+         "seconds": 511,
+         "summary": null
         },
         {
          "title": "Video 6.2",
          "path": "what-works-fast-field-scanning-with-ai/06-participatory-evaluation-of-what-worked/02-video-6-2.md",
-         "seconds": 184
+         "seconds": 184,
+         "summary": null
         }
        ]
       },
       {
        "title": "7. Will what worked “there” work “here”",
        "path": "what-works-fast-field-scanning-with-ai/07-will-what-worked-there-work-here/README.md",
+       "summary": "Learn to identify supporting factors that contribute to making a solution successful in your community.",
        "videos": [
         {
          "title": "Video 7.1",
          "path": "what-works-fast-field-scanning-with-ai/07-will-what-worked-there-work-here/01-video-7-1.md",
-         "seconds": 177
+         "seconds": 177,
+         "summary": null
         },
         {
          "title": "Video 7.2",
          "path": "what-works-fast-field-scanning-with-ai/07-will-what-worked-there-work-here/02-video-7-2.md",
-         "seconds": 670
+         "seconds": 670,
+         "summary": null
         }
        ]
       },
       {
        "title": "8. Crafting your plan of attack",
        "path": "what-works-fast-field-scanning-with-ai/08-crafting-your-plan-of-attack/README.md",
+       "summary": "Finally, make a compelling case for your recommended solution and develop your plan for systematically searching for solutions.",
        "videos": [
         {
          "title": "Video 8.1",
          "path": "what-works-fast-field-scanning-with-ai/08-crafting-your-plan-of-attack/01-video-8-1.md",
-         "seconds": 296
+         "seconds": 296,
+         "summary": null
         },
         {
          "title": "Video 8.2",
          "path": "what-works-fast-field-scanning-with-ai/08-crafting-your-plan-of-attack/02-video-8-2.md",
-         "seconds": 495
+         "seconds": 495,
+         "summary": null
         },
         {
          "title": "Video 8.3",
          "path": "what-works-fast-field-scanning-with-ai/08-crafting-your-plan-of-attack/03-video-8-3.md",
-         "seconds": 153
+         "seconds": 153,
+         "summary": null
         }
        ]
       }

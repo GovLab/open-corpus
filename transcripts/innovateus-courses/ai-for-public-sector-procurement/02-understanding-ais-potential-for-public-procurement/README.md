@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [AI For Public Sector Procurement](../README.md) · module 2 of 7
 
+What AI is, how it can support procurement work, and how the profession will change as AI becomes part of government operations.
+
 ## Videos
 
 1. [What Is AI?](01-what-is-ai.md) (1:45)

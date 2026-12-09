@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [The Innovation Skills Accelerator.](../README.md) · module 5 of 15
 
+Provides an overview of the tools and methods available to government to address public problems
+
 ## Videos
 
 1. [Video 5.1 Traditional Tools for Public Problem Solving](01-traditional-tools-for-public-problem-solving.md) (4:05)

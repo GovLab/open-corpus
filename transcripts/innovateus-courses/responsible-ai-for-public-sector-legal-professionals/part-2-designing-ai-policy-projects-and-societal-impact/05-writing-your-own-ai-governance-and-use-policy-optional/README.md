@@ -16,6 +16,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Responsible AI for Public Sector Legal Professionals](../../README.md) · [Part 2: Designing AI Policy, Projects, and Societal Impact](../README.md) · module 5 of 6
 
+Guides legal professionals on how to develop and implement an AI acceptable use policy for their office in line with best practices for data governance when using AI tools.
+
 This optional module guides legal professionals on how to develop and implement an AI acceptable use policy for their office in line with best practices for data governance when using AI tools. This video provides guidance on creating a comprehensive AI governance policy for public sector legal offices. It covers three key aspects: setting the groundwork by identifying goals and priorities, developing core policy components including definitions and permitted uses, and implementing and evaluating the policy through pilots and training.
 
 ## Videos

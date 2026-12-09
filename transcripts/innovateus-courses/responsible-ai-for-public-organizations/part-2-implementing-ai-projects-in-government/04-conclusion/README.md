@@ -18,7 +18,7 @@ Course: [Responsible AI for Public Organizations](../../README.md) · [Part 2: I
 
 ## Videos
 
-1. [Video 4.1: Conclusion](01-conclusion.md) (0:51)
+1. [Video 4.1: Conclusion](01-conclusion.md) (0:51): The conclusion video summarizes the key learning points from the course, including understanding different AI approaches, selecting and prioritizing impactful AI projects, ensuring data quality, developing an AI-ready workforce, and navigating ethical…
 
 * * *
 

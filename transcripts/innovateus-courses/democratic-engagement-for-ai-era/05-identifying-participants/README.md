@@ -15,9 +15,11 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Designing Democratic Engagement with AI](../README.md) · module 5 of 12
 
+How to match participants to your engagement goals by combining different selection approaches.
+
 ## Videos
 
-1. [Video 5: Identifying Participants](01-identifying-participants.md) (5:28)
+1. [Video 5: Identifying Participants](01-identifying-participants.md) (5:28): This video explores the tradeoffs between self-selection and targeted selection, and between representative and non-representative approaches.
 
 * * *
 

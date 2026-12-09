@@ -20,10 +20,10 @@ This module focuses on identifying and prioritizing AI projects that deliver mea
 
 ## Videos
 
-1. [Video 3.1: Three methods to surface AI use cases](01-three-methods-to-surface-ai-use-cases.md) (8:29)
-2. [Video 3.2: Three methods to surface AI use cases (cont.)](02-three-methods-to-surface-ai-use-cases-cont.md) (7:57)
-3. [Video 3.3: Selection criteria](03-selection-criteria.md) (5:41)
-4. [Video 3.4: Pilots](04-pilots.md) (5:12)
+1. [Video 3.1: Three methods to surface AI use cases](01-three-methods-to-surface-ai-use-cases.md) (8:29): This video introduces the importance of identifying and prioritizing AI projects that deliver meaningful results for the organization and the public.
+2. [Video 3.2: Three methods to surface AI use cases (cont.)](02-three-methods-to-surface-ai-use-cases-cont.md) (7:57): This video focuses on surfacing promising AI projects through structured bottom-up experimentation using generative AI.
+3. [Video 3.3: Selection criteria](03-selection-criteria.md) (5:41): This video explores the criteria for evaluating and selecting AI projects, including data control and quality, resource allocation, stakeholder buy-in, ethical considerations, and complexity vs. value.
+4. [Video 3.4: Pilots](04-pilots.md) (5:12): This video emphasizes the importance of starting with small pilots or 'betas' to test the feasibility, viability, and safety of AI projects before wider-scale deployments.
 
 * * *
 

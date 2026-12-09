@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Designing Democratic Engagement with AI](../README.md) · module 1 of 12
 
+Why public engagement is essential for effective governance and how AI can make it easier to do well.
+
 **Welcome!**
 
 This free, self-paced course equips public servants with the skills needed to plan, run, learn from, and institutionalize meaningful engagement with communities.
@@ -27,7 +29,7 @@ Developed in collaboration with The GovLab and the Allen Lab for Democracy Renov
 
 ## Videos
 
-1. [Video 1: Why Engagement Matters Today](01-why-engagement-matters-today.md) (5:23)
+1. [Video 1: Why Engagement Matters Today](01-why-engagement-matters-today.md) (5:23): This video explains how well-designed public engagement improves the legitimacy and effectiveness of decision-making for institutions, leaders, and the public.
 
 * * *
 

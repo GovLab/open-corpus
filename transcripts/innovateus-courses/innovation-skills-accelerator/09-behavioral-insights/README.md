@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [The Innovation Skills Accelerator.](../README.md) · module 9 of 15
 
+Introduces how public servants can use insights from behavioral sciences to improve the delivery of policies and public services.
+
 ## Videos
 
 1. [Video 9.1: Introduction to Behavioral Insights](01-introduction-to-behavioral-insights.md) (3:47)

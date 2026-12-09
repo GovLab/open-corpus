@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · module 3 of 8
 
+In this set of videos, we leverage your problem definition to help you scavenge for solutions from documentary and data sources, including news searches and catalogs of evidence-based interventions. We show you how to get faster and more targeted in plowing through academic research. We teach you how to use commonly available GenAI tools to search for and synthesize voluminous documentary sources, helping you to review them faster to find solutions.
+
 ## Videos
 
 1. [Video 3.1](01-video-3-1.md) (5:35)

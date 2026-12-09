@@ -20,10 +20,10 @@ This module emphasizes the critical role of data quality in AI projects, explain
 
 ## Videos
 
-1. [Video 1.1: Six dimensions of data quality](01-six-dimensions-of-data-quality.md) (6:23)
-2. [Video 1.2: Data Quality in AI](02-data-quality-in-ai.md) (3:23)
-3. [Video 1.3: Four common causes](03-four-common-causes.md) (4:49)
-4. [Video 1.4: Practical next steps](04-practical-next-steps.md) (4:04)
+1. [Video 1.1: Six dimensions of data quality](01-six-dimensions-of-data-quality.md) (6:23): This video introduces the critical role of data quality in AI projects, emphasizing that data is the fuel that powers AI models.
+2. [Video 1.2: Data Quality in AI](02-data-quality-in-ai.md) (3:23): This video explores the impact of data quality issues on AI projects, highlighting how poor data quality can lead to wasted staff hours and wrong conclusions.
+3. [Video 1.3: Four common causes](03-four-common-causes.md) (4:49): This video discusses four common causes of data quality issues in public sector organizations: poor validation due to outdated systems, lack of formal data governance programs, cultural factors, and lack of funding.
+4. [Video 1.4: Practical next steps](04-practical-next-steps.md) (4:04): This video emphasizes the importance of taking practical steps to improve data quality for responsible and ethical AI deployment.
 
 * * *
 

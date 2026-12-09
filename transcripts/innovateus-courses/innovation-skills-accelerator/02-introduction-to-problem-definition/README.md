@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [The Innovation Skills Accelerator.](../README.md) · module 2 of 15
 
+Introduces the concept of problem definition, why it matters, and will teach viewers how to effectively define a problem, including developing a hypothesis, defining root causes, and reframing the problem.
+
 ## Videos
 
 1. [Video 2.1: Why Problem Definition Matters](01-why-problem-definition-matters.md) (8:06)

@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [AI For Public Sector Procurement](../README.md) · module 5 of 7
 
+How to identify and manage the risks of AI adoption through strong governance and consistent human oversight.
+
 ## Videos
 
 1. [Introduction to AI Risk Management](01-introduction-to-ai-risk-management.md) (0:58)

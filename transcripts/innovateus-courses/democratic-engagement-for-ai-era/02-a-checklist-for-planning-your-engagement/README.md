@@ -15,9 +15,11 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Designing Democratic Engagement with AI](../README.md) · module 2 of 12
 
+Introduces a framework for designing effective public engagement from idea to impact.
+
 ## Videos
 
-1. [Video 2: A Checklist for Planning Your Engagement](01-a-checklist-for-planning-your-engagement.md) (3:06)
+1. [Video 2: A Checklist for Planning Your Engagement](01-a-checklist-for-planning-your-engagement.md) (3:06): This video introduces the nine essential design decisions that shape whether an engagement produces meaningful, legitimate results.
 
 * * *
 

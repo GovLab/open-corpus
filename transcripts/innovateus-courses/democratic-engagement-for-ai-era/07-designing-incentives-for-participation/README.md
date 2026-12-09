@@ -15,9 +15,11 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Designing Democratic Engagement with AI](../README.md) · module 7 of 12
 
+How to motivate participation through a combination of intrinsic and extrinsic incentives and reducing barriers to participation.
+
 ## Videos
 
-1. [Video 7: Designing Incentives for Participation](01-designing-incentives-for-participation.md) (5:56)
+1. [Video 7: Designing Incentives for Participation](01-designing-incentives-for-participation.md) (5:56): This video distinguishes between intrinsic motivators — such as civic purpose and visible impact — and extrinsic rewards, and explains why the strongest incentive is showing people how their input will be used.
 
 * * *
 

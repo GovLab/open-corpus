@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [AI For Public Sector Procurement](../README.md) · module 3 of 7
 
+Where AI can help at each stage of the procurement lifecycle — and where human judgment must stay in charge.
+
 ## Videos
 
 1. [The Procurement Lifecycle and Where AI Fits](01-the-procurement-lifecycle-and-where-ai-fits.md) (5:11)

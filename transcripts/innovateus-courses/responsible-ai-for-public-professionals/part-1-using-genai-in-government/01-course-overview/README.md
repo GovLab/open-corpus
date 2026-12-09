@@ -24,7 +24,7 @@ Disclaimer: The commercial tools mentioned in this course are for illustrative p
 
 ## Videos
 
-1. [Video 1.1 | Course Overview](01-course-overview.md) (2:50)
+1. [Video 1.1 | Course Overview](01-course-overview.md) (2:50): The course introduction highlights the potential of Generative AI (GenAI) to revolutionize work in the public sector.
 
 * * *
 

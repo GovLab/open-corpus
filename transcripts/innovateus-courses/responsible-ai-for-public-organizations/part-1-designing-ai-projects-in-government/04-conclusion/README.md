@@ -16,9 +16,11 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Responsible AI for Public Organizations](../../README.md) · [Part 1: Designing AI Projects in Government](../README.md) · module 4 of 4
 
+The conclusion summarizes the key learning points from the course, including understanding different AI approaches and selecting and prioritizing impactful AI projects. It emphasizes the importance of focusing on solving real problems and prioritizing the public good. It also highlights the crucial role of government leaders in shaping the future of AI in the public sector and the importance of continuous learning, collaboration, and adaptation to navigate the evolving AI landscape with confidence.
+
 ## Videos
 
-1. [Video 4.1: Conclusion](01-conclusion.md) (1:26)
+1. [Video 4.1: Conclusion](01-conclusion.md) (1:26): The conclusion video summarizes the key learning points from the course, including understanding different AI approaches, selecting and prioritizing impactful AI projects, ensuring data quality, developing an AI-ready workforce, and navigating ethical…
 
 * * *
 

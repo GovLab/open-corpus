@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [What Works: Fast Field Scanning with AI](../README.md) · module 2 of 8
 
+Uses root cause analysis and the 5 whys exercise to frame and scope a specific problem that is within your authority to act upon. Helps you identify and engage people who are most impacted to fully describe the problem from multiple perspectives. Shows you how to form a purposeful query using resources like search engines, the library, and GenAI to discover new solutions.
+
 ## Videos
 
 1. [Video 2.1](01-video-2-1.md) (3:11)

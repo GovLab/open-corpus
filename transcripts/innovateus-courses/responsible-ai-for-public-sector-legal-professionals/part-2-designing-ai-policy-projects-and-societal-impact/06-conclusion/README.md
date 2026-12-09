@@ -16,9 +16,11 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Responsible AI for Public Sector Legal Professionals](../../README.md) · [Part 2: Designing AI Policy, Projects, and Societal Impact](../README.md) · module 6 of 6
 
+The final module summarizes learnings from across the course about the safe and responsible design of AI policies and projects and their social impact.
+
 ## Videos
 
-1. [Conclusion: Wrapping up](01-conclusion-wrapping-up.md) (4:37)
+1. [Conclusion: Wrapping up](01-conclusion-wrapping-up.md) (4:37): This video summarizes the key concepts from the course on designing AI systems, developing sound data governance, creating innovative projects, and addressing societal impacts.
 
 * * *
 

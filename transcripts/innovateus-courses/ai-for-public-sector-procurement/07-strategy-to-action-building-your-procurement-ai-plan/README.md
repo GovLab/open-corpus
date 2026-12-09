@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [AI For Public Sector Procurement](../README.md) · module 7 of 7
 
+How to turn AI experimentation into an accountable plan, from discovery and alignment through change management and measurement.
+
 ## Videos
 
 1. [Strategy to Action: Building Your Procurement AI Plan](01-strategy-to-action-building-your-procurement-ai-plan.md) (4:23)

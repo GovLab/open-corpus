@@ -15,6 +15,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [Human-Centered Design](../README.md) · module 1 of 5
 
+Develop an understanding of the human-centered design process, including processes and design tools for each step.
+
 ## Videos
 
 1. [Video 1.1: Introduction to the Course](01-introduction-to-the-course.md) (4:01)

@@ -14,6 +14,8 @@ licence: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), as sta
 
 Course: [The Innovation Skills Accelerator.](../README.md) · module 13 of 15
 
+Introduces strategies for persuasive memo writing in order to pitch your projects persuasively and teaches how to write an effective and persuasive letter
+
 ## Videos
 
 1. Video 13.1: Why Memo Writing is So Important. No transcript is available for this video yet.
