@@ -48,8 +48,12 @@ Every entry links to its page and carries a short teaser, usually the one shown 
 
 [transcripts/innovateus-courses/](transcripts/innovateus-courses) holds what 8 InnovateUS courses teach: one folder per course, one folder per module with its reading text, and one file per video with its transcript (195 videos). [transcripts/innovateus-courses/README.md](transcripts/innovateus-courses/README.md) lists every course with its modules and videos; [transcripts/README.md](transcripts/README.md) explains the layout.
 
+## For programs
+
+[index.json](index.json) says what this repository holds as JSON: every list with its number of entries and its dates, and every transcript collection with its folder, its size and its own index ([transcripts/innovateus-workshops/index.json](transcripts/innovateus-workshops/index.json): one entry per workshop transcript; [transcripts/innovateus-courses/index.json](transcripts/innovateus-courses/index.json): every course with its modules and videos).
+
 ## How it stays current
 
-Reboot Democracy and InnovateUS entries update automatically, within the hour, when articles, workshops and courses are published or changed; a workshop's transcript is added within the hour once its recording has one. The GovLab lists are checked every day. The course folders are made from the course site when a course changes, not by the hourly update. This page and the zip are rebuilt with every change.
+Reboot Democracy and InnovateUS entries update automatically, within the hour, when articles, workshops and courses are published or changed; a workshop's transcript is added within the hour once its recording has one. The GovLab lists are checked every day. The course folders are made from the course site when a course changes, not by the hourly update. This page, the index files and the zip are rebuilt with every change.
 
 Licences: see [LICENSE](LICENSE).
