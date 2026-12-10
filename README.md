@@ -4,7 +4,8 @@ What The GovLab, Reboot Democracy (rebootdemocracy.ai) and InnovateUS (innovate-
 
 - a **skill** that answers questions from this work and cites the original pages;
 - the **lists** the skill reads (`govlab-open-corpus/references/`): every article, workshop, course, case study and publication on one line, with its link and a short teaser;
-- the **transcripts** of the recorded InnovateUS workshops (`transcripts/innovateus-workshops/`).
+- the **transcripts** of the recorded InnovateUS workshops (`transcripts/innovateus-workshops/`);
+- the **InnovateUS courses** as text, module by module, with the transcripts of their videos (`transcripts/innovateus-courses/`).
 
 **Download the skill:** [govlab-open-corpus.zip](https://github.com/GovLab/open-corpus/raw/main/govlab-open-corpus.zip)
 
@@ -43,8 +44,12 @@ Every entry links to its page and carries a short teaser, usually the one shown 
 
 [transcripts/innovateus-workshops/](transcripts/innovateus-workshops) holds the transcripts of 319 recorded InnovateUS workshops, one file per workshop: its details and description, then what was said, each paragraph with its speaker and a link to that moment of the recording. [transcripts/README.md](transcripts/README.md) explains the format and how to search them.
 
+## Course transcripts
+
+[transcripts/innovateus-courses/](transcripts/innovateus-courses) holds what 8 InnovateUS courses teach: one folder per course, one folder per module with its reading text, and one file per video with its transcript (195 videos). [transcripts/innovateus-courses/README.md](transcripts/innovateus-courses/README.md) lists every course with its modules and videos; [transcripts/README.md](transcripts/README.md) explains the layout.
+
 ## How it stays current
 
-Reboot Democracy and InnovateUS entries update automatically, within the hour, when articles, workshops and courses are published or changed; a workshop's transcript is added within the hour once its recording has one. The GovLab lists are checked every day. This page and the zip are rebuilt with every change.
+Reboot Democracy and InnovateUS entries update automatically, within the hour, when articles, workshops and courses are published or changed; a workshop's transcript is added within the hour once its recording has one. The GovLab lists are checked every day. The course folders are made from the course site when a course changes, not by the hourly update. This page and the zip are rebuilt with every change.
 
 Licences: see [LICENSE](LICENSE).
