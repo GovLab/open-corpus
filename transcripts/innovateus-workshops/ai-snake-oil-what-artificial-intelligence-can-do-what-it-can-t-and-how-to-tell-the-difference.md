@@ -42,7 +42,7 @@ InnovateUS workshop · 6 November 2024 · 60 minutes
 ## Speakers
 
 - **Arvind Narayanan**, Professor at Princeton University & Director of the Center for Information Technology Policy
-- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Change and the GovLab
+- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Social Change and the GovLab
 
 Recording: https://www.youtube.com/watch?v=ZxlaFCT4kpY
 
