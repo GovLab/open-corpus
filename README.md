@@ -9,6 +9,20 @@ What The GovLab, Reboot Democracy (rebootdemocracy.ai) and InnovateUS (innovate-
 
 **Download the skill:** [govlab-open-corpus.zip](https://github.com/GovLab/open-corpus/raw/main/govlab-open-corpus.zip)
 
+## Ask an assistant, nothing to install
+
+Each link opens an assistant with a question filled in. It reads the corpus brief first, then asks what you would like to explore.
+
+Ask AI about our work:<br>
+[ReBot](https://rebootdemocracy.ai/ask/r) · [Claude](https://rebootdemocracy.ai/ask/c) · [ChatGPT](https://rebootdemocracy.ai/ask/g) · [Perplexity](https://rebootdemocracy.ai/ask/p) · [Gemini](https://rebootdemocracy.ai/ask/m)
+
+For an email signature, select these two lines, copy them and paste them into the signature field of Gmail, Outlook or another mail program; they stay links. [Microsoft Copilot](https://rebootdemocracy.ai/ask/cp) has a link too.
+
+- [The brief](https://rebootdemocracy.ai/corpus.md) is this repository in one short read: what is new, the key works and terms, the transcripts of the workshops and of the courses and a link to every list.
+- [Topic deep dives](https://rebootdemocracy.ai/corpus/topics) and [project pages](https://rebootdemocracy.ai/corpus/projects) go one level deeper: one page per topic and per project, with what was published on it and moments from the workshop recordings.
+- ReBot is the assistant on rebootdemocracy.ai; it searches Reboot Democracy's articles and the InnovateUS workshops and their recordings.
+- A connector (MCP, read-only) searches all of it from inside an assistant: `https://rebootdemocracy.ai/mcp`. [Add it to Claude](https://rebootdemocracy.ai/ask/connect) · [Add it to GitHub Copilot in VS Code](https://rebootdemocracy.ai/ask/vscode)
+
 ## Add the skill to your assistant
 
 - **Claude** (all plans): turn on *Code execution and file creation* (*Create and edit files* in the newer settings) under Settings → Capabilities, then upload the zip under Customize → Skills. [Claude's guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
