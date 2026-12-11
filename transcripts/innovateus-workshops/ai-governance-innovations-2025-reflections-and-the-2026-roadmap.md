@@ -43,7 +43,7 @@ By the end of this session, participants will be able to:
 - **Gail Galusha**, Director of Enterprise AI, Data & Analytics, New York State Office of the Attorney General
 - **Whitney Daniels**, Senior Advisor, Arizona Governor’s Office of Strategic Initiatives
 - **Nikhil Deshpande**, Chief Digital and AI Officer, Georgia Technology Authority
-- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Change and the GovLab
+- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Social Change and the GovLab
 
 Part of the series [Most requested: Leadership Skills](https://innovate-us.org/workshop-series/leadership-skill).
 
