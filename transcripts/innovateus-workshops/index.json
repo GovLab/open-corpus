@@ -2,8 +2,22 @@
  "about": "The transcripts of the recorded InnovateUS workshops, one entry per file of this folder, newest workshop first. `file` is in this folder; `page` is the workshop on innovate-us.org. Title, date and recording come from the workshops list; a workshop that the list leaves out (one held for a single partner) has its file and page only, and its details in the header of the file.",
  "folder": "transcripts/innovateus-workshops/",
  "list": "govlab-open-corpus/references/workshops.md",
- "count": 319,
+ "count": 321,
  "transcripts": [
+  {
+   "file": "evaluating-ai-tools-and-vendors.md",
+   "page": "https://innovate-us.org/evaluating-ai-tools-and-vendors",
+   "title": "Evaluating AI Tools and Vendors",
+   "date": "2026-12-09",
+   "recording": "https://www.youtube.com/watch?v=uH75c6SmN4E"
+  },
+  {
+   "file": "bringing-agents-to-work.md",
+   "page": "https://innovate-us.org/bringing-agents-to-work",
+   "title": "Bringing Agents to Work",
+   "date": "2026-12-07",
+   "recording": "https://www.youtube.com/watch?v=r-wFM7rtcb8"
+  },
   {
    "file": "building-high-performing-product-teams.md",
    "page": "https://innovate-us.org/building-high-performing-product-teams",
