@@ -56,7 +56,8 @@ The bundled `references/` are a copy from the day the skill was installed. The r
 `https://github.com/GovLab/open-corpus` holds the current lists (Reboot Democracy and InnovateUS update
 within the hour) and, in `transcripts/innovateus-workshops/`, the transcript of every recorded InnovateUS
 workshop. `transcripts/innovateus-courses/` holds what the InnovateUS courses teach: every module's text
-and every video's transcript. `index.json` at the root of the repository says what it holds as JSON: every
+and every video's transcript. `documents/govlab/` holds the text of The GovLab's PDF publications, one file
+per PDF (see "What the PDF documents say"). `index.json` at the root of the repository says what it holds as JSON: every
 list with its number of entries and its dates, and each transcript folder with its size and its own
 `index.json` (one entry per workshop transcript; every course with its modules and videos). Read it when a
 program, not a person, needs to know what is there.
@@ -140,6 +141,28 @@ is). Use it to find the right video, then read the transcript; never quote it as
 The transcripts are the videos' captions. A file whose header says "automatic captions" was made by speech
 recognition and can have misheard names and terms. Quizzes and exercises are not included. Cite the course page, name the module and video,
 and give the time; the videos cannot be linked, as they need an enrolment.
+
+## What the PDF documents say
+
+Many GovLab publications, case studies and tools are PDF files, some of them tens of megabytes. For an
+entry whose link ends in `.pdf`, look in `documents/govlab/` before you open the PDF: it has the text of
+most of them as Markdown, one file per PDF.
+
+- `documents/govlab/index.json` lists every file with its PDF (`page`), title, date, list, pages, words,
+  language and licence. To find the file of an entry, search for the address of its PDF:
+  `grep -l "<address of the PDF>" /tmp/open-corpus/documents/govlab/*.md`
+- A file starts with a header (title, url of the PDF, date, pages, licence), then the text page by page:
+  each page begins with its number in bold, linked to that page of the PDF.
+- Search all of them with `grep -ril "data collaborative" /tmp/open-corpus/documents/govlab/`. For the page
+  of a paragraph, look up to the nearest `**[Page N]` line above it.
+- If you can only browse, read
+  `https://raw.githubusercontent.com/GovLab/open-corpus/main/documents/govlab/index.json` for the file
+  names, then the file at the same address.
+
+The text was taken from the PDFs automatically: columns, tables, footnotes and figures can be out of order
+or missing. Quote it with the page number, and cite and link the PDF, not the file. A few PDFs have no text
+there, for reasons of rights, and a PDF added to a list recently may not have one yet; `documents/README.md`
+names the ones left out. For those, open the PDF.
 
 ## Guided start
 
