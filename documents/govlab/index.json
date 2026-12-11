@@ -1,7 +1,7 @@
 {
- "about": "The text of PDF publications of The GovLab and its projects, one entry per file of this folder, newest first and the undated ones last. `file` is in this folder; `page` is the PDF, the version to cite. Title and date are the ones of the list named in `list`. The text was taken from each PDF automatically.",
+ "about": "The text of PDF publications of The GovLab and its projects, one entry per file of this folder, newest first and the undated ones last. `file` is in this folder; `page` is the PDF, the version to cite. Title and date are the ones of the list named in `list`; a file without `list` is in no list yet, and its title and date are from the PDF. The text was taken from each PDF automatically.",
  "folder": "documents/govlab/",
- "count": 84,
+ "count": 88,
  "documents": [
   {
    "file": "data-governance-innovations-emerging-practices-and-trends-across-the-data-lifecycle.md",
@@ -256,6 +256,18 @@
    "licence": "CC BY-SA 4.0"
   },
   {
+   "file": "using-collective-intelligence-to-solve-problems.md",
+   "page": "https://media.nesta.org.uk/documents/Using_Collective_intelligence_to_Solve_Public_Problems.pdf",
+   "title": "Using Collective Intelligence to Solve Problems",
+   "date": "2020-10-20",
+   "type": "GovLab publication",
+   "list": "govlab-open-corpus/references/govlab-publications.md",
+   "pages": 95,
+   "words": 36246,
+   "language": "English",
+   "licence": "CC BY-NC-SA 4.0"
+  },
+  {
    "file": "crowdlaw-for-congress-playbook.md",
    "page": "https://congress.crowd.law/files/crowdlaw_playbook_Oct2020.pdf",
    "title": "CrowdLaw for Congress Playbook",
@@ -278,6 +290,17 @@
    "words": 74988,
    "language": "English",
    "licence": "CC BY-SA 4.0"
+  },
+  {
+   "file": "collective-intelligence-a-checklist-for-the-public-sector.md",
+   "page": "https://media.nesta.org.uk/documents/Collective_Intelligence_A_checklist_for_the_public_sector.pdf",
+   "title": "Collective Intelligence: a checklist for the public sector",
+   "date": "2020-10",
+   "type": "GovLab publication",
+   "pages": 25,
+   "words": 5984,
+   "language": "English",
+   "licence": "CC BY-NC-SA 4.0"
   },
   {
    "file": "habilidades-de-innovacion-en-el-sector-publico-de-paraguay.md",
@@ -432,6 +455,17 @@
    "list": "govlab-open-corpus/references/govlab-publications.md",
    "pages": 156,
    "words": 45361,
+   "language": "English",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "file": "people-led-innovation-toward-a-methodology-for-solving-urban-problems-in-the-21st-century.md",
+   "page": "https://thegovlab.org/static/files/publications/people-led.pdf",
+   "title": "People-Led Innovation: Toward a Methodology for Solving Urban Problems in the 21st Century",
+   "date": "2018-01",
+   "type": "GovLab publication",
+   "pages": 70,
+   "words": 12780,
    "language": "English",
    "licence": "CC BY-SA 4.0"
   },
@@ -912,6 +946,17 @@
    "list": "govlab-open-corpus/references/govlab-case-studies.md",
    "pages": 11,
    "words": 2374,
+   "language": "English",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "file": "making-the-impossible-possible-impact-studios-smarter-crowdsourcing.md",
+   "page": "https://directus.theburnescenter.org/assets/8fc5a5e5-6dfc-442d-976f-aa2cd4843188/burnes-impactstudios.pdf",
+   "title": "Making the Impossible Possible: Combining Artificial and Collective Intelligence to Solve Our Hardest Problems",
+   "date": null,
+   "type": "GovLab publication",
+   "pages": 24,
+   "words": 1499,
    "language": "English",
    "licence": "CC BY-SA 4.0"
   },

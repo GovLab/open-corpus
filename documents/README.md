@@ -1,6 +1,6 @@
 # Documents
 
-`govlab/` holds the text of 84 PDF files of The GovLab and its projects: 55 publications and reports, 16 case studies, 10 guides, worksheets and tools, 3 Smarter Crowdsourcing reports. The lists link to them as PDF files, which an assistant often cannot open: some are tens of megabytes. Here the same text is plain Markdown, 4,244 pages and 1,152,014 words in all.
+`govlab/` holds the text of 88 PDF files of The GovLab and its projects: 59 publications and reports, 16 case studies, 10 guides, worksheets and tools, 3 Smarter Crowdsourcing reports. The lists link to them as PDF files, which an assistant often cannot open: some are tens of megabytes. Here the same text is plain Markdown, 4,458 pages and 1,208,523 words in all. 3 of the files are in no list yet; `govlab/index.json` has them without `list`.
 
 For programs, [index.json](../index.json) at the root of the repository says what all of it holds, and [govlab/index.json](govlab/index.json) lists every file of the folder with its PDF, title, date, list, pages, words, language and licence.
 
@@ -33,7 +33,7 @@ The second line lists the documents in which a phrase comes up. For the page of 
 
 ## What is not here
 
-12 PDF files the lists link to are not in this folder:
+11 PDF files the lists link to are not in this folder:
 
 - [Building Data Responsibility into Humanitarian Action](https://www.thegovlab.org/static/files/publications/TB18_Data%20Responsibility_Online.pdf): another organisation holds the copyright and it states no licence.
 - [Crowdlaw: Collective Intelligence and Lawmaking](http://analyse-und-kritik.net/Dateien/5be9b083bc696_noveck.pdf): it is on another organisation's site and states no licence.
@@ -45,9 +45,8 @@ The second line lists the documents in which a phrase comes up. For the page of 
 - [The Future of Constituent Engagement with Congress: Statement before the House Subcommittee on Modernization and Innovation](https://docs.house.gov/meetings/HA/HA27/20251217/118781/HHRG-119-HA27-Wstate-NoveckB-20251217.pdf): it is on another organisation's site and states no licence.
 - [The Practice and Potential Blockchain Technologies for Extractive Sector Governance](https://resourcegovernance.org/sites/default/files/documents/the_practice_and_potential_of_blockchain_technologies_for_extractive_sector_governance_with_annex_0.pdf): it is on another organisation's site and states no licence.
 - [Today's Problems, Yesterday's Toolkit](https://www.thegovlab.org/static/files/publications/ANZSOG-report.pdf): its publisher reserves all rights.
-- [Using Collective Intelligence to Solve Problems](https://media.nesta.org.uk/documents/Using_Collective_intelligence_to_Solve_Public_Problems.pdf): it is on another organisation's site and states no licence.
 - [Where and when AI and CI meet: exploring the intersection of artificial and collective intelligence towards the goal of innovating how we govern](https://www.thegovlab.org/static/files/publications/where-and-when-ai-and-ci-meet.pdf): it is a journal article and its publisher holds the copyright.
 
 ## Licence
 
-Each file names its licence in its header: the one its PDF states, and where the PDF states none, CC BY-SA 4.0, the licence thegovlab.org states for its content. Some of the stated licences do not allow commercial use. Credit the authors and The GovLab, and link the PDF. See [LICENSE](../LICENSE).
+Each file names its licence in its header: the one its PDF states, and where the PDF states none, the licence its site states for its content: CC BY-SA 4.0 for thegovlab.org, and CC BY-NC-SA 4.0 for the PDF files on nesta.org.uk. Some of these licences do not allow commercial use. Credit the authors and The GovLab, and link the PDF. See [LICENSE](../LICENSE).
