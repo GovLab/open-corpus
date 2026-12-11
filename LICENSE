@@ -23,6 +23,14 @@ transcripts of their videos, under the same licence (CC BY-SA 4.0).
 Attribution: InnovateUS, with a link to the course's page, which each file
 names in its header.
 
+The documents (documents/govlab/) hold the text of PDF publications of The
+GovLab and its projects, taken from the PDF files automatically. Each file
+names its licence in its header: the Creative Commons licence its PDF states
+and, where the PDF states none, CC BY-SA 4.0, the licence thegovlab.org
+states for its content. Some of the stated licences do not allow commercial
+use. Attribution: the authors and The GovLab, with a link to the PDF, which
+each file names in its header.
+
 The entries for Reboot Democracy (references/blog-posts.md and
 references/news-digests.md) list titles and teasers from rebootdemocracy.ai,
 which states no licence; this file grants none for them.
