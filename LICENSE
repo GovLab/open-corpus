@@ -26,9 +26,9 @@ names in its header.
 The documents (documents/govlab/) hold the text of PDF publications of The
 GovLab and its projects, taken from the PDF files automatically. Each file
 names its licence in its header: the Creative Commons licence its PDF states
-and, where the PDF states none, CC BY-SA 4.0, the licence thegovlab.org
-states for its content. Some of the stated licences do not allow commercial
-use. Attribution: the authors and The GovLab, with a link to the PDF, which
+and, where the PDF states none, the licence its site states for its content:
+CC BY-SA 4.0 for thegovlab.org, and CC BY-NC-SA 4.0 for the PDF files on
+nesta.org.uk. Some of these licences do not allow commercial use. Attribution: the authors and The GovLab, with a link to the PDF, which
 each file names in its header.
 
 The entries for Reboot Democracy (references/blog-posts.md and
