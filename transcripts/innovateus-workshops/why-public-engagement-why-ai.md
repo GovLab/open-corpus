@@ -27,7 +27,7 @@ Understand the case for public engagement in an AI era. Discuss the values, risk
 
 ## Speakers
 
-- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Change and the GovLab
+- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Social Change and the GovLab
 - **Danielle Allen**, Director of the Allen Lab for Democracy Renovation, Harvard Kennedy School
 
 Part of the series [Reboot Democracy: Designing Democratic Engagement for the AI Era](https://innovate-us.org/workshop-series/democratic-engagement).
