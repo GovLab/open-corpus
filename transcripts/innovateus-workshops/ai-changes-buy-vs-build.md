@@ -37,7 +37,7 @@ By the end of this workshop, participants will be able to:
 
 ## Moderators
 
-- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Change and the GovLab
+- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Social Change and the GovLab
 - **Anirudh Dinesh**, CTO, InnovateUS
 
 Part of the series [AI Insourcing and the Government Product Model](https://innovate-us.org/workshop-series/ai-insourcing-and-the-government-product-model-).
