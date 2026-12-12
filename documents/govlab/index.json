@@ -1,7 +1,7 @@
 {
  "about": "The text of PDF publications of The GovLab and its projects, one entry per file of this folder, newest first and the undated ones last. `file` is in this folder; `page` is the PDF, the version to cite. Title and date are the ones of the list named in `list`; a file without `list` is in no list yet, and its title and date are from the PDF. The text was taken from each PDF automatically.",
  "folder": "documents/govlab/",
- "count": 88,
+ "count": 92,
  "documents": [
   {
    "file": "data-governance-innovations-emerging-practices-and-trends-across-the-data-lifecycle.md",
@@ -26,6 +26,18 @@
    "words": 7161,
    "language": "English",
    "licence": "CC BY-SA 4.0"
+  },
+  {
+   "file": "the-future-of-constituent-engagement-with-congress-statement-before-the-house.md",
+   "page": "https://docs.house.gov/meetings/HA/HA27/20251217/118781/HHRG-119-HA27-Wstate-NoveckB-20251217.pdf",
+   "title": "The Future of Constituent Engagement with Congress: Statement before the House Subcommittee on Modernization and Innovation",
+   "date": "2025-12-15",
+   "type": "GovLab publication",
+   "list": "govlab-open-corpus/references/govlab-publications.md",
+   "pages": 24,
+   "words": 6789,
+   "language": "English",
+   "licence": "No open licence"
   },
   {
    "file": "making-civic-trust-less-abstract-a-framework-for-measuring-trust-within-cities.md",
@@ -303,6 +315,18 @@
    "licence": "CC BY-NC-SA 4.0"
   },
   {
+   "file": "the-practice-and-potential-blockchain-technologies-for-extractive-sector-governance.md",
+   "page": "https://resourcegovernance.org/sites/default/files/documents/the_practice_and_potential_of_blockchain_technologies_for_extractive_sector_governance_with_annex_0.pdf",
+   "title": "The Practice and Potential Blockchain Technologies for Extractive Sector Governance",
+   "date": "2020-09-24",
+   "type": "GovLab publication",
+   "list": "govlab-open-corpus/references/govlab-publications.md",
+   "pages": 24,
+   "words": 7999,
+   "language": "English",
+   "licence": "No open licence"
+  },
+  {
    "file": "habilidades-de-innovacion-en-el-sector-publico-de-paraguay.md",
    "page": "https://files.thegovlab.org/paraguay_innovation-skills.pdf",
    "title": "Habilidades de Innovación en el Sector Público de Paraguay",
@@ -457,6 +481,30 @@
    "words": 45361,
    "language": "English",
    "licence": "CC BY-SA 4.0"
+  },
+  {
+   "file": "crowdlaw-collective-intelligence-and-lawmaking.md",
+   "page": "http://analyse-und-kritik.net/Dateien/5be9b083bc696_noveck.pdf",
+   "title": "Crowdlaw: Collective Intelligence and Lawmaking",
+   "date": "2018-01-01",
+   "type": "GovLab publication",
+   "list": "govlab-open-corpus/references/govlab-publications.md",
+   "pages": 22,
+   "words": 8643,
+   "language": "English",
+   "licence": "No open licence"
+  },
+  {
+   "file": "the-birth-of-the-crowdlaw-movement-tech-based-citizen-participation-legitimacy-and-the.md",
+   "page": "http://www.analyse-und-kritik.net/Dateien/5be9b068e75b1_alsina_marti.pdf",
+   "title": "The Birth of the CrowdLaw Movement: Tech-Based Citizen Participation, Legitimacy and the Quality of Lawmaking",
+   "date": "2018-01-01",
+   "type": "GovLab publication",
+   "list": "govlab-open-corpus/references/govlab-publications.md",
+   "pages": 22,
+   "words": 9270,
+   "language": "English",
+   "licence": "No open licence"
   },
   {
    "file": "people-led-innovation-toward-a-methodology-for-solving-urban-problems-in-the-21st-century.md",
