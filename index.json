@@ -15,6 +15,7 @@
   {
    "path": "govlab-open-corpus/references/blog-posts.md",
    "title": "Reboot Democracy: blog posts",
+   "group": "Reboot Democracy",
    "entries": 367,
    "from": "2023-06",
    "to": "2026-12"
@@ -22,6 +23,7 @@
   {
    "path": "govlab-open-corpus/references/news-digests.md",
    "title": "Reboot Democracy: weekly news digests",
+   "group": "Reboot Democracy",
    "entries": 118,
    "from": "2024-01",
    "to": "2026-11"
@@ -29,6 +31,7 @@
   {
    "path": "govlab-open-corpus/references/workshops.md",
    "title": "InnovateUS: workshops",
+   "group": "InnovateUS",
    "entries": 396,
    "recordings": 317,
    "from": "2021-12",
@@ -37,6 +40,7 @@
   {
    "path": "govlab-open-corpus/references/courses.md",
    "title": "InnovateUS: courses",
+   "group": "InnovateUS",
    "entries": 10,
    "from": null,
    "to": null
@@ -44,6 +48,7 @@
   {
    "path": "govlab-open-corpus/references/innovateus-articles.md",
    "title": "InnovateUS: news, research and resources",
+   "group": "InnovateUS",
    "entries": 59,
    "from": "2023-06",
    "to": "2026-12"
@@ -51,6 +56,7 @@
   {
    "path": "govlab-open-corpus/references/govlab-case-studies.md",
    "title": "GovLab: case studies",
+   "group": "The GovLab and the Burnes Center",
    "entries": 346,
    "from": "2016-01",
    "to": "2022-11"
@@ -58,6 +64,7 @@
   {
    "path": "govlab-open-corpus/references/govlab-publications.md",
    "title": "GovLab: publications and reports",
+   "group": "The GovLab and the Burnes Center",
    "entries": 90,
    "from": "2012-12",
    "to": "2026-04"
@@ -65,6 +72,7 @@
   {
    "path": "govlab-open-corpus/references/govlab-projects.md",
    "title": "GovLab and Burnes Center: projects and initiatives",
+   "group": "The GovLab and the Burnes Center",
    "entries": 176,
    "from": null,
    "to": null
@@ -72,6 +80,7 @@
   {
    "path": "govlab-open-corpus/references/govlab-crowdsourcing.md",
    "title": "GovLab: Smarter Crowdsourcing and City Challenges",
+   "group": "The GovLab and the Burnes Center",
    "entries": 53,
    "from": "2016-08",
    "to": "2023-08"
@@ -79,6 +88,7 @@
   {
    "path": "govlab-open-corpus/references/govlab-courses-and-tools.md",
    "title": "GovLab: courses, lectures, worksheets and tools",
+   "group": "The GovLab and the Burnes Center",
    "entries": 161,
    "recordings": 63,
    "from": "2017-10",
@@ -87,6 +97,7 @@
   {
    "path": "govlab-open-corpus/references/govlab-videos.md",
    "title": "GovLab and Burnes Center: lectures and interviews",
+   "group": "The GovLab and the Burnes Center",
    "entries": 187,
    "recordings": 149,
    "from": "2018-09",
@@ -95,6 +106,7 @@
   {
    "path": "govlab-open-corpus/references/govlab-blog-2019-onwards.md",
    "title": "GovLab: blog posts, 2019 onwards",
+   "group": "The GovLab and the Burnes Center",
    "entries": 243,
    "from": "2019-01",
    "to": "2026-09"
@@ -102,6 +114,7 @@
   {
    "path": "govlab-open-corpus/references/govlab-blog-2015-2018.md",
    "title": "GovLab: blog posts, 2015 to 2018",
+   "group": "The GovLab and the Burnes Center",
    "entries": 386,
    "from": "2015-01",
    "to": "2018-12"
@@ -109,6 +122,7 @@
   {
    "path": "govlab-open-corpus/references/govlab-blog-2012-2014.md",
    "title": "GovLab: blog posts, 2012 to 2014",
+   "group": "The GovLab and the Burnes Center",
    "entries": 519,
    "from": "2012-09",
    "to": "2014-12"
@@ -145,6 +159,18 @@
    "readme": "transcripts/innovateus-courses/README.md",
    "list": "govlab-open-corpus/references/courses.md",
    "guide": "transcripts/README.md"
+  }
+ ],
+ "documents": [
+  {
+   "id": "govlab",
+   "title": "Text of The GovLab's PDF publications",
+   "path": "documents/govlab/",
+   "files": 92,
+   "file": "<name>.md",
+   "index": "documents/govlab/index.json",
+   "readme": "documents/README.md",
+   "guide": "documents/README.md"
   }
  ]
 }

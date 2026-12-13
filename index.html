@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GovLab Open Corpus</title>
+<meta name="description" content="What The GovLab, Reboot Democracy (rebootdemocracy.ai) and InnovateUS (innovate-us.org) have published on AI, democracy, public-sector innovation, data and collective intelligence, prepared for AI assistants.">
+<link rel="alternate" type="text/markdown" href="README.md" title="This page as Markdown">
+<style>
+:root { color-scheme: light dark; --ink: #1f2328; --soft: #59636e; --line: #d1d9e0; --wash: #f6f8fa; --link: #0969da; --paper: #fff; }
+@media (prefers-color-scheme: dark) { :root { --ink: #f0f6fc; --soft: #9198a1; --line: #3d444d; --wash: #151b23; --link: #4493f8; --paper: #0d1117; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+main { max-width: 50rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+h1, h2 { text-wrap: balance; }
+h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 1rem; }
+h2 { font-size: 1.35rem; line-height: 1.3; margin: 2.5rem 0 .75rem; padding-bottom: .3rem; border-bottom: 1px solid var(--line); }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.4rem; }
+li { margin: .3rem 0; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code { font: .875em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--wash); padding: .15em .35em; border-radius: 4px; overflow-wrap: anywhere; }
+.table { overflow-x: auto; margin: 0 0 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { text-align: left; padding: .45rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { border-bottom-width: 2px; }
+.group th { border-bottom-width: 1px; background: var(--wash); padding-top: .6rem; }
+.num { text-align: right; white-space: nowrap; }
+.signature { border: 1px solid var(--line); background: var(--wash); border-radius: 8px; padding: 1rem 1.25rem; margin: 0 0 1rem; }
+/* Shown as it looks in a mail, in light and in dark mode: where the button cannot use the clipboard directly, the browser copies these colours along. */
+#signature { font: 13px/1.5 Arial, Helvetica, sans-serif; background: #fff; color: #202124; border: 1px solid var(--line); border-radius: 4px; padding: .6rem .8rem; margin: 0 0 .9rem; }
+#signature a { color: #1155cc; text-decoration: underline; }
+.signature p { margin: 0; }
+button { font: inherit; font-size: .9rem; font-weight: 600; color: #fff; background: #1f6feb; border: 0; border-radius: 6px; padding: .45rem .9rem; cursor: pointer; }
+button:hover { background: #1158c7; }
+#copied { margin-left: .6rem; font-size: .9rem; color: var(--soft); }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .9rem; color: var(--soft); }
+</style>
+</head>
+<body>
+<main>
+<h1>GovLab Open Corpus</h1>
+<p>What The GovLab, Reboot Democracy (rebootdemocracy.ai) and InnovateUS (innovate-us.org) have published on AI, democracy, public-sector innovation, data and collective intelligence, prepared for AI assistants. This repository holds:</p>
+<ul>
+<li>a <strong>skill</strong> that answers questions from this work and cites the original pages;</li>
+<li>the <strong>lists</strong> the skill reads (<code>govlab-open-corpus/references/</code>): every article, workshop, course, case study and publication on one line, with its link and a short teaser;</li>
+<li>the <strong>transcripts</strong> of the recorded InnovateUS workshops (<code>transcripts/innovateus-workshops/</code>);</li>
+<li>the <strong>InnovateUS courses</strong> as text, module by module, with the transcripts of their videos (<code>transcripts/innovateus-courses/</code>);</li>
+<li>the <strong>text of The GovLab's PDF publications</strong>, page by page (<code>documents/govlab/</code>).</li>
+</ul>
+<p><strong>Download the skill:</strong> <a href="https://github.com/GovLab/open-corpus/raw/main/govlab-open-corpus.zip">govlab-open-corpus.zip</a></p>
+<h2>Ask an assistant, nothing to install</h2>
+<p>Each link opens an assistant with a question filled in. It reads the corpus brief first, then asks what you would like to explore.</p>
+<div class="signature">
+<div id="signature" data-plain="Ask AI about our work:&#10;ReBot https://rebootdemocracy.ai/ask/r · Claude https://rebootdemocracy.ai/ask/c · ChatGPT https://rebootdemocracy.ai/ask/g · Perplexity https://rebootdemocracy.ai/ask/p · Gemini https://rebootdemocracy.ai/ask/m">Ask AI about our work:<br><a href="https://rebootdemocracy.ai/ask/r">ReBot</a> · <a href="https://rebootdemocracy.ai/ask/c">Claude</a> · <a href="https://rebootdemocracy.ai/ask/g">ChatGPT</a> · <a href="https://rebootdemocracy.ai/ask/p">Perplexity</a> · <a href="https://rebootdemocracy.ai/ask/m">Gemini</a></div>
+<p><button id="copy" type="button">Copy the signature</button><span id="copied" role="status"></span></p>
+</div>
+<p>For an email signature, press the button, then paste into the signature field of Gmail, Outlook or another mail program; they stay links. <a href="https://rebootdemocracy.ai/ask/cp">Microsoft Copilot</a> has a link too.</p>
+<ul>
+<li><a href="https://rebootdemocracy.ai/corpus.md">The brief</a> is this repository in one short read: what is new, the key works and terms, the transcripts of the workshops and of the courses, the text of the PDF publications and a link to every list.</li>
+<li><a href="https://rebootdemocracy.ai/corpus/topics">Topic deep dives</a> and <a href="https://rebootdemocracy.ai/corpus/projects">project pages</a> go one level deeper: one page per topic and per project, with what was published on it and moments from the workshop recordings.</li>
+<li>ReBot is the assistant on rebootdemocracy.ai; it searches Reboot Democracy's articles and the InnovateUS workshops and their recordings.</li>
+<li>A connector (MCP, read-only) searches all of it from inside an assistant: <code>https://rebootdemocracy.ai/mcp</code>. <a href="https://rebootdemocracy.ai/ask/connect">Add it to Claude</a> · <a href="https://rebootdemocracy.ai/ask/vscode">Add it to GitHub Copilot in VS Code</a></li>
+</ul>
+<h2>Add the skill to your assistant</h2>
+<ul>
+<li><strong>Claude</strong> (all plans): turn on <em>Code execution and file creation</em> (<em>Create and edit files</em> in the newer settings) under Settings → Capabilities, then upload the zip under Customize → Skills. <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">Claude's guide</a></li>
+<li><strong>ChatGPT</strong> (Business, Enterprise, Edu): Plugins → Skills → Add → Upload from your computer; a workspace admin may have to allow skill uploads. On Plus or Pro, create a project instead: paste <code>SKILL.md</code> into its instructions and upload the files in <code>references/</code>. <a href="https://help.openai.com/en/articles/20001066-skills-in-chatgpt">ChatGPT's guide</a></li>
+<li><strong>Gemini</strong> (web app): Customize → Skills → Create → Upload, then choose the unzipped <code>govlab-open-corpus</code> folder. <a href="https://support.google.com/gemini/answer/17094296">Gemini's guide</a></li>
+<li><strong>GitHub Copilot</strong> (cloud agent, CLI, agent mode in VS Code and other IDEs): copy the <code>govlab-open-corpus</code> folder into <code>.github/skills/</code> in a repository, or into <code>~/.copilot/skills/</code> on your own machine. <a href="https://docs.github.com/en/copilot/concepts/agents/about-agent-skills">Copilot's guide</a></li>
+</ul>
+<p>These products change their menus; when a step no longer matches, the linked guide is the current one.</p>
+<h2>The lists</h2>
+<p><strong>Start here:</strong> <a href="https://github.com/GovLab/open-corpus/blob/main/govlab-open-corpus/references/start-here.md">Key works, glossary and who's who</a> points to the works to read first on each theme, explains the terms these organisations use and says who is who (57 entries).</p>
+<div class="table"><table>
+<thead><tr><th>List</th><th class="num">Entries</th><th class="num">With recordings</th><th>Dates</th></tr></thead>
+<tbody>
+<tr class="group"><th colspan="4" scope="colgroup">Reboot Democracy</th></tr>
+<tr><td><a href="https://github.com/GovLab/open-corpus/blob/main/govlab-open-corpus/references/blog-posts.md">Blog posts</a></td><td class="num">367</td><td class="num"></td><td>2023-06 – 2026-12</td></tr>
+<tr><td><a href="https://github.com/GovLab/open-corpus/blob/main/govlab-open-corpus/references/news-digests.md">Weekly news digests</a></td><td class="num">118</td><td class="num"></td><td>2024-01 – 2026-11</td></tr>
+<tr class="group"><th colspan="4" scope="colgroup">InnovateUS</th></tr>
+<tr><td><a href="https://github.com/GovLab/open-corpus/blob/main/govlab-open-corpus/references/workshops.md">Workshops</a></td><td class="num">396</td><td class="num">317</td><td>2021-12 – 2027-03</td></tr>
+<tr><td><a href="https://github.com/GovLab/open-corpus/blob/main/govlab-open-corpus/references/courses.md">Courses</a></td><td class="num">10</td><td class="num"></td><td></td></tr>
+<tr><td><a href="https://github.com/GovLab/open-corpus/blob/main/govlab-open-corpus/references/innovateus-articles.md">News, research and resources</a></td><td class="num">59</td><td class="num"></td><td>2023-06 – 2026-12</td></tr>
+<tr class="group"><th colspan="4" scope="colgroup">The GovLab and the Burnes Center</th></tr>
+<tr><td><a href="https://github.com/GovLab/open-corpus/blob/main/govlab-open-corpus/references/govlab-case-studies.md">Case studies</a></td><td class="num">346</td><td class="num"></td><td>2016-01 – 2022-11</td></tr>
+<tr><td><a href="https://github.com/GovLab/open-corpus/blob/main/govlab-open-corpus/references/govlab-publications.md">Publications and reports</a></td><td class="num">90</td><td class="num"></td><td>2012-12 – 2026-04</td></tr>
+<tr><td><a href="https://github.com/GovLab/open-corpus/blob/main/govlab-open-corpus/references/govlab-projects.md">Projects and initiatives</a></td><td class="num">176</td><td class="num"></td><td></td></tr>
+<tr><td><a href="https://github.com/GovLab/open-corpus/blob/main/govlab-open-corpus/references/govlab-crowdsourcing.md">Smarter Crowdsourcing and City Challenges</a></td><td class="num">53</td><td class="num"></td><td>2016-08 – 2023-08</td></tr>
+<tr><td><a href="https://github.com/GovLab/open-corpus/blob/main/govlab-open-corpus/references/govlab-courses-and-tools.md">Courses, lectures, worksheets and tools</a></td><td class="num">161</td><td class="num">63</td><td>2017-10 – 2020-06</td></tr>
+<tr><td><a href="https://github.com/GovLab/open-corpus/blob/main/govlab-open-corpus/references/govlab-videos.md">Lectures and interviews</a></td><td class="num">187</td><td class="num">149</td><td>2018-09 – 2026-12</td></tr>
+<tr><td><a href="https://github.com/GovLab/open-corpus/blob/main/govlab-open-corpus/references/govlab-blog-2019-onwards.md">Blog posts, 2019 onwards</a></td><td class="num">243</td><td class="num"></td><td>2019-01 – 2026-09</td></tr>
+<tr><td><a href="https://github.com/GovLab/open-corpus/blob/main/govlab-open-corpus/references/govlab-blog-2015-2018.md">Blog posts, 2015 to 2018</a></td><td class="num">386</td><td class="num"></td><td>2015-01 – 2018-12</td></tr>
+<tr><td><a href="https://github.com/GovLab/open-corpus/blob/main/govlab-open-corpus/references/govlab-blog-2012-2014.md">Blog posts, 2012 to 2014</a></td><td class="num">519</td><td class="num"></td><td>2012-09 – 2014-12</td></tr>
+</tbody>
+</table></div>
+<p>3,111 entries in 14 lists. Every entry links to its page and carries a short teaser, usually the one shown on that page.</p>
+<h2>Workshop transcripts</h2>
+<p><a href="https://github.com/GovLab/open-corpus/blob/main/transcripts/innovateus-workshops">transcripts/innovateus-workshops/</a> holds the transcripts of 321 recorded InnovateUS workshops, one file per workshop: its details and description, then what was said, each paragraph with its speaker and a link to that moment of the recording. <a href="https://github.com/GovLab/open-corpus/blob/main/transcripts/README.md">transcripts/README.md</a> explains the format and how to search them.</p>
+<h2>Course transcripts</h2>
+<p><a href="https://github.com/GovLab/open-corpus/blob/main/transcripts/innovateus-courses">transcripts/innovateus-courses/</a> holds what 8 InnovateUS courses teach: one folder per course, one folder per module with its reading text, and one file per video with its transcript (195 videos). <a href="https://github.com/GovLab/open-corpus/blob/main/transcripts/innovateus-courses/README.md">transcripts/innovateus-courses/README.md</a> lists every course with its modules and videos; <a href="https://github.com/GovLab/open-corpus/blob/main/transcripts/README.md">transcripts/README.md</a> explains the layout.</p>
+<h2>Documents</h2>
+<p><a href="https://github.com/GovLab/open-corpus/blob/main/documents/govlab">documents/govlab/</a> holds the text of 92 PDF publications of The GovLab and its projects, one file per PDF: the text page by page, each page linked to that page of the PDF. The lists link to these as PDF files, which an assistant often cannot open. <a href="https://github.com/GovLab/open-corpus/blob/main/documents/README.md">documents/README.md</a> explains the format, how the text was made and which PDF files are left out.</p>
+<h2>For programs</h2>
+<p><a href="index.json">index.json</a> says what this repository holds as JSON: every list with its number of entries and its dates, and every collection of transcripts or documents with its folder, its size and its own index (<a href="transcripts/innovateus-workshops/index.json">transcripts/innovateus-workshops/index.json</a>: one entry per workshop transcript; <a href="transcripts/innovateus-courses/index.json">transcripts/innovateus-courses/index.json</a>: every course with its modules and videos; <a href="documents/govlab/index.json">documents/govlab/index.json</a>: one entry per document).</p>
+<h2>How it stays current</h2>
+<p>Reboot Democracy and InnovateUS entries update automatically, within the hour, when articles, workshops and courses are published or changed; a workshop's transcript is added within the hour once its recording has one. The GovLab lists are checked every day. The course folders are made from the course site when a course changes, not by the hourly update. The documents were taken from the PDF files once and are not updated automatically. This page, the index files and the zip are rebuilt with every change.</p>
+<p>Licences: see <a href="https://github.com/GovLab/open-corpus/blob/main/LICENSE">LICENSE</a>.</p>
+<footer>This page is the front page of the <a href="https://github.com/GovLab/open-corpus">GovLab/open-corpus</a> repository on GitHub, rebuilt with every change. The same text as Markdown: <a href="README.md">README.md</a>.</footer>
+</main>
+<script>
+(function () {
+  var button = document.getElementById('copy'), row = document.getElementById('signature'), said = document.getElementById('copied');
+  if (!button || !row || !said) return;
+  function done(ok) { said.textContent = ok ? 'Copied. Paste it into the signature field.' : 'Could not copy. The two lines are selected: copy them with Cmd+C or Ctrl+C.'; }
+  function bySelection() {
+    var range = document.createRange(); range.selectNodeContents(row);
+    var selection = window.getSelection(); selection.removeAllRanges(); selection.addRange(range);
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    done(ok);
+  }
+  button.addEventListener('click', function () {
+    if (!navigator.clipboard || !window.ClipboardItem) return bySelection();
+    var item = new ClipboardItem({
+      'text/html': new Blob([row.innerHTML], { type: 'text/html' }),
+      'text/plain': new Blob([row.getAttribute('data-plain')], { type: 'text/plain' })
+    });
+    navigator.clipboard.write([item]).then(function () { done(true); }, bySelection);
+  });
+})();
+</script>
+</body>
+</html>
