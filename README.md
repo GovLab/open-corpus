@@ -52,12 +52,12 @@ These products change their menus; when a step no longer matches, the linked gui
 | [Projects and initiatives](govlab-open-corpus/references/govlab-projects.md) | 176 | | |
 | [Smarter Crowdsourcing and City Challenges](govlab-open-corpus/references/govlab-crowdsourcing.md) | 53 | | 2016-08 – 2023-08 |
 | [Courses, lectures, worksheets and tools](govlab-open-corpus/references/govlab-courses-and-tools.md) | 161 | 63 | 2017-10 – 2020-06 |
-| [Lectures and interviews](govlab-open-corpus/references/govlab-videos.md) | 187 | 149 | 2018-09 – 2026-12 |
+| [Lectures and interviews](govlab-open-corpus/references/govlab-videos.md) | 188 | 149 | 2018-09 – 2026-12 |
 | [Blog posts, 2019 onwards](govlab-open-corpus/references/govlab-blog-2019-onwards.md) | 243 | | 2019-01 – 2026-09 |
 | [Blog posts, 2015 to 2018](govlab-open-corpus/references/govlab-blog-2015-2018.md) | 386 | | 2015-01 – 2018-12 |
 | [Blog posts, 2012 to 2014](govlab-open-corpus/references/govlab-blog-2012-2014.md) | 519 | | 2012-09 – 2014-12 |
 
-3,111 entries in 14 lists. Every entry links to its page and carries a short teaser, usually the one shown on that page.
+3,112 entries in 14 lists. Every entry links to its page and carries a short teaser, usually the one shown on that page.
 
 ## Workshop transcripts
 
