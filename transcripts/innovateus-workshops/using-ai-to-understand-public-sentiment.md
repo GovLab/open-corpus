@@ -38,7 +38,7 @@ By the end of this workshop, participants will be able to:
 
 ## Moderators
 
-- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Change and the GovLab
+- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Social Change and the GovLab
 
 Part of the series [Amplify: Mastering Public Communication in the AI Age](https://innovate-us.org/workshop-series/mastering-public-communication-in-the-ai-age-series).
 
