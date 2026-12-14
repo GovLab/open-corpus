@@ -33,7 +33,7 @@ InnovateUS workshop · 27 May 2026 · 60 minutes
 
 ## Moderators
 
-- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Change and the GovLab
+- **Beth Simone Noveck**, Founder of InnovateUS and Director, Burnes Center for Social Change and the GovLab
 
 Part of the series [AI for Public Sector Legal Professionals](https://innovate-us.org/workshop-series/ai-for-public-legal-professionals-series-).
 
