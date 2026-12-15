@@ -43,7 +43,7 @@ These products change their menus; when a step no longer matches, the linked gui
 | [Blog posts](govlab-open-corpus/references/blog-posts.md) | 367 | | 2023-06 – 2026-12 |
 | [Weekly news digests](govlab-open-corpus/references/news-digests.md) | 118 | | 2024-01 – 2026-11 |
 | **InnovateUS** | | | |
-| [Workshops](govlab-open-corpus/references/workshops.md) | 396 | 317 | 2021-12 – 2027-03 |
+| [Workshops](govlab-open-corpus/references/workshops.md) | 396 | 318 | 2021-12 – 2027-03 |
 | [Courses](govlab-open-corpus/references/courses.md) | 10 | | |
 | [News, research and resources](govlab-open-corpus/references/innovateus-articles.md) | 59 | | 2023-06 – 2026-12 |
 | **The GovLab and the Burnes Center** | | | |
