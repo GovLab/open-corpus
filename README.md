@@ -61,7 +61,7 @@ These products change their menus; when a step no longer matches, the linked gui
 
 ## Workshop transcripts
 
-[transcripts/innovateus-workshops/](transcripts/innovateus-workshops) holds the transcripts of 321 recorded InnovateUS workshops, one file per workshop: its details and description, then what was said, each paragraph with its speaker and a link to that moment of the recording. [transcripts/README.md](transcripts/README.md) explains the format and how to search them.
+[transcripts/innovateus-workshops/](transcripts/innovateus-workshops) holds the transcripts of 322 recorded InnovateUS workshops, one file per workshop: its details and description, then what was said, each paragraph with its speaker and a link to that moment of the recording. [transcripts/README.md](transcripts/README.md) explains the format and how to search them.
 
 ## Course transcripts
 
