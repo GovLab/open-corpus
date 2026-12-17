@@ -1,0 +1,41 @@
+# Keeps this repository's traffic numbers (views, clones, referring sites, most-viewed pages) beyond the
+# 14 days GitHub holds them: once a day they are added to CSV files on the `stats` branch.
+# What is read and written: .github/scripts/traffic-stats.mjs.
+#
+# Needs one secret, TRAFFIC_TOKEN: a fine-grained personal access token for this repository only, with the
+# repository permission "Administration: read" (GitHub asks for it to read traffic; a workflow's own token
+# cannot be given it). Until the secret exists, a run ends with a notice and captures nothing.
+#
+# Optional repository variables: STATS_REPO (owner/name) and STATS_BRANCH, to keep the numbers somewhere
+# else, for example in a private repository; then also the secret STATS_WRITE_TOKEN, a token that may
+# write there.
+name: Traffic stats
+
+on:
+  schedule:
+    # Daily, off the minutes the content sync writes at.
+    - cron: '41 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: traffic-stats
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Only the script is fetched: checking the repository out would add a clone to the numbers every day.
+      - name: Fetch the script
+        run: curl -fsSL --retry 3 "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${GITHUB_SHA}/.github/scripts/traffic-stats.mjs" -o traffic-stats.mjs
+      - name: Capture
+        env:
+          TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+          WRITE_TOKEN: ${{ secrets.STATS_WRITE_TOKEN || github.token }}
+          STATS_REPO: ${{ vars.STATS_REPO || github.repository }}
+          STATS_BRANCH: ${{ vars.STATS_BRANCH || 'stats' }}
+        run: node traffic-stats.mjs
