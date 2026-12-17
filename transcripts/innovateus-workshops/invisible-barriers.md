@@ -39,7 +39,7 @@ This workshop moves beyond high-level discussions of responsible AI to focus on 
 
 ## Moderators
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Part of the series [Elephants in the AI Room](https://innovate-us.org/workshop-series/elephants-in-the-ai-room).
 
