@@ -36,7 +36,7 @@ By the end of this workshop, participants will be able to:
 
 ## Moderators
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Part of the series [AI, Energy, and the Environment: Use, Policy, and Tradeoffs](https://innovate-us.org/workshop-series/ai-and-energy-fall-2026).
 

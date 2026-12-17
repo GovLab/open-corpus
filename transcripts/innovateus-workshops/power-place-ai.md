@@ -43,7 +43,7 @@ AI may, however, also help governments improve energy efficiency, infrastructure
 
 ## Moderators
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Part of the series [Elephants in the AI Room](https://innovate-us.org/workshop-series/elephants-in-the-ai-room).
 

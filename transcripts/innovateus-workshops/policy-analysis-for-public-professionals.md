@@ -31,7 +31,7 @@ InnovateUS workshop · 8 October 2024 · 90 minutes
 
 ## Speakers
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Recording: https://www.youtube.com/watch?v=oeDD9sjTpu0
 
