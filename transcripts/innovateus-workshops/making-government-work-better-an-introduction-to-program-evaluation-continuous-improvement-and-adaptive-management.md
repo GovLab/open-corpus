@@ -37,7 +37,7 @@ The session also introduces practical uses of AI tools to help agencies organize
 
 ## Moderators
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Part of the series [The Results Lab: Evidence in Motion](https://innovate-us.org/workshop-series/results-lab).
 
