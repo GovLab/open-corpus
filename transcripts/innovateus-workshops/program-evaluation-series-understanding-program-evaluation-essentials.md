@@ -27,7 +27,7 @@ Program evaluation is a systematic process of assessing the design, implementati
 
 ## Speakers
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Recording: https://www.youtube.com/watch?v=5F59b1Rzk4I
 

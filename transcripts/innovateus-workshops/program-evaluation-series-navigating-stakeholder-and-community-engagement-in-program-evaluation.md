@@ -30,7 +30,7 @@ Stakeholder engagement requires actively involving individuals, groups, or organ
 
 ## Speakers
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Recording: https://www.youtube.com/watch?v=P0DPD7C4smU
 
