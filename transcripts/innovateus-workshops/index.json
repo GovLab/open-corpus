@@ -2,8 +2,15 @@
  "about": "The transcripts of the recorded InnovateUS workshops, one entry per file of this folder, newest workshop first. `file` is in this folder; `page` is the workshop on innovate-us.org. Title, date and recording come from the workshops list; a workshop that the list leaves out (one held for a single partner) has its file and page only, and its details in the header of the file.",
  "folder": "transcripts/innovateus-workshops/",
  "list": "govlab-open-corpus/references/workshops.md",
- "count": 322,
+ "count": 323,
  "transcripts": [
+  {
+   "file": "managing-ai-risk-across-the-organization.md",
+   "page": "https://innovate-us.org/managing-ai-risk-across-the-organization",
+   "title": "Managing AI Risk Across the Organization",
+   "date": "2026-12-16",
+   "recording": "https://www.youtube.com/watch?v=ve3Ujo2JRRo"
+  },
   {
    "file": "what-worksand-what-doesnt.md",
    "page": "https://innovate-us.org/what-worksand-what-doesnt",
