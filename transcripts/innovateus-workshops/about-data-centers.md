@@ -37,7 +37,7 @@ By the end of this workshop, participants will be able to:
 
 ## Speakers
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Part of the series [Ideas in Action](https://innovate-us.org/workshop-series/ideas-in-action).
 

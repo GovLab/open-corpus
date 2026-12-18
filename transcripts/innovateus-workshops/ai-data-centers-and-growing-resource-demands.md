@@ -30,7 +30,7 @@ By the end of this workshop, participants will be able to:
 ## Speakers
 
 - **Kate Wright**, Executive Director, Climate Mayors
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 - **Maria Effertz**, Director, Division of Community Services, North Dakota Department of Commerce
 
 Part of the series [AI, Energy, and the Environment: Use, Policy, and Tradeoffs](https://innovate-us.org/workshop-series/ai-and-energy-fall-2026).

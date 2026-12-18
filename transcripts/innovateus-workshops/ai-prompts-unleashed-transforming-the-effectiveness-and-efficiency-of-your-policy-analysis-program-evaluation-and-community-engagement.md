@@ -29,7 +29,7 @@ boost their efficiency and effectiveness, ultimately leading to more impactful s
 
 ## Speakers
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Recording: https://www.youtube.com/watch?v=LA-Y7FXue8s
 
