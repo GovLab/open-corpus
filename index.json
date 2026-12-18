@@ -11,6 +11,7 @@
   "references": "govlab-open-corpus/references/",
   "download": "govlab-open-corpus.zip"
  },
+ "versions": "versions.json",
  "lists": [
   {
    "path": "govlab-open-corpus/references/blog-posts.md",

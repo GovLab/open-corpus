@@ -1,6 +1,6 @@
 # InnovateUS: courses
 
-10 entries. One entry per line: title and link · transcript link (the course page as Markdown with the course's modules and the transcripts of its videos; cite the page, not the copy) · teaser.
+10 entries. One entry per line: title and link · transcript link (the course page as Markdown with the course's modules and the transcripts of its videos; cite the page, not the copy) · teaser. A date in brackets after a title, such as "(updated 2026-12-12 10:00 UTC)", says when the entry last changed after it was first listed: its text, its recording or its transcript.
 
 - [AI For Public Sector Procurement](https://innovate-us.org/course/ai-for-public-sector-procurement) · [transcript](https://innovate-us.org/course/ai-for-public-sector-procurement.md) · Developed in collaboration with Partners for Public Good with support from the National Association for State Procurement Officials, this course will equip procurement and other public sector professionals with the skills to use Generative AI to improve competitiveness, effectiveness and efficiency…
 - [Designing Democratic Engagement with AI](https://innovate-us.org/course/democratic-engagement-for-ai-era) · [transcript](https://innovate-us.org/course/democratic-engagement-for-ai-era.md) · This free, self-paced course equips you with the skills to design, run and learn from meaningful engagement with communities.

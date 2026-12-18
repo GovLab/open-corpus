@@ -1,0 +1,1406 @@
+{
+ "about": "When each entry of these lists last changed after it was first listed (updated, UTC), and the fingerprint the syncs compare (hash). An entry without \"updated\" has not changed since. Written by the syncs.",
+ "lists": {
+  "courses.md": {
+   "https://innovate-us.org/course/responsible-ai-for-public-professionals": {
+    "hash": "629c32a3d9eace19"
+   },
+   "https://innovate-us.org/course/responsible-ai-for-public-organizations": {
+    "hash": "71634f052c14941a"
+   },
+   "https://innovate-us.org/course/what-works-fast-field-scanning-with-ai": {
+    "hash": "43ae61ddf3d659e9"
+   },
+   "https://innovate-us.org/course/responsible-ai-for-public-sector-legal-professionals": {
+    "hash": "afbcdc961fe3acd4"
+   },
+   "https://innovate-us.org/course/open-justice": {
+    "hash": "e655b1f8d2ddf839"
+   },
+   "https://innovate-us.org/course/innovation-skills-accelerator": {
+    "hash": "b72413316bb87f57"
+   },
+   "https://innovate-us.org/course/human-centered-design": {
+    "hash": "fb8d3884524de103"
+   },
+   "https://innovate-us.org/course/democratic-engagement-for-ai-era": {
+    "hash": "b3678b0b1731b278"
+   },
+   "https://innovate-us.org/course/driving-innovation-in-government": {
+    "hash": "0248e0d160198116"
+   },
+   "https://innovate-us.org/course/ai-for-public-sector-procurement": {
+    "hash": "b3244eef1557d837"
+   }
+  },
+  "innovateus-articles.md": {
+   "https://innovate-us.org/comms/public-service-professionals-learn-how-to-write-generative-ai-use-policy": {
+    "hash": "8df285d22ab657c7"
+   },
+   "https://innovate-us.org/comms/innovateus-partners-with-us-office-of-personnel-management": {
+    "hash": "07fffe84282b3f0a"
+   },
+   "https://innovate-us.org/comms/InnovateUS-releases-results-of-listening-series-on-federal-and-state-AI-training-needs": {
+    "hash": "ebdcf8d1d1d78abe"
+   },
+   "https://innovate-us.org/comms/upskilling-your-workforce-for-the-age-of-ai": {
+    "hash": "fb59607bbf14beea"
+   },
+   "https://innovate-us.org/comms/rethinking-public-engagement-with-generative-AI": {
+    "hash": "de64463cd29f5798"
+   },
+   "https://innovate-us.org/comms/the-lever-podcast-delivers-insight-on-free-tax-filing-program": {
+    "hash": "7fd928464760eef2"
+   },
+   "https://innovate-us.org/comms/applying-trauma-informed-design-to-improve-government-services": {
+    "hash": "6ec8872aaa470cee"
+   },
+   "https://innovate-us.org/comms/innovateus-launches-responsible-ai-for-public-professionals-using-generative-ai-at-work": {
+    "hash": "16cf77ca793c3a42"
+   },
+   "https://innovate-us.org/comms/behavioral-science-for-better-government-key-insights-from-recent-innovateus-workshops-in-partnership-with-the-behavioral-insights-team": {
+    "hash": "ffb6451dc14770b6"
+   },
+   "https://innovate-us.org/comms/usdr-showcases-ai-prototypes-for-government-project-aida-and-gala": {
+    "hash": "87400197af45cdf8"
+   },
+   "https://innovate-us.org/comms/building-an-ethics-ecosystem-for-ai-and-big-data": {
+    "hash": "24e69207733ea9df"
+   },
+   "https://innovate-us.org/comms/introducing-pi-squared:%20Private%20innovation%20in%20the%20public%20interest": {
+    "hash": "7f96aa302de7157c"
+   },
+   "https://innovate-us.org/comms/watch-now-private-innovation-in-the-public-interest-workshops-with-anita-mcgahan": {
+    "hash": "8e7f410428773586"
+   },
+   "https://innovate-us.org/comms/tackling-the-cybersecurity-workforce-challenge-in-state-government-nj": {
+    "hash": "f3d07929137f6cbd"
+   },
+   "https://innovate-us.org/comms/innovateus-expands-free-online-ai-training-for-public-sector": {
+    "hash": "83561a634fd75dbd"
+   },
+   "https://innovate-us.org/comms/transforming-public-sector-leadership-inside-the-results-framework-workshop": {
+    "hash": "c135a103df07eeb7"
+   },
+   "https://innovate-us.org/comms/crisis-engineering-transforming-organizations-through-crisis": {
+    "hash": "bf59871899fbede4"
+   },
+   "https://innovate-us.org/comms/state-of-ohio-partners-with-innovateus-to-launch-statewide-ai-training": {
+    "hash": "dfb242645718c12f"
+   },
+   "https://innovate-us.org/comms/state-and-local-governments-share-their-journey-to-build-ai-sandboxes": {
+    "hash": "07f0824a0e063fc5"
+   },
+   "https://innovate-us.org/comms/2024-review-innovateus-year-of-impact-and-innovation": {
+    "hash": "555c6ccebc66a2e5"
+   },
+   "https://innovate-us.org/comms/utahs-journey-implementing-gemini-across-state-government": {
+    "hash": "b6a7572466412a63"
+   },
+   "https://innovate-us.org/comms/implementing-responsible-ai-in-government-colorados-pilot-program": {
+    "hash": "22b12040cd5ceda2"
+   },
+   "https://innovate-us.org/comms/indianapolis-and-marion-county-launch-ai-training-in-partnership-with-innovateus": {
+    "hash": "92dc690c3aae5115"
+   },
+   "https://innovate-us.org/comms/ai-classroom-reading": {
+    "hash": "08f39fa437e51422"
+   },
+   "https://innovate-us.org/comms/innovateus-partners-with-minnesota-it-services-in-providing-no-cost-training-on-artificial-intelligence": {
+    "hash": "d91e2744df9791c2"
+   },
+   "https://innovate-us.org/comms/coming-soon-innovateus-to-offer-training-on-responsible-ai-for-public-sector-legal-professionals": {
+    "hash": "8b608fff3049ce6e"
+   },
+   "https://innovate-us.org/comms/ensuring-successful-ai-adoption-making-vendors-accountable-and-trustworthy": {
+    "hash": "435830dcc81aad02"
+   },
+   "https://innovate-us.org/comms/new-innovateus-fall-workshops-ai": {
+    "hash": "b9fdb4840022ec94"
+   },
+   "https://innovate-us.org/comms/ux-in-government-how-to-hire-build-skills-and-grow-capacity": {
+    "hash": "a5051433db8afac1"
+   },
+   "https://innovate-us.org/comms/how-to-build-resilience-across-state-and-public-agencies": {
+    "hash": "7307045fbb62eadc"
+   },
+   "https://innovate-us.org/comms/ai-is-a-power-tool-essential-lessons-for-law-enforcement": {
+    "hash": "1bef3c6ba75139de"
+   },
+   "https://innovate-us.org/comms/ai-image-generation-in-law-enforcement": {
+    "hash": "cb63eff728d888fd"
+   },
+   "https://innovate-us.org/comms/dupage-county-ilinois-partners-with-innovateus": {
+    "hash": "8b03e8cf93d0877e"
+   },
+   "https://innovate-us.org/comms/meeting-people-where-they-are": {
+    "hash": "61d7ee27d803c5da"
+   },
+   "https://innovate-us.org/comms/innovating-in-the-public-interest": {
+    "hash": "af9aef0281ae136c"
+   },
+   "https://innovate-us.org/comms/informing-and-influencing-science-and-technology-policy": {
+    "hash": "857c05529d0c1f10"
+   },
+   "https://innovate-us.org/comms/how-to-be-a-public-sector-leader": {
+    "hash": "aa37851a1c738f9d"
+   },
+   "https://innovate-us.org/comms/pas-pilot-with-chat-gpt-in-government": {
+    "hash": "7923c77d201a98ab"
+   },
+   "https://innovate-us.org/comms/uts-journey-from-ai-pilot-to-implementation": {
+    "hash": "7d30c9781bdea0cf"
+   },
+   "https://innovate-us.org/comms/ai-policy-legal-shield": {
+    "hash": "6346f51f62d83f09"
+   },
+   "https://innovate-us.org/comms/building-trust-through-engagement-how-courts-can-responsibly-integrate-ai-in-daily-operations": {
+    "hash": "e7afcdbf59dd70b4"
+   },
+   "https://innovate-us.org/comms/innovate-us-and-salt-lake-city-launch-official-partnership": {
+    "hash": "89c64ce27588e97b"
+   },
+   "https://innovate-us.org/comms/innovateus-utah-ai-training-partnership": {
+    "hash": "12518a6ec6f0e2be"
+   },
+   "https://innovate-us.org/comms/dc-responsible-ai-training-government-workforce": {
+    "hash": "3642b33e4d78e415"
+   },
+   "https://innovate-us.org/comms/delaware-ai-training-state-employees": {
+    "hash": "06133f4759f85471"
+   },
+   "https://innovate-us.org/comms/alabama-innovateus-ai-training-launch": {
+    "hash": "f8127cc7fa6a4f5c"
+   },
+   "https://innovate-us.org/comms/new-york-state-innovateus": {
+    "hash": "1b84a7a66eca7e46"
+   },
+   "https://innovate-us.org/comms/innovateus-marylandoag": {
+    "hash": "9c700e49e4c0622d"
+   },
+   "https://innovate-us.org/comms/issaquah-washington": {
+    "hash": "589dca49fb51a7f0"
+   },
+   "https://innovate-us.org/comms/city-of-sacramento": {
+    "hash": "8ede7231ce44ef3f"
+   },
+   "https://innovate-us.org/comms/mississippi-state": {
+    "hash": "71aa8c4822bd01b2"
+   },
+   "https://innovate-us.org/comms/Ohio-state-cle-announcement": {
+    "hash": "97d8652b3059d823"
+   },
+   "https://innovate-us.org/comms/cambridgema": {
+    "hash": "73078a2ebe4d18af"
+   },
+   "https://innovate-us.org/research": {
+    "hash": "5b53e03ccbcf370e"
+   },
+   "https://innovate-us.org/resources/using-gen-ai": {
+    "hash": "d95ff69a97aba468"
+   },
+   "https://innovate-us.org/resources/designing-ai-policy-projects": {
+    "hash": "aab506adde49870c"
+   },
+   "https://innovate-us.org/resources/designing-ai-projects": {
+    "hash": "e49d1e7c807dc6e7"
+   },
+   "https://innovate-us.org/resources/human-centered-design": {
+    "hash": "325240f2cfdb07a8"
+   },
+   "https://innovate-us.org/resources/ai-for-public-sector-procurement": {
+    "hash": "fccf351e102c061f"
+   }
+  },
+  "workshops.md": {
+   "https://innovate-us.org/powerful-partnerships-august-11": {
+    "hash": "0944d15552a32151"
+   },
+   "https://innovate-us.org/effective-measurement-and-pilots-october-20": {
+    "hash": "1085859f77433e8b"
+   },
+   "https://innovate-us.org/persuasive-memo-writing-september-8": {
+    "hash": "60709308cfc60f70"
+   },
+   "https://innovate-us.org/agile-project-management-september-15": {
+    "hash": "901e2925c12cf3c7"
+   },
+   "https://innovate-us.org/gaining-influnece-getting-buy-in-september-22": {
+    "hash": "3263fe3958fa9dd5"
+   },
+   "https://innovate-us.org/defining-problems-with-people-june-16": {
+    "hash": "5fcf18e44d8b4006"
+   },
+   "https://innovate-us.org/defining-problems-with-data-june-30": {
+    "hash": "930e111ac2f4b008"
+   },
+   "https://innovate-us.org/behavioral-insights-july-28": {
+    "hash": "a5a60a0fae0391a5"
+   },
+   "https://innovate-us.org/killer-memos-december-7": {
+    "hash": "aa4258c4212a5d61"
+   },
+   "https://innovate-us.org/problem-definition-december-14": {
+    "hash": "1c06f905319da40e"
+   },
+   "https://innovate-us.org/equitable-public-engagement-with-technology-december-21": {
+    "hash": "142e72e716875782"
+   },
+   "https://innovate-us.org/killer-memos-effective-memo-writing-january-20": {
+    "hash": "5543c0a23acb0354"
+   },
+   "https://innovate-us.org/what-now-how-the-role-of-public-servant-leader": {
+    "hash": "4292b05fee7e6268"
+   },
+   "https://innovate-us.org/human-centered-design-for-managers-february-1": {
+    "hash": "e60367ee7f8f1e73"
+   },
+   "https://innovate-us.org/equitable-public-engagement-with-technology-february-3": {
+    "hash": "242f41817d229064"
+   },
+   "https://innovate-us.org/killer-memos-effective-memo-writing-february-8": {
+    "hash": "469a9b0db348caaf"
+   },
+   "https://innovate-us.org/data-in-government-february-10": {
+    "hash": "8433c2dc8bbcc02e"
+   },
+   "https://innovate-us.org/group-facilitation-and-conducting-workshops": {
+    "hash": "eaefa603c78e79bc"
+   },
+   "https://innovate-us.org/defining-problems-with-people-human-centered-design-february-24": {
+    "hash": "637b83897dd57dc7"
+   },
+   "https://innovate-us.org/data-experience-diagnostic-results-measures-march-8": {
+    "hash": "e007d8148fe21009"
+   },
+   "https://innovate-us.org/behavioral-insights-march-10": {
+    "hash": "63741a4c7d61e341"
+   },
+   "https://innovate-us.org/data-in-government-march-17": {
+    "hash": "44e5ae174167a319"
+   },
+   "https://innovate-us.org/all-you-wanted-to-know-about-artificial-intelligence-and-were-afraid-to-ask": {
+    "hash": "3a5f3609aa270545"
+   },
+   "https://innovate-us.org/fast-field-scanning-and-rapid-evidence-review-march-24": {
+    "hash": "cfe795571374a613"
+   },
+   "https://innovate-us.org/problem-definition-april-12": {
+    "hash": "703a9365d15871dc"
+   },
+   "https://innovate-us.org/behavioral-insights-april-14": {
+    "hash": "d682713e92f6c87e"
+   },
+   "https://innovate-us.org/innovation-101-april-21": {
+    "hash": "9cb3742e36178044"
+   },
+   "https://innovate-us.org/sustainable-neighborhoods-network-april-26": {
+    "hash": "35f9f36bcb913fa1"
+   },
+   "https://innovate-us.org/how-to-create-and-cultivate-a-culture-of-innovation-may-5": {
+    "hash": "5814893c5d6613dc"
+   },
+   "https://innovate-us.org/innovation-101-may-19": {
+    "hash": "beebfb93e6bcf153"
+   },
+   "https://innovate-us.org/community-engagement-a-case-study-and-conversation-september-28": {
+    "hash": "6d6d228a718115c6"
+   },
+   "https://innovate-us.org/behavioral-insights-july28": {
+    "hash": "92eeca2614e98c4e"
+   },
+   "https://innovate-us.org/hacking-bureaucracy-october-6": {
+    "hash": "def706af8b7c1d30"
+   },
+   "https://innovate-us.org/creating-a-performance-context-with-outcomes": {
+    "hash": "8b60cb53c00c5d66"
+   },
+   "https://innovate-us.org/results-framework-getting-important-work-done": {
+    "hash": "5d09aee5e0f77080"
+   },
+   "https://innovate-us.org/defining-your-problem-february-2": {
+    "hash": "a9e6465686d46a44"
+   },
+   "https://innovate-us.org/human-centered-design-february-21": {
+    "hash": "ced83ba99d76932c"
+   },
+   "https://innovate-us.org/thinking-with-data-leveraging-analytics-to-better-define-and-solve-problems": {
+    "hash": "2712eda396bddf4f"
+   },
+   "https://innovate-us.org/conducting-effective-and-equitable-community-engagement-march-16": {
+    "hash": "58db0380fc155a95"
+   },
+   "https://innovate-us.org/using-rapid-evidence-review-to-find-solutions-in-government": {
+    "hash": "0bd9677bf4ea36d4"
+   },
+   "https://innovate-us.org/using-behavioral-insights-for-the-public-sector-april-13": {
+    "hash": "48abf17b7da241cc"
+   },
+   "https://innovate-us.org/making-the-most-of-new-technologies-while-avoiding-the-risks-and-pitfalls": {
+    "hash": "da3fb877340e8c78"
+   },
+   "https://innovate-us.org/creating-powerful-partnerships": {
+    "hash": "2273987bd44e9355"
+   },
+   "https://innovate-us.org/what-the-heck-is-chat-gpt-how-generative-ai-will-impact-government": {
+    "hash": "64a10b246f9d1cff"
+   },
+   "https://innovate-us.org/persuasive-memo-writing-june-8": {
+    "hash": "7351d6f3804a9f01"
+   },
+   "https://innovate-us.org/evaluating-projects-surveys-and-social-auditing": {
+    "hash": "818a328d77473543"
+   },
+   "https://innovate-us.org/how-to-write-a-generative-ai-policy-for-your-jurisdiction": {
+    "hash": "7a6eb882cf6663bf"
+   },
+   "https://innovate-us.org/ai-in-government-bring-your-questions-we-ve-got-answers": {
+    "hash": "3e211f0beee42f84"
+   },
+   "https://innovate-us.org/the-future-of-work-challenges-and-opportunities-for-the-public-sector": {
+    "hash": "d1f0c6c71cd322ea"
+   },
+   "https://innovate-us.org/recoding-america-why-government-is-failing-in-the-digital-age-and-how-we-can-do-better": {
+    "hash": "e5fff9cd05cd6a9c"
+   },
+   "https://innovate-us.org/modernizing-unemployment-benefits-a-hands-on-workshop-for-states": {
+    "hash": "fa06dd7c84cf77d7"
+   },
+   "https://innovate-us.org/to-post-or-not-to-post-the-highs-and-lows-of-government-social-media": {
+    "hash": "13fc056910ad3d3f"
+   },
+   "https://innovate-us.org/program-evaluation-series-understanding-program-evaluation-essentials": {
+    "hash": "c9de505411f0c4d1"
+   },
+   "https://innovate-us.org/program-evaluation-series-navigating-stakeholder-and-community-engagement-in-program-evaluation": {
+    "hash": "eb75a66b536ae5e4"
+   },
+   "https://innovate-us.org/program-evaluation-series-crafting-logic-models-and-developing-indicators": {
+    "hash": "a086f2d3b8410cbd"
+   },
+   "https://innovate-us.org/data-series-the-science-of-data-questions-and-exploring-data-sources": {
+    "hash": "a3e109f96afa11e5"
+   },
+   "https://innovate-us.org/data-series-an-introduction-to-data-and-its-reuse": {
+    "hash": "054c46b5cbf8406a"
+   },
+   "https://innovate-us.org/data-series-data-collaboration-and-governance": {
+    "hash": "436fab8e89a84e6e"
+   },
+   "https://innovate-us.org/human-centered-design-series-introduction-to-human-centered-design-for-the-public-sector": {
+    "hash": "ba116ec773782487"
+   },
+   "https://innovate-us.org/human-centered-design-series-putting-the-5-key-phases-into-action": {
+    "hash": "3c9ef3c4fa38f1b8"
+   },
+   "https://innovate-us.org/human-centered-design-series-human-centered-design-in-government": {
+    "hash": "903f200008ad2b5c"
+   },
+   "https://innovate-us.org/an-introduction-to-ai-for-the-public-sector": {
+    "hash": "994c0da2684d29f7"
+   },
+   "https://innovate-us.org/an-ethics-ecosystem-for-ai-and-big-data-why-what-how": {
+    "hash": "0b8a5cd147d63ba5"
+   },
+   "https://innovate-us.org/generative-ai-policy-for-your-jurisdiction": {
+    "hash": "03d4c6de95edee71"
+   },
+   "https://innovate-us.org/what-works-using-tools-to-find-solutions-to-public-policy-problems": {
+    "hash": "cd6798e12b966468"
+   },
+   "https://innovate-us.org/bringing-ai-and-tech-talent-into-government": {
+    "hash": "5af36713ae7cd4d8"
+   },
+   "https://innovate-us.org/how-to-use-generative-ai-in-government-text-tools": {
+    "hash": "50e7c06dc393777a"
+   },
+   "https://innovate-us.org/how-to-use-generative-ai-in-government-image-tools": {
+    "hash": "6e20a33c9a4ed472"
+   },
+   "https://innovate-us.org/how-to-be-a-responsible-ai-evangelist-for-your-state": {
+    "hash": "3d3ab163b2e9b2bf"
+   },
+   "https://innovate-us.org/redesigning-organizations-moving-towards-collaborative-decision-making": {
+    "hash": "959614bf9466ba10"
+   },
+   "https://innovate-us.org/empowering-data-quality-a-metrics-based-approach-for-agency-excellence": {
+    "hash": "85e0622d3e6b5e03"
+   },
+   "https://innovate-us.org/make-bureaucracy-work-for-you": {
+    "hash": "1fb03b2d059bb724"
+   },
+   "https://innovate-us.org/trends-in-ai-and-the-impact-for-the-public-sector-feb-13": {
+    "hash": "f297f2d246705f67"
+   },
+   "https://innovate-us.org/using-artificial-intelligence-to-de-jargon-government-language": {
+    "hash": "a02a26595027c726"
+   },
+   "https://innovate-us.org/how-to-apply-human-centered-design-to-government-ai-projects-": {
+    "hash": "97cfa2c8beaa230f"
+   },
+   "https://innovate-us.org/how-to-use-generative-ai-in-government-text-tools-jan-24": {
+    "hash": "d37ccbf0b8377ea5"
+   },
+   "https://innovate-us.org/how-to-use-generative-ai-in-government-image-tools-jan-31": {
+    "hash": "952eec5558d16b1b"
+   },
+   "https://innovate-us.org/what-you-need-to-know-about-writing-a-prompt-for-ai-tools": {
+    "hash": "a79afc7f7172749d"
+   },
+   "https://innovate-us.org/industry-series-learn-to-use-open-ais-gpt-tools-in-the-public-sector": {
+    "hash": "3ad730d555eeb0eb"
+   },
+   "https://innovate-us.org/industry-series-using-ai-for-intelligent-document-processing": {
+    "hash": "868330e734ef4965"
+   },
+   "https://innovate-us.org/knowledge-management-strategies-how-to-learn-from-the-past-and-invest-in-your-future-march-20": {
+    "hash": "5c163b0e946cd878"
+   },
+   "https://innovate-us.org/industry-series-using-ai-to-enhance-government-services-and-operations": {
+    "hash": "3f5b4acb327dcd92"
+   },
+   "https://innovate-us.org/industry-series-learning-to-use-google-s-ai-powered-research-and-writing-tools-in-your-work": {
+    "hash": "ae717250965763b1"
+   },
+   "https://innovate-us.org/government-and-higher-education-partnering-for-ai-success": {
+    "hash": "0a329f78bc1a2908"
+   },
+   "https://innovate-us.org/all-your-ai-questions-answered": {
+    "hash": "4353dc65dbd1f30d"
+   },
+   "https://innovate-us.org/towards-deep-listening-rethinking-public-engagement-through-generative-ai": {
+    "hash": "7cd517cd3e0e0656"
+   },
+   "https://innovate-us.org/creating-a-culture-of-digital-accessibility-through-a-role-based-approach": {
+    "hash": "57fe378760fb6982"
+   },
+   "https://innovate-us.org/guidelines-for-promoting-privacy-in-facial-recognition-technology-": {
+    "hash": "f15f2f26d2bf76b1"
+   },
+   "https://innovate-us.org/applying-trauma-informed-design-to-improve-government-services": {
+    "hash": "06a9f2e4bfb4eade"
+   },
+   "https://innovate-us.org/building-successful-public-private-partnerships": {
+    "hash": "dbf1564d72baae57"
+   },
+   "https://innovate-us.org/how-to-build-and-operate-a-world-class-government-innovation-lab": {
+    "hash": "a48c2f48cd412f68"
+   },
+   "https://innovate-us.org/the-art-and-science-of-civic-entrepreneurship": {
+    "hash": "e247d3280ccede9a"
+   },
+   "https://innovate-us.org/questions-and-answers-using-research-knowledge-to-support-policy-and-practices": {
+    "hash": "0f1b070a918ac9dd"
+   },
+   "https://innovate-us.org/emerging-technologies-and-the-future-of-work": {
+    "hash": "57d435ddb988dbd9"
+   },
+   "https://innovate-us.org/evaluating-effectiveness-and-efficiency-through-benefit-cost-cost-effectiveness-and-risk-analyses": {
+    "hash": "c931c380c26a9d1b"
+   },
+   "https://innovate-us.org/democratizing-data-discovering-data-use-and-value-for-research-and-policy": {
+    "hash": "2ef9f5c02b884d26"
+   },
+   "https://innovate-us.org/artificial-intelligence-in-local-government-case-studies-from-government-leaders-and-innovators": {
+    "hash": "c8fb2fd6c8752723"
+   },
+   "https://innovate-us.org/using-behavioral-science-to-revolutionize-policy-making-and-service-delivery": {
+    "hash": "3ed67272ce85aebc"
+   },
+   "https://innovate-us.org/using-ai-to-improve-government-services-and-benefits-delivery": {
+    "hash": "e2c73670eeb96ed5"
+   },
+   "https://innovate-us.org/exploring-the-potential-of-ai-for-government-procurement-processes": {
+    "hash": "081532a8d56af754"
+   },
+   "https://innovate-us.org/mastering-d-x-de-risking-digital-transformation-by-focusing-on-the-right-problem": {
+    "hash": "cb4e2b361e404328"
+   },
+   "https://innovate-us.org/incorporating-design-collective-imagination-and-future-speculation-in-public-sector-work": {
+    "hash": "00b037639af2b050"
+   },
+   "https://innovate-us.org/ailgn-ais-impact-on-resident-engagement": {
+    "hash": "e23416852bb4845a"
+   },
+   "https://innovate-us.org/delivering-data-science-projects-in-government": {
+    "hash": "1ab1aef4f62653e7"
+   },
+   "https://innovate-us.org/debiasing-decision-making-in-government": {
+    "hash": "8f34dc4845c8b88f"
+   },
+   "https://innovate-us.org/human-centered-design-in-government-from-idea-to-implementation": {
+    "hash": "58cc31b6a5bde69e"
+   },
+   "https://innovate-us.org/using-behavioral-insights-to-design-effective-communications": {
+    "hash": "528676f6a566b8ee"
+   },
+   "https://innovate-us.org/interactive-workshop-producing-better-ai-results-through-prompt-engineering": {
+    "hash": "408dd6fde555e14b"
+   },
+   "https://innovate-us.org/applying-the-opportunity-solution-tree-framework-in-government-to-drive-towards-better-outcomes": {
+    "hash": "75cabe6b76e6491b"
+   },
+   "https://innovate-us.org/public-engagement-and-institutional-listening-through-generative-ai": {
+    "hash": "49395f4e664c463b"
+   },
+   "https://innovate-us.org/developing-an-ethics-ecosystem-for-ai-and-big-data": {
+    "hash": "14a2f4872aa2f428"
+   },
+   "https://innovate-us.org/how-to-bring-tech-and-ai-talent-into-government": {
+    "hash": "10b9ac1f3e74324c"
+   },
+   "https://innovate-us.org/private-innovation-in-the-public-interest-triumphs-and-disasters-when-companies-engage-with-public-agencies": {
+    "hash": "e9ab31f0b8c4c20e"
+   },
+   "https://innovate-us.org/private-innovation-in-the-public-interest-turning-problems-into-opportunities-for-corporate-engagement": {
+    "hash": "8adb5a1521962a2b"
+   },
+   "https://innovate-us.org/private-innovation-in-the-public-interest-moving-beyond-corporate-engagement-to-sustained-initiatives": {
+    "hash": "1afe11d34c4a12ce"
+   },
+   "https://innovate-us.org/how-and-why-to-form-new-collaborative-relationships-to-tackle-civic-challenges": {
+    "hash": "dcbc7a4951008485"
+   },
+   "https://innovate-us.org/a-tale-of-two-generative-ai-use-cases": {
+    "hash": "4131bf6c2b08143d"
+   },
+   "https://innovate-us.org/data-quality-and-management-for-the-public-sector": {
+    "hash": "e214eabec031d06f"
+   },
+   "https://innovate-us.org/a-state-based-approach-generative-artificial-intelligence-learning-from-new-jersey": {
+    "hash": "d48ecbc1cf6ea5ff"
+   },
+   "https://innovate-us.org/ai-snake-oil-what-artificial-intelligence-can-do-what-it-can-t-and-how-to-tell-the-difference": {
+    "hash": "46ea009f8429d2be"
+   },
+   "https://innovate-us.org/policy-analysis-for-public-professionals": {
+    "hash": "6f7286381d093ebf"
+   },
+   "https://innovate-us.org/equity-analysis-for-public-policy-and-programs": {
+    "hash": "4a8028db0cdd8d13"
+   },
+   "https://innovate-us.org/results-framework-executing-change-and-delivering-results": {
+    "hash": "162b5a926a03ec87"
+   },
+   "https://innovate-us.org/protecting-the-digital-frontier-lessons-in-cybersecurity-from-the-public-sector": {
+    "hash": "25cfdeaccf862e8a"
+   },
+   "https://innovate-us.org/conducting-effective-and-equitable-community-engagement": {
+    "hash": "c25f81e554b84532"
+   },
+   "https://innovate-us.org/driving-uptake-of-government-services-through-human-centered-marketing-and-communication": {
+    "hash": "55a6d8f55fabdfc0"
+   },
+   "https://innovate-us.org/accessing-ai-safely-setting-up-an-ai-sandbox": {
+    "hash": "ca678fab56ba267f"
+   },
+   "https://innovate-us.org/crisis-engineering-for-public-officials": {
+    "hash": "f9335aa07213bcfa"
+   },
+   "https://innovate-us.org/data-storytelling-and-visualization": {
+    "hash": "dd9b14789cc103e9"
+   },
+   "https://innovate-us.org/planning-for-success-a-behavioral-science-approach-to-implementation": {
+    "hash": "47dfaabf12c98bba"
+   },
+   "https://innovate-us.org/bridging-the-talent-gap-recruiting-and-integrating-tech-talent-in-government": {
+    "hash": "34671060fe48b536"
+   },
+   "https://innovate-us.org/scaling-ai-adoption-in-the-public-sector-lessons-from-utah-s-journey-from-pilot-to-implementation": {
+    "hash": "ae371c33da77a35b"
+   },
+   "https://innovate-us.org/better-government-for-all-a-practical-introduction-to-entity-resolution-with-ai": {
+    "hash": "9e37d1e92aee6330"
+   },
+   "https://innovate-us.org/understanding-and-shaping-organizational-culture-a-guide-to-driving-change": {
+    "hash": "ada9811c364c1e0d"
+   },
+   "https://innovate-us.org/the-role-of-academic-impact-labs-for-public-innovation-stories-of-ai-innovation-from-stanfords-reg-lab-": {
+    "hash": "4915d52dfa5d4702"
+   },
+   "https://innovate-us.org/adopting-the-product-model-in-the-public-sector-introduction-to-the-product-model": {
+    "hash": "63e61cab0b0e0327"
+   },
+   "https://innovate-us.org/implementing-ai-responsibly-in-the-public-sector-insights-from-colorado-s-ai-case-inventory-and-pilot": {
+    "hash": "8137e2b45f3cd1f5"
+   },
+   "https://innovate-us.org/putting-outcomes-first-in-government-it": {
+    "hash": "bae92d7f178acb0f"
+   },
+   "https://innovate-us.org/executing-change-part-1-introduction-to-the-results-framework": {
+    "hash": "e5a8b7d8486f4397"
+   },
+   "https://innovate-us.org/executing-change-part-2-applying-the-results-framework": {
+    "hash": "cba8f2594d5c9433"
+   },
+   "https://innovate-us.org/ending-homelessness-together-leveraging-data-and-collaboration-for-lasting-solutions": {
+    "hash": "33f68e5d7ed6cf0a"
+   },
+   "https://innovate-us.org/writing-smarter-with-ai-digital-assistants-for-enhanced-reading-and-writing": {
+    "hash": "83a3454bb7e0f183"
+   },
+   "https://innovate-us.org/gaming-the-reading-gap-gamified-ai-tools-for-literacy-development": {
+    "hash": "c1183c55f6a1486f"
+   },
+   "https://innovate-us.org/interactive-reading-intelligence-personalizing-reading-comprehension-with-language-models": {
+    "hash": "8fcefc5bb939fe68"
+   },
+   "https://innovate-us.org/reading-out-loud-growing-strong-ai-tools-for-fluency-development": {
+    "hash": "edbedaa21b52855e"
+   },
+   "https://innovate-us.org/reading-challenges-revealed-ai-innovation-in-dyslexia-assessment": {
+    "hash": "44121e16ab0e44e9"
+   },
+   "https://innovate-us.org/smart-literacy-instruction-using-ai-and-speech-recognition-to-teach-reading-instructor": {
+    "hash": "32038f4fd91c3fff"
+   },
+   "https://innovate-us.org/reading-together-with-ai-tools-for-parent-led-learning": {
+    "hash": "c9aff625a80236d7"
+   },
+   "https://innovate-us.org/from-plans-to-preparedness-using-gen-ai-as-a-practice-partner-in-the-public-sector": {
+    "hash": "3eea2fdf89b5e982"
+   },
+   "https://innovate-us.org/power-to-the-public-making-government-work-through-people-first-innovation": {
+    "hash": "f03b0379672f725a"
+   },
+   "https://innovate-us.org/understanding-identifying-and-addressing-administrative-burden": {
+    "hash": "9056c59bfc4f4096"
+   },
+   "https://innovate-us.org/building-inclusive-climate-resilience-with-human-centered-design-in-government": {
+    "hash": "77ae9547e41f82be"
+   },
+   "https://innovate-us.org/leading-change-rethinking-leadership-for-institutional-transformation": {
+    "hash": "ba6c7712b35e2c50"
+   },
+   "https://innovate-us.org/opportunities-for-practical-federalism": {
+    "hash": "a57242cb8cae0df8"
+   },
+   "https://innovate-us.org/del-big-data-a-la-ia-liderazgo-para-una-transicion-digital-responsable-en-el-sector-publico": {
+    "hash": "98dae0ce3b0b5990"
+   },
+   "https://innovate-us.org/diseno-participativo-de-servicios-publicos-con-apoyo-de-inteligencia-artificial": {
+    "hash": "46fb4b724cc46cd6"
+   },
+   "https://innovate-us.org/diseno-de-servicios-publicos-y-el-uso-estrategico-de-la-ia-generativa-public-service-design-and-the-strategic-use-of-generative-ai": {
+    "hash": "efa9c72a0b817291"
+   },
+   "https://innovate-us.org/como-redactar-una-politica-de-ia-generativa-para-tu-jurisdiccion-how-to-write-a-generative-ai-policy-for-your-jurisdiction": {
+    "hash": "39a89a561be6a1f6"
+   },
+   "https://innovate-us.org/innovating-in-the-public-interest-winning-early": {
+    "hash": "190fea2452f24b3c"
+   },
+   "https://innovate-us.org/learning-and-pivoting": {
+    "hash": "d5fb5cc696dc2ca5"
+   },
+   "https://innovate-us.org/innovating-in-the-public-interest-growing": {
+    "hash": "43a6e2ce1fa8dc8e"
+   },
+   "https://innovate-us.org/innovating-in-the-public-interest-scaling": {
+    "hash": "3d0990223f94955d"
+   },
+   "https://innovate-us.org/starting-with-curiosity-a-beginner-s-guide-for-public-servants": {
+    "hash": "d81c3e4888c86f94"
+   },
+   "https://innovate-us.org/lessons-in-human-centered-design-in-government-the-cancer-moonshot-story": {
+    "hash": "6f27c406a3df60db"
+   },
+   "https://innovate-us.org/making-tech-procurement-easier-a-simple-tool-to-improve-government-solicitations": {
+    "hash": "def58501bb129178"
+   },
+   "https://innovate-us.org/from-policy-to-practice-pennsylvania-s-pilot-with-chat-gpt-in-government": {
+    "hash": "4a4a771013c916a7"
+   },
+   "https://innovate-us.org/navigating-tech-governance-in-2025-policy-procurement-and-ai": {
+    "hash": "37f2cca1c6083110"
+   },
+   "https://innovate-us.org/governing-through-uncertainty-using-data-digital-tools-and-generative-ai-to-strengthen-public-service": {
+    "hash": "8683ce9d3c33ce81"
+   },
+   "https://innovate-us.org/leading-with-confidence-helping-your-team-navigate-ai-in-public-service": {
+    "hash": "ba47e782fc943d25"
+   },
+   "https://innovate-us.org/ai-prompts-unleashed-transforming-the-effectiveness-and-efficiency-of-your-policy-analysis-program-evaluation-and-community-engagement": {
+    "hash": "3abbd6e9b5bf3a50"
+   },
+   "https://innovate-us.org/should-you-be-a-public-sector-leader": {
+    "hash": "da23689e745aef87"
+   },
+   "https://innovate-us.org/working-together-better-using-behavioral-science-to-strengthen-team-dynamics": {
+    "hash": "dc457da07eb4a02f"
+   },
+   "https://innovate-us.org/ai-and-the-future-of-public-education-a-briefing-for-state-and-local-leaders": {
+    "hash": "08d7b2a9fee4e161"
+   },
+   "https://innovate-us.org/from-vision-to-implementation-ai-for-principals-and-school-boards": {
+    "hash": "a8d0949fea03fe80"
+   },
+   "https://innovate-us.org/teaching-with-ai-real-stories-from-the-classroom": {
+    "hash": "d56450e870e4e26a"
+   },
+   "https://innovate-us.org/ai-for-family-advocacy-and-learning-making-individualized-education-plans-accessible": {
+    "hash": "89151e41b2041b8f"
+   },
+   "https://innovate-us.org/community-engagement-for-public-professionals-overview": {
+    "hash": "1b80bcc51720b5df"
+   },
+   "https://innovate-us.org/community-engagement-for-public-professionals-interviews": {
+    "hash": "531ee119ff3bb277"
+   },
+   "https://innovate-us.org/community-engagement-for-public-professionals-focus-groups": {
+    "hash": "1d3b72b1428325fa"
+   },
+   "https://innovate-us.org/community-engagement-for-public-professionals-surveys": {
+    "hash": "c70aadffec88cffd"
+   },
+   "https://innovate-us.org/community-engagement-for-public-professionals-communicating-scientific-and-technical-information-to-policymakers-and-the-public": {
+    "hash": "7a1847a8d0e9c7de"
+   },
+   "https://innovate-us.org/generative-ai-for-public-sector-communicators-tools-ethics-and-best-practices": {
+    "hash": "e684a9318cb54702"
+   },
+   "https://innovate-us.org/leading-through-reform-strategies-to-engage-resistant-teams": {
+    "hash": "ae11c5fd48fcf8d0"
+   },
+   "https://innovate-us.org/making-digital-services-accessible-why-inclusive-design-matters-for-everyone": {
+    "hash": "1165e0ad2651ab40"
+   },
+   "https://innovate-us.org/building-better-access-portland-s-gen-ai-pilot-for-smarter-permitting-appointments": {
+    "hash": "c49a555584de4320"
+   },
+   "https://innovate-us.org/ai-regulation-across-borders-who-s-setting-the-rules-and-why-it-matters": {
+    "hash": "4730404acb2a8fcf"
+   },
+   "https://innovate-us.org/chatbots-in-public-service-responsible-design-and-use": {
+    "hash": "d34d13dc5d702230"
+   },
+   "https://innovate-us.org/making-homelessness-rare-and-brief-lessons-from-the-built-for-zero-backbone-strategy": {
+    "hash": "7dd879590f29e9e1"
+   },
+   "https://innovate-us.org/how-to-ensure-successful-ai-adoption-making-vendors-accountable-and-trustworthy": {
+    "hash": "c0d5389d380bc7de"
+   },
+   "https://innovate-us.org/designing-ai-with-humans-in-mind-insights-on-inclusion-productivity-and-strategy": {
+    "hash": "8ddeec08aeb30c00"
+   },
+   "https://innovate-us.org/ai-in-action-use-cases-and-capabilities-in-law-enforcement": {
+    "hash": "073e70b204f5a28c"
+   },
+   "https://innovate-us.org/ai-fundamentals-for-public-safety": {
+    "hash": "011c3400a0a1799c"
+   },
+   "https://innovate-us.org/ai-policy-development": {
+    "hash": "0ea0abd0ad906478"
+   },
+   "https://innovate-us.org/stakeholder-engagement-in-ai-implementation": {
+    "hash": "64d46fd3ed270711"
+   },
+   "https://innovate-us.org/unlocking-the-power-of-body-worn-camera-data-with-ai": {
+    "hash": "07e3c037ed6bb0ba"
+   },
+   "https://innovate-us.org/predictive-policing-and-algorithmic-bias": {
+    "hash": "99bda467505971a9"
+   },
+   "https://innovate-us.org/facial-recognition-applications-risks-and-limits": {
+    "hash": "3be63d45c6bc5be8"
+   },
+   "https://innovate-us.org/welcome-to-amplify-strategy-skills-and-the-stakes-of-public-communication-today": {
+    "hash": "156a7030445d6833"
+   },
+   "https://innovate-us.org/ai-101-for-communicators-what-you-need-to-know": {
+    "hash": "5bf9258e04d40262"
+   },
+   "https://innovate-us.org/ai-assisted-writing-lessons-from-the-field": {
+    "hash": "99c676068d920d9f"
+   },
+   "https://innovate-us.org/telling-public-stories-with-data": {
+    "hash": "4da15a829f56be0c"
+   },
+   "https://innovate-us.org/explaining-public-service-strategies-for-clear-credible-communication": {
+    "hash": "c642effb6bfaad8a"
+   },
+   "https://innovate-us.org/why-public-engagement-why-ai": {
+    "hash": "f595218330397b1a"
+   },
+   "https://innovate-us.org/designing-smarter-engagement-with-ai": {
+    "hash": "09101bcf18769a37"
+   },
+   "https://innovate-us.org/different-ai-horses-for-different-courses-matching-tools-to-purpose": {
+    "hash": "70e1b7128848c88f"
+   },
+   "https://innovate-us.org/defining-problems-with-the-public": {
+    "hash": "16462c9f9935e08c"
+   },
+   "https://innovate-us.org/solving-problems-with-the-public": {
+    "hash": "638fe36cf25b583b"
+   },
+   "https://innovate-us.org/co-creating-with-the-multi-lingual-communities": {
+    "hash": "7f8ec78452cf6463"
+   },
+   "https://innovate-us.org/listening-to-the-public-with-ai": {
+    "hash": "57f7dbc00f179c64"
+   },
+   "https://innovate-us.org/citizen-assemblies-and-ai": {
+    "hash": "14cc6261cd5a60d7"
+   },
+   "https://innovate-us.org/deliberating-with-the-public": {
+    "hash": "b6864867b6c1a235"
+   },
+   "https://innovate-us.org/from-bureaucracy-to-vitality-transforming-public-organizations": {
+    "hash": "0227923ea91e2328"
+   },
+   "https://innovate-us.org/future-ready-government-building-resilience-across-state-and-public-agencies": {
+    "hash": "99823b8e757fb130"
+   },
+   "https://innovate-us.org/by-the-people-for-the-people-with-the-people-design-for-government": {
+    "hash": "37c7e9b6ded5abd3"
+   },
+   "https://innovate-us.org/avoiding-the-government-communication-trap": {
+    "hash": "b75db8a4bf1f017e"
+   },
+   "https://innovate-us.org/ux-in-government-how-to-hire-build-skills-and-grow-capacity": {
+    "hash": "30b9712803adcf34"
+   },
+   "https://innovate-us.org/beyond-translation-human-centered-language-access-with-ai": {
+    "hash": "71fb6f33b912409d"
+   },
+   "https://innovate-us.org/ai-in-police-operations": {
+    "hash": "d1d385b58e6b01d3"
+   },
+   "https://innovate-us.org/inviting-public-comments-summarizing-public-comments-responding-to-public-comments": {
+    "hash": "4c7f24eb25a7422c"
+   },
+   "https://innovate-us.org/human-in-the-loop-keeping-people-at-the-center-of-ai": {
+    "hash": "24c6573f602c0ead"
+   },
+   "https://innovate-us.org/leveraging-artificial-intelligence-to-enroll-in-federal-and-state-benefits": {
+    "hash": "a0e1f0b8940c36a2"
+   },
+   "https://innovate-us.org/a-model-for-state-government-operators-colorados-governors-office-of-operations": {
+    "hash": "89f5670f285cd157"
+   },
+   "https://innovate-us.org/hiring-reform-with-humans-at-the-center-lessons-from-st-louis-and-san-francisco": {
+    "hash": "8cdc99003115d134"
+   },
+   "https://innovate-us.org/smarter-ai-procurement-lessons-pitfalls-and-tools-for-public-sector-leaders": {
+    "hash": "1dc8a30f784b99fa"
+   },
+   "https://innovate-us.org/smart-data-fair-cities-evidence-based-approaches-to-city-management": {
+    "hash": "5a2d10c70ed1bec8"
+   },
+   "https://innovate-us.org/what-gets-measured-gets-done-unlocking-city-level-health-data-for-smarter-decisions": {
+    "hash": "204679f2ac8e4953"
+   },
+   "https://innovate-us.org/building-a-better-conversation-the-engaged-california-model": {
+    "hash": "5e6a7ee90d1323f9"
+   },
+   "https://innovate-us.org/effective-communication-for-the-public-good": {
+    "hash": "56dcbc1cf5c6493b"
+   },
+   "https://innovate-us.org/thinking-like-a-reporter-what-makes-news": {
+    "hash": "f9aee2e5e0279e6e"
+   },
+   "https://innovate-us.org/welcome-to-the-prompting-lab-a-practice-space-for-public-sector-ai-use": {
+    "hash": "00456434963426e6"
+   },
+   "https://innovate-us.org/using-generative-ai-to-improve-everyday-workflows-for-public-professionals": {
+    "hash": "154031dd7bb21e51"
+   },
+   "https://innovate-us.org/prediction-isnt-intelligence-how-predictive-models-really-work-in-government": {
+    "hash": "37825fe0af3ed267"
+   },
+   "https://innovate-us.org/how-not-to-buy-stupid-ai-a-practical-guide-to-evaluating-ai-products-and-tools": {
+    "hash": "18b520a3962280de"
+   },
+   "https://innovate-us.org/regulating-algorithms-what-governments-around-the-world-are-doingand-what-public-servants-should-know": {
+    "hash": "dad4623444ad63a9"
+   },
+   "https://innovate-us.org/how-governments-are-buying-ai-now-opportunities-risks-and-leverage": {
+    "hash": "09e4ba47649c5b7e"
+   },
+   "https://innovate-us.org/what-is-public-ai-and-why-it-matters": {
+    "hash": "061b98a204fb3725"
+   },
+   "https://innovate-us.org/the-public-option-rethinking-ai-infrastructure-for-the-common-good": {
+    "hash": "c3728540107d4780"
+   },
+   "https://innovate-us.org/state-and-local-pathways-to-building-and-buying-public-ai": {
+    "hash": "db6c068e8fc61de8"
+   },
+   "https://innovate-us.org/ai-sovereignty-sweden-switzerland-and-beyond": {
+    "hash": "a9eee24e1a110d2c"
+   },
+   "https://innovate-us.org/governing-and-funding-public-ai-standards-oversight-and-sustainable-investment": {
+    "hash": "65982e623306974c"
+   },
+   "https://innovate-us.org/reimagining-public-institutions-rethinking-leadership-for-organizational-transformation": {
+    "hash": "e3835c1fae06fd0f"
+   },
+   "https://innovate-us.org/from-expertise-to-impact-a-practical-guide-to-informing-and-influencing-policy": {
+    "hash": "ed2b5e5112a81332"
+   },
+   "https://innovate-us.org/open-data-as-a-foundation-for-ai-innovation": {
+    "hash": "b80669609d70f07a"
+   },
+   "https://innovate-us.org/building-ai-ready-open-data": {
+    "hash": "b01f07d93623f0f6"
+   },
+   "https://innovate-us.org/leveraging-ai-to-use-open-data-a-city-of-boston-case": {
+    "hash": "d4ef094270054b09"
+   },
+   "https://innovate-us.org/making-sense-of-ai-for-public-transportation-a-practical-introduction-for-transit-teams": {
+    "hash": "44f3560e4b3f8317"
+   },
+   "https://innovate-us.org/strengthening-safety-how-transit-professionals-use-ai-enhanced-monitoring-and-prevention": {
+    "hash": "66e43d59d930cf07"
+   },
+   "https://innovate-us.org/enhancing-operations-using-ai-assisted-forecasting-and-optimization-to-support-better-decisions": {
+    "hash": "6658b8c4c31b5120"
+   },
+   "https://innovate-us.org/planning-better-mobility-using-ai-insights-to-support-equitable-long-term-transit-decisions": {
+    "hash": "95c3f68eb8437c91"
+   },
+   "https://innovate-us.org/designing-rider-experience-human-led-service-improved-through-ai-supported-tools": {
+    "hash": "3bbf7c0b4ab9c82f"
+   },
+   "https://innovate-us.org/designing-with-people-foundations-of-human-centered-design-in-the-public-sector": {
+    "hash": "9d9a781b6a31cc6c"
+   },
+   "https://innovate-us.org/from-insight-to-action-prototyping-and-testing-public-solutions": {
+    "hash": "70302b37b1942ba8"
+   },
+   "https://innovate-us.org/designing-with-new-tools-using-ai-to-support-human-centered-service-design": {
+    "hash": "083692d424c4c6cf"
+   },
+   "https://innovate-us.org/drafting-and-reviewing-rfps-using-ai-to-improve-clarity-and-consistency": {
+    "hash": "7a146be55e0ea088"
+   },
+   "https://innovate-us.org/analyzing-bids-and-promoting-fairness-in-evaluation": {
+    "hash": "bc710669bb71e046"
+   },
+   "https://innovate-us.org/monitoring-contracts-using-ai-to-strengthen-oversight-and-accountability": {
+    "hash": "4e33a07434a6218d"
+   },
+   "https://innovate-us.org/ai-101-for-human-services-leaders": {
+    "hash": "a94ed6ba7595e3c4"
+   },
+   "https://innovate-us.org/responsible-ai-in-practice": {
+    "hash": "e54ae160c69fbcb7"
+   },
+   "https://innovate-us.org/simpler-services-stronger-access-designing-inclusive-systems-with-ai": {
+    "hash": "e5127067e48f9b37"
+   },
+   "https://innovate-us.org/the-identity-challenge-tackling-user-disambiguation-and-data-integration-across-programs": {
+    "hash": "b3d16cb1208dee5b"
+   },
+   "https://innovate-us.org/co-designing-with-communities-building-ai-tools-with-residents-and-frontline-staff": {
+    "hash": "40dd41d6d3deb3bf"
+   },
+   "https://innovate-us.org/evaluating-accessibility-at-scale-using-ai-assisted-tools-responsibly": {
+    "hash": "8f93eebcd8387488"
+   },
+   "https://innovate-us.org/from-findings-to-fixes-improving-accessibility-in-public-digital-services": {
+    "hash": "e6dc7957659d40c6"
+   },
+   "https://innovate-us.org/sustaining-accessibility-governance-accountability-and-continuous-improvement": {
+    "hash": "574be6124d4dbeaf"
+   },
+   "https://innovate-us.org/power-place-ai": {
+    "hash": "0e18855fb6c68e6d"
+   },
+   "https://innovate-us.org/beyond-displacement-building-an-ai-ready-workforce": {
+    "hash": "64b2728521fff22a"
+   },
+   "https://innovate-us.org/invisible-barriers": {
+    "hash": "9da8de08e3f82252"
+   },
+   "https://innovate-us.org/equity-access-and-public-trust-designing-inclusive-ai-literacy-policies": {
+    "hash": "1fd2a9ec44449f65"
+   },
+   "https://innovate-us.org/from-pilots-to-systems-scaling-ai-for-literacy-through-policy-and-funding": {
+    "hash": "38fd1b7b4d100e84"
+   },
+   "https://innovate-us.org/evidence-data-and-accountability-evaluating-ai-supported-educational-interventions": {
+    "hash": "180579a2277d3652"
+   },
+   "https://innovate-us.org/governing-ai-for-education-policy-choices-that-shape-outcomes": {
+    "hash": "18a782aeb21fe98a"
+   },
+   "https://innovate-us.org/preparing-public-data-ai-assisted-cleaning-and-organization": {
+    "hash": "4ffd54b436281f8a"
+   },
+   "https://innovate-us.org/telling-the-story-ai-assisted-data-visualization-for-public-audiences": {
+    "hash": "24f04827c92fbe7f"
+   },
+   "https://innovate-us.org/ai-governance-innovations-2025-reflections-and-the-2026-roadmap": {
+    "hash": "015243bf82cbfdf8"
+   },
+   "https://innovate-us.org/after-101-building-confidence-and-capability-with-generative-ai": {
+    "hash": "5d46ff9c76e6a367"
+   },
+   "https://innovate-us.org/systems-for-success-rewiring-agencies-to-deliver-at-speed-and-scale": {
+    "hash": "372c41d5e186ca05"
+   },
+   "https://innovate-us.org/prompting-lab-office-hours-bring-your-ai-question": {
+    "hash": "ee134bc3f3304a67"
+   },
+   "https://innovate-us.org/prompting-lab-office-hours-bring-your-ai-questions": {
+    "hash": "7bc7ea58a17ad4aa"
+   },
+   "https://innovate-us.org/human-centered-ai-what-happens-when-ai-is-built-with-families-not-just-for-them": {
+    "hash": "7b935befb1cda1cb"
+   },
+   "https://innovate-us.org/innovations-in-action-inspiring-projects-from-around-the-country": {
+    "hash": "a33894cf168aef46"
+   },
+   "https://innovate-us.org/ai-for-product-management-hands-on-prompting-for-government-teams": {
+    "hash": "4fbd5377509c16ea"
+   },
+   "https://innovate-us.org/beyond-yes-and-navigating-polarities-for-government-innovation": {
+    "hash": "eee56ed085726e82"
+   },
+   "https://innovate-us.org/introducing-grantwell-using-ai-for-municipal-technical-assistance": {
+    "hash": "4bf872dc79cc2fed"
+   },
+   "https://innovate-us.org/effective-use-of-social-media-storytelling-trust-and-institutional-brand": {
+    "hash": "ab81747f2fd2f632"
+   },
+   "https://innovate-us.org/prompting-lab-office-hours": {
+    "hash": "b6417652550ec689"
+   },
+   "https://innovate-us.org/integrating-feedback-loops-and-iteration-in-policy-implementation": {
+    "hash": "16fc847cc4650830"
+   },
+   "https://innovate-us.org/navigating-crisis-communications-with-confidence": {
+    "hash": "09b1e526ba06aecc"
+   },
+   "https://innovate-us.org/managing-media-relationships-and-missteps": {
+    "hash": "4bfa54b540bf86e3"
+   },
+   "https://innovate-us.org/fighting-fire-with-fire-combating-disinformation-with-ai": {
+    "hash": "cef1a8c17f26792c"
+   },
+   "https://innovate-us.org/simple-rules-for-high-performing-public-teams": {
+    "hash": "068582100a18b4b6"
+   },
+   "https://innovate-us.org/office-hours-mar13": {
+    "hash": "629063ade1615d9d"
+   },
+   "https://innovate-us.org/whos-afraid-of-agentic-ai-how-to-compare-purchase-and-deploy-agents-responsibly": {
+    "hash": "175a37b89ceb7f27"
+   },
+   "https://innovate-us.org/dont-think-of-a-robot": {
+    "hash": "d32180c86b2424a4"
+   },
+   "https://innovate-us.org/problem-definition-june-13-2023": {
+    "hash": "a39bf9a7987430fd"
+   },
+   "https://innovate-us.org/tools-for-innovation-service-blueprinting-101": {
+    "hash": "7456cb889ad44752"
+   },
+   "https://innovate-us.org/ai-for-coding-from-zero-experience-to-a-working-website": {
+    "hash": "acb7bd560188c6d4"
+   },
+   "https://innovate-us.org/prompting-lab-office-hours-bring-your-ai-q": {
+    "hash": "9d7191caa179b774"
+   },
+   "https://innovate-us.org/crisis-engineering-for-public-systems-designing-resilience-under-pressure": {
+    "hash": "5901760a9ba6066c"
+   },
+   "https://innovate-us.org/getting-started-with-source-grounded-ai": {
+    "hash": "ec25a21372e920e4"
+   },
+   "https://innovate-us.org/using-source-grounded-ai-to-turn-sources-into-written-and-visual-communications": {
+    "hash": "4aaf70180d13268d"
+   },
+   "https://innovate-us.org/using-source-grounded-ai-to-turn-sources-into-presentation-video-and-oral-communications": {
+    "hash": "1c5511487afd9386"
+   },
+   "https://innovate-us.org/what-good-looks-like-designing-effective-public-call-centers": {
+    "hash": "a8b28ce2968b2b9d"
+   },
+   "https://innovate-us.org/understanding-the-frontline-of-resident-service": {
+    "hash": "603362fff7697b3e"
+   },
+   "https://innovate-us.org/the-ai-solution-smarter-tools-for-public-call-centers": {
+    "hash": "d0f4bafcf420dccd"
+   },
+   "https://innovate-us.org/session-2": {
+    "hash": "7f192143583b1d1f"
+   },
+   "https://innovate-us.org/session-3": {
+    "hash": "08a1a8c5e7a3a64c"
+   },
+   "https://innovate-us.org/session-4": {
+    "hash": "09b98e78dd2c4d12"
+   },
+   "https://innovate-us.org/session-5": {
+    "hash": "bbe4d8967baa71c0"
+   },
+   "https://innovate-us.org/session-6": {
+    "hash": "5b02707eab40fae2"
+   },
+   "https://innovate-us.org/giving-and-receiving-feedback": {
+    "hash": "3336e85f469a8428"
+   },
+   "https://innovate-us.org/enabling-great-performance": {
+    "hash": "1a3bedd81894d682"
+   },
+   "https://innovate-us.org/ai-basics-for-public-sector-legal-professionals": {
+    "hash": "0ddef0886fc85516"
+   },
+   "https://innovate-us.org/ai-and-legal-ethics": {
+    "hash": "8dc3cfcbd15e0414"
+   },
+   "https://innovate-us.org/crafting-ai-use-policies": {
+    "hash": "b4aa7c28109da72b"
+   },
+   "https://innovate-us.org/ai-legal-products-showcase": {
+    "hash": "eb9024a12682bbb2"
+   },
+   "https://innovate-us.org/defining-problem-spaces-and-developing-a-ux-plan": {
+    "hash": "2024133dbab503ac"
+   },
+   "https://innovate-us.org/hiring-for-ux-roles-and-building-agency-ux-practices": {
+    "hash": "03b9fd15b3173461"
+   },
+   "https://innovate-us.org/ux-fundamentals-usdr": {
+    "hash": "29233659f4ab72c9"
+   },
+   "https://innovate-us.org/about-data-centers": {
+    "hash": "99899f63f15f1242"
+   },
+   "https://innovate-us.org/office-hours-may22": {
+    "hash": "02a639f9fef161b5"
+   },
+   "https://innovate-us.org/making-government-work-better-an-introduction-to-program-evaluation-continuous-improvement-and-adaptive-management": {
+    "hash": "3e0297a7552bf5d6"
+   },
+   "https://innovate-us.org/measuring-progress-and-adjusting-course-data-evaluation-and-adaptive-management-in-practice": {
+    "hash": "71622a2039e877de"
+   },
+   "https://innovate-us.org/beyond-the-numbers-community-learning-qualitative-insights-and-adaptive-management": {
+    "hash": "50b73e2a29ca2c73"
+   },
+   "https://innovate-us.org/prompting-lab-the-elements-of-a-good-prompt-workshop-description": {
+    "hash": "87f976365836ab5a"
+   },
+   "https://innovate-us.org/the-prompting-lab-office-hours-bring-your-ai-questions": {
+    "hash": "1ee34c20d880bbd2"
+   },
+   "https://innovate-us.org/ai-changes-buy-vs-build": {
+    "hash": "28c3fa09dbf55ba7"
+   },
+   "https://innovate-us.org/from-projects-to-products": {
+    "hash": "3fb7b58aef6fa282"
+   },
+   "https://innovate-us.org/the-rise-of-the-citizen-developer": {
+    "hash": "64830a3532200650"
+   },
+   "https://innovate-us.org/building-high-performing-product-teams": {
+    "hash": "e019eb3677160188"
+   },
+   "https://innovate-us.org/why-measuring-ai-is-hard": {
+    "hash": "489fcb3b0969592b"
+   },
+   "https://innovate-us.org/measuring-what-matters": {
+    "hash": "72f8170e4322162b"
+   },
+   "https://innovate-us.org/comparing-humans-ai-and-human-ai-teams": {
+    "hash": "9e295d9f1b120f49"
+   },
+   "https://innovate-us.org/try-before-and-after-you-buy": {
+    "hash": "9feb29c3b1ecc25c"
+   },
+   "https://innovate-us.org/principles-for-public-sector-ai-evaluation": {
+    "hash": "0d53e9e01c024d9c"
+   },
+   "https://innovate-us.org/ai-data-centers-and-growing-resource-demands": {
+    "hash": "0eb95623fc3787e2"
+   },
+   "https://innovate-us.org/using-ai-to-improve-energy-and-environmental-systems": {
+    "hash": "ed01247d937d4d21"
+   },
+   "https://innovate-us.org/policy-choices-investment-strategies-and-governance": {
+    "hash": "6466a18597093f3c"
+   },
+   "https://innovate-us.org/when-ai-creates-new-risks": {
+    "hash": "e725e25871fff89f"
+   },
+   "https://innovate-us.org/evaluating-ai-tools-and-vendors": {
+    "hash": "5f5f7ee7b7c38503"
+   },
+   "https://innovate-us.org/managing-ai-risk-across-the-organization": {
+    "hash": "29ba60d075911bed"
+   },
+   "https://innovate-us.org/getting-started-without-getting-overwhelmed": {
+    "hash": "7a3de169ef9f5f36"
+   },
+   "https://innovate-us.org/ai-across-the-procurement-lifecycle-where-does-it-actually-fit": {
+    "hash": "536dc95bcfff74f7"
+   },
+   "https://innovate-us.org/ai-tools-showcase-whats-out-there-and-how-to-evaluate-it": {
+    "hash": "54ee10198040b083"
+   },
+   "https://innovate-us.org/from-chatbots-to-agents": {
+    "hash": "d94d9f0277a5055f"
+   },
+   "https://innovate-us.org/from-prompts-to-workflows": {
+    "hash": "34b59cfb495eb8b8"
+   },
+   "https://innovate-us.org/bringing-agents-to-work": {
+    "hash": "95e133680e1754a2"
+   },
+   "https://innovate-us.org/what-worksand-what-doesnt": {
+    "hash": "ac89896d08a183bd"
+   },
+   "https://innovate-us.org/the-basics-and-the-breakthrough-opportunities": {
+    "hash": "e7561938188bb28f"
+   },
+   "https://innovate-us.org/health-information-in-the-ai-era-combating-misinformation-and-reaching-the-public": {
+    "hash": "c1996addbc77d97a"
+   },
+   "https://innovate-us.org/benefits-access-and-delivery-using-ai-to-expand-reach-simply-systems-and-improve-integrity": {
+    "hash": "d1fd54826e5b4c75"
+   },
+   "https://innovate-us.org/prediction-isnt-judgment-what-predictive-ai-canand-cannotdo": {
+    "hash": "53d566834e2d2e75"
+   },
+   "https://innovate-us.org/the-good-the-bad-and-the-ugly": {
+    "hash": "50e0ebc5935ae7f1"
+   },
+   "https://innovate-us.org/governing-prediction": {
+    "hash": "fbee662b0500fb15"
+   },
+   "https://innovate-us.org/ai-in-practice-how-public-sector-lawyers-are-using-ai": {
+    "hash": "b9135ddc7e060191"
+   },
+   "https://innovate-us.org/ai-and-legal-ethics-in-public-service": {
+    "hash": "aafe7a45d4893671"
+   },
+   "https://innovate-us.org/building-and-buying-legal-ai": {
+    "hash": "5e6d854636b4f683"
+   },
+   "https://innovate-us.org/how-governments-are-buying-ai-now": {
+    "hash": "556a85d847ad814f"
+   },
+   "https://innovate-us.org/what-is-public-and-democratic-ai-and-why-it-matters": {
+    "hash": "4a7ed136430823ab"
+   },
+   "https://innovate-us.org/putting-public-and-democratic-ai-into-practice": {
+    "hash": "9da1a766dbd0e618"
+   },
+   "https://innovate-us.org/communicating-in-a-fragmented-media-landscape-reaching-audiences-across-platforms-and-echo-chambers": {
+    "hash": "6d23b7837f62b57c"
+   },
+   "https://innovate-us.org/explaining-ai-how-communicators-can-explain-what-their-agency-is-doing-with-ai": {
+    "hash": "632895a2457eb0c8"
+   },
+   "https://innovate-us.org/communicating-across-language-and-cultural-barriers-equity-access-and-multilingual-outreach": {
+    "hash": "04d6db4a9a2afee5"
+   },
+   "https://innovate-us.org/using-ai-in-public-sector-hr-for-hr-professionals": {
+    "hash": "53bbe68624d481c8"
+   },
+   "https://innovate-us.org/recruiting-onboarding-learning-and-performance-": {
+    "hash": "f9f7f2d279c8e64d"
+   },
+   "https://innovate-us.org/pay-benefits-and-workplace-wellbeing": {
+    "hash": "2553da6caca4f650"
+   },
+   "https://innovate-us.org/talking-to-your-workers-trust-before-technology": {
+    "hash": "2b247480ede8df0a"
+   },
+   "https://innovate-us.org/governance-with-workers-building-joint-frameworks": {
+    "hash": "0fdd294830c60620"
+   },
+   "https://innovate-us.org/building-ai-with-your-workforce-workers-as-co-designers": {
+    "hash": "6e4be50c5f36e03e"
+   },
+   "https://innovate-us.org/preparing-communities-for-infrastructure-development-conversations": {
+    "hash": "00500a1be0b963a7"
+   },
+   "https://innovate-us.org/from-community-priorities-to-agreements": {
+    "hash": "f932dd797169d6c2"
+   },
+   "https://innovate-us.org/from-commitments-to-results-implementation-and-accountability": {
+    "hash": "646aadf8a0de3a27"
+   },
+   "https://innovate-us.org/asking-better-questions-data-literacy-101": {
+    "hash": "992a7737cc47ba3e"
+   },
+   "https://innovate-us.org/making-sense-of-data-statistics-patterns-and-evidence": {
+    "hash": "0db0246e454f8e02"
+   },
+   "https://innovate-us.org/from-data-to-decisions-analyzing-and-communicating-findings": {
+    "hash": "a5f92ed34c5ab70f"
+   },
+   "https://innovate-us.org/from-good-ideas-to-actionable-plans": {
+    "hash": "612294d10bab1766"
+   },
+   "https://innovate-us.org/building-support-and-leading-change-together": {
+    "hash": "10389c0fcb595a6e"
+   },
+   "https://innovate-us.org/making-change-happen-from-implementation-to-lasting-improvement": {
+    "hash": "8a559268ff0be664"
+   },
+   "https://innovate-us.org/smarter-transit-using-ai-for-planning-and-operations": {
+    "hash": "27b6b83315f4cf9b"
+   },
+   "https://innovate-us.org/safer-more-accessible-transit-ai-for-passenger-experience": {
+    "hash": "b2cc5cbb406ba98a"
+   },
+   "https://innovate-us.org/from-pilots-to-practice-implementing-ai-in-public-transportation": {
+    "hash": "b4b556344eebbe58"
+   },
+   "https://innovate-us.org/redesigning-contact-center-operations-people-workflows-and-coordination": {
+    "hash": "294fba4be9280ca2"
+   },
+   "https://innovate-us.org/making-technology-work-procurement-integration-and-data-governance": {
+    "hash": "02ace6a2d2273adb"
+   },
+   "https://innovate-us.org/from-implementation-to-impact-managing-change-and-measuring-results": {
+    "hash": "60dc379d71a47682"
+   },
+   "https://innovate-us.org/skills-turning-analysis-into-decision-relevant-information": {
+    "hash": "d4326a95ccc51927"
+   },
+   "https://innovate-us.org/stories-connecting-analysis-with-lived-experience": {
+    "hash": "f04dd1cbbcf4b4eb"
+   },
+   "https://innovate-us.org/spaces-localizing-evidence-action-and-accountability": {
+    "hash": "0e826a19fd2c428e"
+   },
+   "https://innovate-us.org/hr-policy-labor-partnership-and-workforce-transitions": {
+    "hash": "cc4dd87a7a22925c"
+   },
+   "https://innovate-us.org/finding-where-ai-fits-your-work": {
+    "hash": "538674f4965f6d71"
+   },
+   "https://innovate-us.org/prompting-for-better-results-a-step-by-step-workshop": {
+    "hash": "3c3250fdc5e52f4c"
+   },
+   "https://innovate-us.org/working-with-documents-and-information": {
+    "hash": "604608815030d3c3"
+   },
+   "https://innovate-us.org/using-ai-for-research-and-analysis": {
+    "hash": "fc0d905cf3891f8a"
+   },
+   "https://innovate-us.org/from-individual-prompts-to-repeatable-workflows": {
+    "hash": "aef7c7af4975d9df"
+   },
+   "https://innovate-us.org/testing-improving-and-sharing-what-works": {
+    "hash": "665ccc26c0d863f3"
+   },
+   "https://innovate-us.org/ai-conversations": {
+    "hash": "6e632d73d4bc0508"
+   },
+   "https://innovate-us.org/what-arent-we-talking-about-when-we-talk-about-ai-session-2": {
+    "hash": "812955887503a0cb"
+   },
+   "https://innovate-us.org/what-arent-we-talking-about-when-we-talk-about-ai-session-3": {
+    "hash": "ef21f05bb73ae4bf"
+   }
+  }
+ }
+}

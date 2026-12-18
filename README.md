@@ -77,6 +77,6 @@ These products change their menus; when a step no longer matches, the linked gui
 
 ## How it stays current
 
-Reboot Democracy and InnovateUS entries update automatically, within the hour, when articles, workshops and courses are published or changed; a workshop's transcript is added within the hour once its recording has one. The GovLab lists are checked every day. The course folders are made from the course site when a course changes, not by the hourly update. The documents were taken from the PDF files once and are not updated automatically. This page, the index files and the zip are rebuilt with every change.
+Reboot Democracy and InnovateUS entries update automatically, within the hour, when articles, workshops and courses are published or changed; a workshop's transcript is added within the hour once its recording has one. The GovLab lists are checked every day. The course folders are made from the course site when a course changes, not by the hourly update. The documents were taken from the PDF files once and are not updated automatically. In the Reboot Democracy and InnovateUS lists, an entry that changed after it was first listed says when, in brackets after its title; [`versions.json`](versions.json) holds these dates for programs. This page, the index files and the zip are rebuilt with every change.
 
 Licences: see [LICENSE](LICENSE).

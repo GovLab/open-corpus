@@ -1,6 +1,6 @@
 # InnovateUS: news, research and resources
 
-59 entries, newest first. One entry per line: date · title and link · type or author · teaser.
+59 entries, newest first. One entry per line: date · title and link · type or author · teaser. A date in brackets after a title, such as "(updated 2026-12-12 10:00 UTC)", says when the entry last changed after it was first listed: its text, its recording or its transcript.
 
 - 2026-12-04 · [City of Cambridge To Provide AI Training for Employees Through InnovateUS Partnership](https://innovate-us.org/comms/cambridgema) · News · City of Cambridge · The City of Cambridge announced today that it has partnered with InnovateUS to provide free training on artificial intelligence (AI) to City employees.
 - 2026-10-22 · [Ohio Becomes First State to Offer Continuing Legal Education Credit for InnovateUS AI Training](https://innovate-us.org/comms/Ohio-state-cle-announcement) · News · Ohio Department of Administrative Services partners with InnovateUS to equip public sector legal professionals with responsible AI skills COLUMBUS, Ohio — InnovateUS today announced that Ohio is the first state in the nation to make InnovateUS training eligible for Continuing Legal Education (CLE)…
