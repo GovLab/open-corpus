@@ -1,6 +1,6 @@
 # Reboot Democracy: weekly news digests
 
-118 entries, newest first. One entry per line: date · title and link · teaser.
+118 entries, newest first. One entry per line: date · title and link · teaser. A date in brackets after a title, such as "(updated 2026-12-12 10:00 UTC)", says when the entry last changed after it was first listed: its text, its recording or its transcript.
 
 - 2026-11-05 · [Reboot Weekly Election Edition: When Voters Decide on AI](https://rebootdemocracy.ai/newsthatcaughtoureye/118) · In the 2026 midterms, voters weighed in on AI: an NBC exit poll found 56% called AI and data centers a “crucial or major factor” in their vote for Congress, and $100M+ in AI super PAC money did little to change that.
 - 2026-10-29 · [Reboot Weekly: What 250,000 Public Workers Taught Us About AI](https://rebootdemocracy.ai/newsthatcaughtoureye/117) · After training more than 250,000 government workers through InnovateUS, the first Public Sector AI Observatory report, as featured by Fast Company and the Boston Globe, finds that confidence drives adoption.

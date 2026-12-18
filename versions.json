@@ -1,6 +1,1112 @@
 {
  "about": "When each entry of these lists last changed after it was first listed (updated, UTC), and the fingerprint the syncs compare (hash). An entry without \"updated\" has not changed since. Written by the syncs.",
  "lists": {
+  "blog-posts.md": {
+   "https://rebootdemocracy.ai/blog/Metzl-Book-Talk-Harvard": {
+    "hash": "df602f2c87797d02"
+   },
+   "https://rebootdemocracy.ai/blog/mitchell-weiss-AI-in-government": {
+    "hash": "3d807f0080b1b4c9"
+   },
+   "https://rebootdemocracy.ai/blog/crisis-collective-intell": {
+    "hash": "2dd25fe4e4a48a22"
+   },
+   "https://rebootdemocracy.ai/blog/states-build-ai-while-congress-debates": {
+    "hash": "c3f646939e6422a3"
+   },
+   "https://rebootdemocracy.ai/blog/Post-Office-Scandal": {
+    "hash": "c8e7fdf2c6b5c569"
+   },
+   "https://rebootdemocracy.ai/blog/transforming-democracy-from-within-part-1": {
+    "hash": "0bdde204c280596a"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-48": {
+    "hash": "afac44f2f05e709c"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-2": {
+    "hash": "a0ffccb0044ee588"
+   },
+   "https://rebootdemocracy.ai/blog/ai-in-gov": {
+    "hash": "36fe611340a5a34b"
+   },
+   "https://rebootdemocracy.ai/blog/new-jersey-issues-landmark-guidance-on-ai-and-algorithmic-discrimination": {
+    "hash": "6bac5d91de0407ce"
+   },
+   "https://rebootdemocracy.ai/blog/final_Biden_AI_Orders": {
+    "hash": "68abc2aedab26021"
+   },
+   "https://rebootdemocracy.ai/blog/ai-lawmaking-brazil-senate-part-4": {
+    "hash": "d9b8fb0ec827a60f"
+   },
+   "https://rebootdemocracy.ai/blog/preparing-for-an-ai-driven-future-the-government-of-indias-free-ai-for-all-course": {
+    "hash": "25e5a18deb5888f8"
+   },
+   "https://rebootdemocracy.ai/blog/definitions-ai-policymaking": {
+    "hash": "f1bcfa2cd1746425"
+   },
+   "https://rebootdemocracy.ai/blog/exploring-the-power-of-collective-intelligence-a-conversation-with-prateek-buch-and-brendan-arnold": {
+    "hash": "9b4869aa7086244d"
+   },
+   "https://rebootdemocracy.ai/blog/habermas-machine": {
+    "hash": "fb4f42dd4b972fc7"
+   },
+   "https://rebootdemocracy.ai/blog/nj-ai-taskforce": {
+    "hash": "9f28ba1fb8fc3b71"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-14": {
+    "hash": "cf03e4e04fc217f5"
+   },
+   "https://rebootdemocracy.ai/blog/join-people-powered-on-september-16-for-the-release-of-new-guidance-from-global-case-studies-on-ai-for-digital-democracy": {
+    "hash": "45103e722ff49093"
+   },
+   "https://rebootdemocracy.ai/blog/building-a-more-public-ai-ecosystem-lawrence-lessig": {
+    "hash": "77394121b02c44ec"
+   },
+   "https://rebootdemocracy.ai/blog/ai-will-completely-transform-local-government-in-the-next-10-years-if-we-embrace-it-effectively": {
+    "hash": "e606494036117eb1"
+   },
+   "https://rebootdemocracy.ai/blog/Ethan-Mollick-Co-Intelligence": {
+    "hash": "caf3d32ca1b89b07"
+   },
+   "https://rebootdemocracy.ai/blog/announcing-the-unlocking-literacy-project": {
+    "hash": "400a6a90dcf87466"
+   },
+   "https://rebootdemocracy.ai/blog/sam%20altman%20one%20true%20leader%20and%20the%20missed%20opportunity%20for%20innovation": {
+    "hash": "eec73c2d6f7f412c"
+   },
+   "https://rebootdemocracy.ai/blog/Road-To-Accountable-AI-podcast": {
+    "hash": "1bd8b9ea25de1fb2"
+   },
+   "https://rebootdemocracy.ai/blog/lecture-series-david-lesher-digital-democracy": {
+    "hash": "57b0dbabeafbf03d"
+   },
+   "https://rebootdemocracy.ai/blog/artificial-intelligence-can-help-us-create-a-more-efficient-government": {
+    "hash": "105ec13b778384af"
+   },
+   "https://rebootdemocracy.ai/blog/the-2024-computation-and-journalism-symposium": {
+    "hash": "299bc58ca89676e9"
+   },
+   "https://rebootdemocracy.ai/blog/the-internet-we-deserve-with-tom-wheeler": {
+    "hash": "1e4ba4a433c17524"
+   },
+   "https://rebootdemocracy.ai/blog/skills-first-singapore": {
+    "hash": "e881c9b930fce954"
+   },
+   "https://rebootdemocracy.ai/blog/research-radar-tialpaper": {
+    "hash": "521590ede67e6b29"
+   },
+   "https://rebootdemocracy.ai/blog/How-Singapores-Policymakers-are-Experimenting-with-AI": {
+    "hash": "8195049113c23ded"
+   },
+   "https://rebootdemocracy.ai/blog/Civic-Democratic-AI": {
+    "hash": "b164ed1b70702348"
+   },
+   "https://rebootdemocracy.ai/blog/experimenting-with-nootebooklm": {
+    "hash": "04a338ece6f24ebc"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-15": {
+    "hash": "eda216a17a097fa2"
+   },
+   "https://rebootdemocracy.ai/blog/Bot-Beat-podcast": {
+    "hash": "5228c88f754d5f71"
+   },
+   "https://rebootdemocracy.ai/blog/ai-hype-mass-layoffs": {
+    "hash": "ace9a5dbe39aa0ff"
+   },
+   "https://rebootdemocracy.ai/blog/agentic-state-paper": {
+    "hash": "8ca425c07c8a1070"
+   },
+   "https://rebootdemocracy.ai/blog/Audrey-Tang-Job-Description": {
+    "hash": "19878dc984ebdb03"
+   },
+   "https://rebootdemocracy.ai/blog/ai-for-citizen-engagement-with-robert-bjarnason-of-citizens-foundation-colin-megill-of-polis-and-professor-ariel-procaccia-of-harvard-university": {
+    "hash": "1853b826db3267b5"
+   },
+   "https://rebootdemocracy.ai/blog/ready-for-wildfire-ai-practice-partner": {
+    "hash": "e9591b441f7816c1"
+   },
+   "https://rebootdemocracy.ai/blog/call-for-abstract-ai-symposium": {
+    "hash": "3ca8cbb01499dfd1"
+   },
+   "https://rebootdemocracy.ai/blog/ai-and-the-future-of-youth-democracy-with-zamaan-qureshi-of-design-it-for-us-sneha-revanur-of-encode-justice-and-daniella-dipaola-of-the-mit-media-lab": {
+    "hash": "fd4bb2cfae7ae588"
+   },
+   "https://rebootdemocracy.ai/blog/reboot2025-howsofaiengagement": {
+    "hash": "2d3786da09470a84"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-39": {
+    "hash": "57665c5b7c2b274a"
+   },
+   "https://rebootdemocracy.ai/blog/ai-and-the-future-of-lawmaking-innovation-at-the-library-of-congress": {
+    "hash": "6a2e811cda8350e7"
+   },
+   "https://rebootdemocracy.ai/blog/ai-use-cases-parliament-ipu": {
+    "hash": "8775ec0350dd5294"
+   },
+   "https://rebootdemocracy.ai/blog/ai-and-the-media-with-jill-abramson-and-ethan-zuckerman": {
+    "hash": "ad9e1fcd3d1d6e12"
+   },
+   "https://rebootdemocracy.ai/blog/putting-ai-enabled-policymaking-into-practice": {
+    "hash": "e9f91ea21dc95b8e"
+   },
+   "https://rebootdemocracy.ai/blog/listening-to-the-unheard-mexicos-unprecedented-effort-to-rebuild-trust-in-its-justice-system": {
+    "hash": "b30842ca1d50b568"
+   },
+   "https://rebootdemocracy.ai/blog/countering-election-subversion-27-strategies-to-build-a-stronger-democracy.": {
+    "hash": "a0d0a25d6d1d396b"
+   },
+   "https://rebootdemocracy.ai/blog/innovate-us-fast-field-scanning-course": {
+    "hash": "52b546f1dee8c1b4"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-Sept-25": {
+    "hash": "f6961726c13e5ba9"
+   },
+   "https://rebootdemocracy.ai/blog/let-ai-remake-the-whole-us-government-with-human-ingenuity-alongside-data": {
+    "hash": "b61304167f9c0b62"
+   },
+   "https://rebootdemocracy.ai/blog/audrey-tang-ai-democracy": {
+    "hash": "e88ef19381327b66"
+   },
+   "https://rebootdemocracy.ai/blog/Leveraging-AI-to-Promote-Fair-Elections": {
+    "hash": "0430b51833a82cf9"
+   },
+   "https://rebootdemocracy.ai/blog/Notebook-LM-Video": {
+    "hash": "06166ea5c8a0f985"
+   },
+   "https://rebootdemocracy.ai/blog/the-internet-we-deserve-with-professor-larry-lessig-of-harvard-law-school": {
+    "hash": "e7765bdf8ace3e19"
+   },
+   "https://rebootdemocracy.ai/blog/Audrey-Tang-Video-TOC": {
+    "hash": "0c422fc1f94ea849"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-11": {
+    "hash": "9736f34cf69ab86d"
+   },
+   "https://rebootdemocracy.ai/blog/omb-ai-guidance": {
+    "hash": "2e2cb2e7d027cca0"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-10": {
+    "hash": "ab7457b46ffa24f8"
+   },
+   "https://rebootdemocracy.ai/blog/the-civic-bargain-how-democracy-survives-with-authors-brook-manville-and-josiah-ober": {
+    "hash": "3dfcee2b69221f3e"
+   },
+   "https://rebootdemocracy.ai/blog/UK-AI-consult-Eval": {
+    "hash": "89fcf96a20563451"
+   },
+   "https://rebootdemocracy.ai/blog/smarter-crowdsourcing-and-policy-synth-report": {
+    "hash": "f947588a3e61acfd"
+   },
+   "https://rebootdemocracy.ai/blog/how-the-history-of-the-internet-could-inform-the-future-of-democracy-and-ai-with-vinton-cerf-and-john-battelle": {
+    "hash": "aa82409c9cd7dd19"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-9": {
+    "hash": "20109e6816982c40"
+   },
+   "https://rebootdemocracy.ai/blog/omb-ai-memos-need-for-training": {
+    "hash": "80fb3ce2e6dd5448"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-1": {
+    "hash": "e757e2c7022838f1"
+   },
+   "https://rebootdemocracy.ai/blog/ai-and-the-future-of-lawmaking-with-marci-harris-of-popvox": {
+    "hash": "13112980b3bba68d"
+   },
+   "https://rebootdemocracy.ai/blog/really-awesome-gadget-the-democracy-rebooted-chatbot-and-retrieval-augmented-generation": {
+    "hash": "05a5284025dbd236"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-16": {
+    "hash": "922231ba5bad84b7"
+   },
+   "https://rebootdemocracy.ai/blog/combining-human-and-machine-intelligence-for-enhanced-democracy-with-sir-geoff-mulgan": {
+    "hash": "b03415ee19d07672"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-4": {
+    "hash": "7e17490ebc2a9035"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-19": {
+    "hash": "977b0511d08bede8"
+   },
+   "https://rebootdemocracy.ai/blog/wihbey-epistemic-risk": {
+    "hash": "48c04ac668315604"
+   },
+   "https://rebootdemocracy.ai/blog/heka-tool-created-by-ai-for-impact-students-highlighted-by-nbc-boston": {
+    "hash": "2c3d15135ecaeb23"
+   },
+   "https://rebootdemocracy.ai/blog/driving-product-model-development-with-the-technology-modernization-fund": {
+    "hash": "114ac52f583e356f"
+   },
+   "https://rebootdemocracy.ai/blog/brennan-ai-congress": {
+    "hash": "5b3e982b60715e85"
+   },
+   "https://rebootdemocracy.ai/blog/AI-in-Congress": {
+    "hash": "eca0d749ae3f8b2e"
+   },
+   "https://rebootdemocracy.ai/blog/code-for-america-ai-readiness-report": {
+    "hash": "0643656fe73696cc"
+   },
+   "https://rebootdemocracy.ai/blog/coeckelbergh-book": {
+    "hash": "32dac1834eae9660"
+   },
+   "https://rebootdemocracy.ai/blog/Congress-Leverage-Faith-Democracy-Kelly": {
+    "hash": "fa61d5c851b683dd"
+   },
+   "https://rebootdemocracy.ai/blog/booker-AI-grand-challenges": {
+    "hash": "6f2ab14b741fdcb0"
+   },
+   "https://rebootdemocracy.ai/blog/innovateus-launches-responsible-ai-for-public-professionals-using-generative-ai-at-work": {
+    "hash": "5f9f33dde42c342f"
+   },
+   "https://rebootdemocracy.ai/blog/techreview-ai-law": {
+    "hash": "e3a9e3f841c52dee"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-8": {
+    "hash": "b9e766a40a966c10"
+   },
+   "https://rebootdemocracy.ai/blog/ai-50": {
+    "hash": "45bda4af77999891"
+   },
+   "https://rebootdemocracy.ai/blog/UAE_AI_lawmaking": {
+    "hash": "7bb6786d0dec6a6f"
+   },
+   "https://rebootdemocracy.ai/blog/upskilling-workforce-age-AI": {
+    "hash": "3099772ee22cdf39"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-7": {
+    "hash": "440a23591693021d"
+   },
+   "https://rebootdemocracy.ai/blog/ai-in-ed-order": {
+    "hash": "abbf89e0dd0b9cae"
+   },
+   "https://rebootdemocracy.ai/blog/designing-ai-with-communities-education": {
+    "hash": "a947a24d85a1ee26"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-27": {
+    "hash": "6f1badfad250cc75"
+   },
+   "https://rebootdemocracy.ai/blog/transforming-democracy-from-within-part-2": {
+    "hash": "9a86716b19313484"
+   },
+   "https://rebootdemocracy.ai/blog/fcc-proposes-ai-disclosure-political-ads": {
+    "hash": "d8d586a2b35e0cd8"
+   },
+   "https://rebootdemocracy.ai/blog/ai-lawmaking-brazil-senate-part-3": {
+    "hash": "b7348f5d1f06aad8"
+   },
+   "https://rebootdemocracy.ai/blog/launching-innovatema-partnering-with-government-to-build-ai-for-good-and-the-ai-talent-pipeline": {
+    "hash": "ac0254b8dfb34fcb"
+   },
+   "https://rebootdemocracy.ai/blog/popvox-ai-legislatures": {
+    "hash": "9d2ed6bbcbf8e804"
+   },
+   "https://rebootdemocracy.ai/blog/AI-transcription": {
+    "hash": "ea98b774b9e71b3e"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-6": {
+    "hash": "148464e74f8025be"
+   },
+   "https://rebootdemocracy.ai/blog/Bringing-Citizens-into-the-Courtroom": {
+    "hash": "c62b36d291250f74"
+   },
+   "https://rebootdemocracy.ai/blog/ai-and-democracys-first-principles-with-danielle-allen-and-ac-grayling": {
+    "hash": "389d7c27f7be4de6"
+   },
+   "https://rebootdemocracy.ai/blog/Ai-Powered-Content-Moderation": {
+    "hash": "1cf24f15411a1b73"
+   },
+   "https://rebootdemocracy.ai/blog/Who-Participates-in-Digital-Democracy": {
+    "hash": "e8d9ccca787a1707"
+   },
+   "https://rebootdemocracy.ai/blog/smart-city-smarter-citizens-with-mayor-san-cheng-chang": {
+    "hash": "bd407dbf2a2eb7c6"
+   },
+   "https://rebootdemocracy.ai/blog/Kate-Gage-and-Jeanine-Abrams-McLean": {
+    "hash": "8ff7fce80ea8bfa0"
+   },
+   "https://rebootdemocracy.ai/blog/your-future-of-ai-insights-on-generative-artificial-intelligence-from-5000-new-jersey-public-professionals": {
+    "hash": "85b5bfe116df284b"
+   },
+   "https://rebootdemocracy.ai/blog/AI-restore-faith-in-democracy": {
+    "hash": "ba2e7ad8956a9603"
+   },
+   "https://rebootdemocracy.ai/blog/HSGAC-Full-Testimony": {
+    "hash": "020769d759bc5c30"
+   },
+   "https://rebootdemocracy.ai/blog/orly-lobel-workplace-democracy-blogcast": {
+    "hash": "cfef56229bb4411a"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-17": {
+    "hash": "fd66db10b1baa0a8"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-43": {
+    "hash": "f8b106626bfad5e4"
+   },
+   "https://rebootdemocracy.ai/blog/frank-mccourt-on-our-biggest-fight-and-future-of-tiktok": {
+    "hash": "2a2b69b62107764d"
+   },
+   "https://rebootdemocracy.ai/blog/upcoming-Orly-Lobel-event": {
+    "hash": "2e0fdace1fd7b52e"
+   },
+   "https://rebootdemocracy.ai/blog/advancing-brazil-citizen-engagement-ai": {
+    "hash": "9f72fe86d34af4ac"
+   },
+   "https://rebootdemocracy.ai/blog/investing-in-you-free-upskilling-for-public-professionals-impacted-by-federal-layoffs": {
+    "hash": "8f1df7ab63c92c15"
+   },
+   "https://rebootdemocracy.ai/blog/Research-Radar-AI-Procurement": {
+    "hash": "ce4919ba0760ab2f"
+   },
+   "https://rebootdemocracy.ai/blog/Event-Frank-McCourt": {
+    "hash": "c9c88f23c999063f"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-50": {
+    "hash": "71f79d7ee6c0cce0"
+   },
+   "https://rebootdemocracy.ai/blog/fas-omb-ai-use-case-letter": {
+    "hash": "4546880c42928a93"
+   },
+   "https://rebootdemocracy.ai/blog/innovateus-march-newsletter": {
+    "hash": "5e2f5f2626d17da1"
+   },
+   "https://rebootdemocracy.ai/blog/the-peacemaking-machine": {
+    "hash": "ec534c7e7db584ea"
+   },
+   "https://rebootdemocracy.ai/blog/research-radar-co-designing-ai-systems": {
+    "hash": "1202cb24e1682360"
+   },
+   "https://rebootdemocracy.ai/blog/internet-archive-book-talk-thursday-march-13-copyright-ai-and-great-power-competition": {
+    "hash": "0f01d3d8ecc43c8a"
+   },
+   "https://rebootdemocracy.ai/blog/innovation-at-the-library-of-congress-with-natalie-buda-smith": {
+    "hash": "dffafdb5ee0bd50b"
+   },
+   "https://rebootdemocracy.ai/blog/ai-training-for-public-sector-legal-professionals-course": {
+    "hash": "bc60f08c303317dc"
+   },
+   "https://rebootdemocracy.ai/blog/federal-preemption": {
+    "hash": "23950200da86c71a"
+   },
+   "https://rebootdemocracy.ai/blog/global-ai-watch-listening-to-public-servants-what-dubai-and-new-jersey-teach-us-about-ai-readiness": {
+    "hash": "6f98a44e5935f5a3"
+   },
+   "https://rebootdemocracy.ai/blog/research-radar-news-recommender-systems": {
+    "hash": "c5ff49f3370e8990"
+   },
+   "https://rebootdemocracy.ai/blog/AI_wildwires": {
+    "hash": "a322b8a82fbd03a7"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-44": {
+    "hash": "02dc99845016b074"
+   },
+   "https://rebootdemocracy.ai/blog/conversation-with-ed-bice": {
+    "hash": "0cbc798cde558207"
+   },
+   "https://rebootdemocracy.ai/blog/States-Leading-the-Way": {
+    "hash": "8fcfbdc280014ab2"
+   },
+   "https://rebootdemocracy.ai/blog/ai-lawmaking-brazil-senate-part-2": {
+    "hash": "6fb0c929984ae0d0"
+   },
+   "https://rebootdemocracy.ai/blog/in-new-jersey-using-ai-starts-with-empowering-employees": {
+    "hash": "897f0ec253d217c6"
+   },
+   "https://rebootdemocracy.ai/blog/research-radar-using-machine-learning-to-map-state-capacity": {
+    "hash": "c66d12cddb73fcf3"
+   },
+   "https://rebootdemocracy.ai/blog/america-first-science-last-kratsios-hearing-signals-empty-ai-strategy": {
+    "hash": "929d783d6c57c7cc"
+   },
+   "https://rebootdemocracy.ai/blog/nexus": {
+    "hash": "4a353449dd43b6c9"
+   },
+   "https://rebootdemocracy.ai/blog/The-Center-for-Public-Sector-AI's-Comprehensive-Guide-to-State-and-Local-AI-Policies": {
+    "hash": "d0b44730b0066139"
+   },
+   "https://rebootdemocracy.ai/blog/india-civil-service-reform-mission-karmayogi": {
+    "hash": "838211dff09285dd"
+   },
+   "https://rebootdemocracy.ai/blog/announced-the-reboot-democracy-chatbot-how-ai-can-help-uncover-hidden-knowledge-and-find-answers-to-the-worlds-problems": {
+    "hash": "b4c9dcef87d56c4c"
+   },
+   "https://rebootdemocracy.ai/blog/digital-participation-infrastructure": {
+    "hash": "90243c9fae047362"
+   },
+   "https://rebootdemocracy.ai/blog/love-hate-digital-technology": {
+    "hash": "bce934f459778fff"
+   },
+   "https://rebootdemocracy.ai/blog/understanding-the-role-of-genAI-in-elections": {
+    "hash": "8963633e26e4822c"
+   },
+   "https://rebootdemocracy.ai/blog/lecture-series-david-lesher-legislative-transparency": {
+    "hash": "e438ede8f855d090"
+   },
+   "https://rebootdemocracy.ai/blog/democracy-lecture-series-fall-2024": {
+    "hash": "85135327043e2d85"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-26": {
+    "hash": "c50e35a4c67ad7ca"
+   },
+   "https://rebootdemocracy.ai/blog/How-AI-chatbots-could-improve-civic-engagement": {
+    "hash": "da594f240eb299af"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-23": {
+    "hash": "fae98d72eeded61e"
+   },
+   "https://rebootdemocracy.ai/blog/leading_with_purpose": {
+    "hash": "2d1d15d6a200136b"
+   },
+   "https://rebootdemocracy.ai/blog/ai-and-you-all-our-ideas-new-jersey": {
+    "hash": "b3a7c86a1c8c3edf"
+   },
+   "https://rebootdemocracy.ai/blog/ABA-GENAI": {
+    "hash": "812704b1af1fc38b"
+   },
+   "https://rebootdemocracy.ai/blog/a-conversation-with-ed-bice": {
+    "hash": "dc488ba8be3a8533"
+   },
+   "https://rebootdemocracy.ai/blog/listen-building-tech-that-doesnt-suck-the-lever-podcast-talks-with-beth-noveck-about-the-irs-direct-file-pilot": {
+    "hash": "010ee182bc6023e3"
+   },
+   "https://rebootdemocracy.ai/blog/NJ-AI-Public-Survey": {
+    "hash": "bef2a8641297ab55"
+   },
+   "https://rebootdemocracy.ai/blog/ai-classroom-reading": {
+    "hash": "3e3a428881db2de4"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-18": {
+    "hash": "caaf7afbf6ecc28b"
+   },
+   "https://rebootdemocracy.ai/blog/plus-ca-change-humanite": {
+    "hash": "ed2ec2c563f87c81"
+   },
+   "https://rebootdemocracy.ai/blog/research-radar-IDEM": {
+    "hash": "620e0f3d100d7981"
+   },
+   "https://rebootdemocracy.ai/blog/govtech-where-to-start-with-AI": {
+    "hash": "75b73bcca065093b"
+   },
+   "https://rebootdemocracy.ai/blog/third-house-government-AI": {
+    "hash": "56b7c4b2a9b44b25"
+   },
+   "https://rebootdemocracy.ai/blog/ai-policy-research-opportunities-challenges": {
+    "hash": "2cf27396ecfc032e"
+   },
+   "https://rebootdemocracy.ai/blog/Letter-to-the-boston-globe": {
+    "hash": "3bc683498155a8cb"
+   },
+   "https://rebootdemocracy.ai/blog/ai-citizen-engagement-in-brazil": {
+    "hash": "b05fc2f9cffd53ce"
+   },
+   "https://rebootdemocracy.ai/blog/habermas-machine-%20workshop": {
+    "hash": "ee8239d9b932cebc"
+   },
+   "https://rebootdemocracy.ai/blog/Dr.-San-Cheng-Chang": {
+    "hash": "8e7613828c6db1fa"
+   },
+   "https://rebootdemocracy.ai/blog/AI-and-the-Future-of-Digital-Public-Squares": {
+    "hash": "3bc0f94947c8df29"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-51": {
+    "hash": "b3fc2bc9ecd55746"
+   },
+   "https://rebootdemocracy.ai/blog/two-open-faculty-ai-governance-jobs-at-northeastern-college-of-social-sciences": {
+    "hash": "e686b74c086d70eb"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-49": {
+    "hash": "304d78ffaa8ded69"
+   },
+   "https://rebootdemocracy.ai/blog/machine-translation-multilingual-societies": {
+    "hash": "bf9472e0cc3af94c"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-42": {
+    "hash": "7efe034aa1af7039"
+   },
+   "https://rebootdemocracy.ai/blog/AI-copyright": {
+    "hash": "805796f0cbbd711f"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-10-24": {
+    "hash": "5a63089308c5d70c"
+   },
+   "https://rebootdemocracy.ai/blog/ai-lawmaking-brazil-senate": {
+    "hash": "6e2b6442541f14e3"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-3": {
+    "hash": "bbf21a266fac4661"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-12-12": {
+    "hash": "d9309b850cbcdbf7"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-47": {
+    "hash": "e0257ffb47a73f0a"
+   },
+   "https://rebootdemocracy.ai/blog/new-jersey-ai-task-force-policy-recommendations": {
+    "hash": "3eca472e067d3037"
+   },
+   "https://rebootdemocracy.ai/blog/ai-agents-for-the-few": {
+    "hash": "215a910f114e2580"
+   },
+   "https://rebootdemocracy.ai/blog/overton_race_AI": {
+    "hash": "c5deda36af62a395"
+   },
+   "https://rebootdemocracy.ai/blog/doge-using-ai-to-centralize-government-power": {
+    "hash": "d25755bf758a51b6"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-40": {
+    "hash": "b130b7b716c8e5f3"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-Election-Day-11-05-2024": {
+    "hash": "3899ceb1fdd199b4"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-45": {
+    "hash": "a3fca2430eac4afb"
+   },
+   "https://rebootdemocracy.ai/blog/Building-Worker-Power-in-the-AI-Age": {
+    "hash": "460fe88053910a25"
+   },
+   "https://rebootdemocracy.ai/blog/new-jersey-releases-artificial-intelligence-task-force-report": {
+    "hash": "1343e70ebc2b1518"
+   },
+   "https://rebootdemocracy.ai/blog/the-ai-dilemma-governing-for-safety-or-steering-towards-progress": {
+    "hash": "e8cd279f6b123e8b"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-25": {
+    "hash": "7684c6e113f0d7db"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-12": {
+    "hash": "3acb66ca19e5afde"
+   },
+   "https://rebootdemocracy.ai/blog/philosophy-is-crucial-in-the-age-of-ai": {
+    "hash": "a87205ec91f8c776"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-41": {
+    "hash": "f0aacfbce7e6dcef"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-5": {
+    "hash": "71a27b3247f37f22"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-22": {
+    "hash": "717642aa29579df2"
+   },
+   "https://rebootdemocracy.ai/blog/googleorg-support-to-train-more-government-workers-in-digital-skills": {
+    "hash": "494c723d6c04c6a6"
+   },
+   "https://rebootdemocracy.ai/blog/was-vtaiwan-such-a-big-flop-after-all": {
+    "hash": "15315543b60b0e1b"
+   },
+   "https://rebootdemocracy.ai/blog/News-That-Caught-Our-Eye-13": {
+    "hash": "d6b6d4f84e68ca17"
+   },
+   "https://rebootdemocracy.ai/blog/conversing-with-congress-an-experiment-in-ai-enabled-communication": {
+    "hash": "1f43e47cb6851f8b"
+   },
+   "https://rebootdemocracy.ai/blog/new-jersey-is-turning-to-ai-to-improve-the-job-search-process": {
+    "hash": "516de913b9082b0a"
+   },
+   "https://rebootdemocracy.ai/blog/guns-narratives-ai": {
+    "hash": "2bafba66d396df4a"
+   },
+   "https://rebootdemocracy.ai/blog/bipartisan-senate-recommendations-AI": {
+    "hash": "c7dfcfd3acd39be0"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-24": {
+    "hash": "4e47120fe429c6cd"
+   },
+   "https://rebootdemocracy.ai/blog/ai-for-the-people-a-federal-mandate-for-inclusive-engagement": {
+    "hash": "5ea782759991e05f"
+   },
+   "https://rebootdemocracy.ai/blog/govern-ai-as-infrastructure": {
+    "hash": "cc2bb5f9340ab5aa"
+   },
+   "https://rebootdemocracy.ai/blog/ai-governance-justice-systems": {
+    "hash": "5687f8eb572f6165"
+   },
+   "https://rebootdemocracy.ai/blog/project-spotlight-co-designing-with-communities": {
+    "hash": "cd2dfca394336071"
+   },
+   "https://rebootdemocracy.ai/blog/public-voice-tool": {
+    "hash": "d4b511a601200986"
+   },
+   "https://rebootdemocracy.ai/blog/nyt-opinion-ai-democracy": {
+    "hash": "3454064beee18519"
+   },
+   "https://rebootdemocracy.ai/blog/bellagio-conversations-on-ai-and-global-power": {
+    "hash": "dd65a7220adc23b0"
+   },
+   "https://rebootdemocracy.ai/blog/public-sector-ai-observatory-curiosity-to-capability": {
+    "hash": "b3e8d0a0479b61bc"
+   },
+   "https://rebootdemocracy.ai/blog/10-things-about-ai-data-centers": {
+    "hash": "081615a47b62cca2"
+   },
+   "https://rebootdemocracy.ai/blog/marketplace": {
+    "hash": "12bcdad0c8a5c2f9"
+   },
+   "https://rebootdemocracy.ai/blog/kazakhstans-next-frontier": {
+    "hash": "0e16dbec25582edd"
+   },
+   "https://rebootdemocracy.ai/blog/bostonglobeobservatory": {
+    "hash": "449c2628e7943122"
+   },
+   "https://rebootdemocracy.ai/blog/scotsman-universities": {
+    "hash": "1b0242a64d84a3dc"
+   },
+   "https://rebootdemocracy.ai/blog/what-schools-can-learn-from-australia-ai-education": {
+    "hash": "0810cee68b6f1b3e"
+   },
+   "https://rebootdemocracy.ai/blog/reducing-friction-federal-funding-grantwell": {
+    "hash": "4d493846474bf5eb"
+   },
+   "https://rebootdemocracy.ai/blog/foundations-of-leadership": {
+    "hash": "1f7038bf6cb840b7"
+   },
+   "https://rebootdemocracy.ai/blog/storytelling-and-trust": {
+    "hash": "458ad24bac1c2a0d"
+   },
+   "https://rebootdemocracy.ai/blog/block-party": {
+    "hash": "ac1562339bd170f5"
+   },
+   "https://rebootdemocracy.ai/blog/launching-public-sector-ai-observatory": {
+    "hash": "92851f9e97059123"
+   },
+   "https://rebootdemocracy.ai/blog/cool-science-radio": {
+    "hash": "b38b6fdd780ac625"
+   },
+   "https://rebootdemocracy.ai/blog/iran-ai-control": {
+    "hash": "fa4666c4534b1bc6"
+   },
+   "https://rebootdemocracy.ai/blog/edinburgh-civic-university": {
+    "hash": "8710620475a1ae63"
+   },
+   "https://rebootdemocracy.ai/blog/from-access-to-opportunity-inclusive-ai": {
+    "hash": "e4f1e894f458df47"
+   },
+   "https://rebootdemocracy.ai/blog/wicked-decluttering": {
+    "hash": "50de6869eee31a8e"
+   },
+   "https://rebootdemocracy.ai/blog/co-designing-ai-for-ieps": {
+    "hash": "16758b3de412407f"
+   },
+   "https://rebootdemocracy.ai/blog/when-communities-lead-appropriate-tech-and-change-follow": {
+    "hash": "8edbc0d6049ebb12"
+   },
+   "https://rebootdemocracy.ai/blog/unboxing-the-prompt-how-community-feedback-and-ai-helped-us-build-better-ai-together": {
+    "hash": "b3941b3e045e8755"
+   },
+   "https://rebootdemocracy.ai/blog/what-ai-governance-documents-cover": {
+    "hash": "2b9b8f3629312285"
+   },
+   "https://rebootdemocracy.ai/blog/healey-driscoll-launches-grantwell-ai-grant-tool": {
+    "hash": "896ab186365c8e9d"
+   },
+   "https://rebootdemocracy.ai/blog/world-cup-var-ai-lessons": {
+    "hash": "ff5c96b9014f8828"
+   },
+   "https://rebootdemocracy.ai/blog/ai-agents-technical-blueprint": {
+    "hash": "bcdee65770458c3a"
+   },
+   "https://rebootdemocracy.ai/blog/ai-equity-public-benefits": {
+    "hash": "7b6398338ce22437"
+   },
+   "https://rebootdemocracy.ai/blog/designing-democratic-engagement-three-hard-choices": {
+    "hash": "32dfbd973d020336"
+   },
+   "https://rebootdemocracy.ai/blog/ai-families-anya-kamenetz": {
+    "hash": "87dfb0c8d598ecda"
+   },
+   "https://rebootdemocracy.ai/blog/amplifying-public-communication-ai-era": {
+    "hash": "eb601d1decdc63a6"
+   },
+   "https://rebootdemocracy.ai/blog/public-interest-ai-accelerator": {
+    "hash": "662773b18451922f"
+   },
+   "https://rebootdemocracy.ai/blog/statgpt-fourth-wave-open-data": {
+    "hash": "2fdb28efc5b1fa30"
+   },
+   "https://rebootdemocracy.ai/blog/basque-collaboration-law": {
+    "hash": "c141a21528b3e6e8"
+   },
+   "https://rebootdemocracy.ai/blog/the-publics-verdict-on-ai-and-human-capacity-what-it-means-for-democracy": {
+    "hash": "baddb5183175e66f"
+   },
+   "https://rebootdemocracy.ai/blog/governor-hochul-delivers-artificial-intelligence-training-tool-new-york-state-workforce": {
+    "hash": "f26802f360450128"
+   },
+   "https://rebootdemocracy.ai/blog/policy-dialogue-regulens-lessons": {
+    "hash": "aa71c419f8eec7ad"
+   },
+   "https://rebootdemocracy.ai/blog/grantwell-what-good-ai-in-government-actually-looks-like": {
+    "hash": "e1f0d0ecaf48fe50"
+   },
+   "https://rebootdemocracy.ai/blog/ai-human-resilience": {
+    "hash": "d03d8bde17b3fcbd"
+   },
+   "https://rebootdemocracy.ai/blog/green-tape": {
+    "hash": "4de90cf51dd88a05"
+   },
+   "https://rebootdemocracy.ai/blog/caidp-ai-index": {
+    "hash": "845ddd5f5f8c57f0"
+   },
+   "https://rebootdemocracy.ai/blog/who-ai-evidence-policy": {
+    "hash": "79de50e6567d0144"
+   },
+   "https://rebootdemocracy.ai/blog/ai-political-polarization-grok": {
+    "hash": "10b24e5f462574a5"
+   },
+   "https://rebootdemocracy.ai/blog/fastcompany-reboot": {
+    "hash": "426355f84f115074"
+   },
+   "https://rebootdemocracy.ai/blog/computational-law-ai-government": {
+    "hash": "bf62a046e007b9fa"
+   },
+   "https://rebootdemocracy.ai/blog/lifting-public-sector-voices": {
+    "hash": "48f0bb8632b05f2f"
+   },
+   "https://rebootdemocracy.ai/blog/ubuntu-guard-local-policy-ai-safety": {
+    "hash": "7f78889cf63fe999"
+   },
+   "https://rebootdemocracy.ai/blog/the-ai-debate-youth-perspective": {
+    "hash": "1307a2da67909998"
+   },
+   "https://rebootdemocracy.ai/blog/research-radar-the-emperors-new-agents-why-ai-wont-fix-broken-government": {
+    "hash": "f1f4d5e5e5f4af4d"
+   },
+   "https://rebootdemocracy.ai/blog/how-hamburg-is-turning-resident-comments-into-actionable-insight": {
+    "hash": "0dd6a4d31bd59903"
+   },
+   "https://rebootdemocracy.ai/blog/the-next-un-ai-power-and-what-global-governance-must-become": {
+    "hash": "c66e407c7d41c79d"
+   },
+   "https://rebootdemocracy.ai/blog/government-strategy-needs-reimagining-argentina-experiment": {
+    "hash": "e5a6423496d38772"
+   },
+   "https://rebootdemocracy.ai/blog/learning-together-to-improve-public-service": {
+    "hash": "f37914f8e698e992"
+   },
+   "https://rebootdemocracy.ai/blog/big-tech-wants-ai-without-rules-heres-how-workers-are-fighting-back": {
+    "hash": "fc1a99435028bdbb"
+   },
+   "https://rebootdemocracy.ai/blog/is-your-parliament-transparent-or-just-performing-making-public-data-understandable-opens-the-door-to-citizen-engagement": {
+    "hash": "c35f23d83951493d"
+   },
+   "https://rebootdemocracy.ai/blog/minding-the-brand-ai": {
+    "hash": "eedd1254030250a4"
+   },
+   "https://rebootdemocracy.ai/blog/how-bos-nj-scale-ai-access": {
+    "hash": "5dce97b6836ca009"
+   },
+   "https://rebootdemocracy.ai/blog/silicon-sampling-when-communications-practitioners-should-and-shouldnt-use-ai-in-the-survey-pipeline": {
+    "hash": "94f696645b567ccf"
+   },
+   "https://rebootdemocracy.ai/blog/public-ai-policies-for-democratic-and-sustainable-ai-infrastructures": {
+    "hash": "04caba40c09d414b"
+   },
+   "https://rebootdemocracy.ai/blog/NJ-AI-2025": {
+    "hash": "ac37b0961ca08d41"
+   },
+   "https://rebootdemocracy.ai/blog/research-radar-academics-warn-on-ai-adoption": {
+    "hash": "5b01b7e8b07b76fc"
+   },
+   "https://rebootdemocracy.ai/blog/korea-public-ai-investment": {
+    "hash": "2f7995b2f855557e"
+   },
+   "https://rebootdemocracy.ai/blog/regulating-algorithms-key-takeaways": {
+    "hash": "ad3deadba1e0dd01"
+   },
+   "https://rebootdemocracy.ai/blog/building-democracys-digital-future-lessons-from-bostons-civic-ai-experiments": {
+    "hash": "a0f35630abea2d63"
+   },
+   "https://rebootdemocracy.ai/blog/choosing-wisely-a-new-resource-for-picking-the-right-participation-platform": {
+    "hash": "3281b5e5affddca7"
+   },
+   "https://rebootdemocracy.ai/blog/ai-is-a-power-tool-not-a-decision-maker-essential-lessons-for-law-enforcement": {
+    "hash": "188c52d42f2c41c5"
+   },
+   "https://rebootdemocracy.ai/blog/foundations-for-the-digital-commons": {
+    "hash": "24152cd597af7773"
+   },
+   "https://rebootdemocracy.ai/blog/informational-democracy-provocation": {
+    "hash": "9c34962f3c13ff09"
+   },
+   "https://rebootdemocracy.ai/blog/theherald-ai-in-schools": {
+    "hash": "c66fa4c978128fd3"
+   },
+   "https://rebootdemocracy.ai/blog/powering-ai-with-open-data": {
+    "hash": "d8f2ce6c342564a2"
+   },
+   "https://rebootdemocracy.ai/blog/accountable-algorithms-blending-individual-rights-and-collective-oversight-in-government-ai": {
+    "hash": "3bbb945c3ea2853c"
+   },
+   "https://rebootdemocracy.ai/blog/future-of-constituent-engagement": {
+    "hash": "d215c4aefe964e6f"
+   },
+   "https://rebootdemocracy.ai/blog/the-judicial-protection-of-algorithmic-transparency": {
+    "hash": "b12e901cdaaaa162"
+   },
+   "https://rebootdemocracy.ai/blog/vibe-coding-the-city-how-one-developer-used-open-data-to-map-every-public-space-in-new-york-city": {
+    "hash": "aab03ddd0d63940a"
+   },
+   "https://rebootdemocracy.ai/blog/research-community-led-la-wildfire-recovery": {
+    "hash": "d039943f4da55fae"
+   },
+   "https://rebootdemocracy.ai/blog/Diella-not-a-stunt": {
+    "hash": "71976911fcb3d1e7"
+   },
+   "https://rebootdemocracy.ai/blog/new-america-ceo-anne-marie-slaughter-reflects-on-the-national-gathering-for-state-ai-leaders": {
+    "hash": "dd0b709c4637af4c"
+   },
+   "https://rebootdemocracy.ai/blog/public-sector-ai-observatory-first-report": {
+    "hash": "1fe3f25bf07c8f93"
+   },
+   "https://rebootdemocracy.ai/blog/research-radar-the-white-house-calls-it-genesis-for-public-input-it-looks-more-like-an-exodus": {
+    "hash": "e945c11e72867ba3"
+   },
+   "https://rebootdemocracy.ai/blog/from-voice-to-impact-what-weve-learned-so-far-in-the-reboot-democracy-workshop-series-designing-democratic-engagement-for-the-ai-era": {
+    "hash": "9966f2fc8b90e6b7"
+   },
+   "https://rebootdemocracy.ai/blog/the-capitol-wire": {
+    "hash": "1628f69fe1c2f1c4"
+   },
+   "https://rebootdemocracy.ai/blog/public-ai": {
+    "hash": "c2e335f9fdd8c2fd"
+   },
+   "https://rebootdemocracy.ai/blog/research-radar-an-economy-of-ai-agents": {
+    "hash": "9d248e388b7f94df"
+   },
+   "https://rebootdemocracy.ai/blog/rethinkingai-how-a-group-of-civic-technologists-discovered-the-power-of-ai-to-rebuild-trust-in-government": {
+    "hash": "152c1b442e222837"
+   },
+   "https://rebootdemocracy.ai/blog/deliberating-with-the-public": {
+    "hash": "c469a5f75b9859c4"
+   },
+   "https://rebootdemocracy.ai/blog/toward-ai-governance-that-works-examining-the-building-blocks-of-ai-and-the-impacts": {
+    "hash": "7deb3e706d306313"
+   },
+   "https://rebootdemocracy.ai/blog/ai-for-skills-based-hiring": {
+    "hash": "4f5150f22143a2f1"
+   },
+   "https://rebootdemocracy.ai/blog/governing-the-undefined-why-the-debate-over-superintelligence-misses-the-point": {
+    "hash": "4c360e1735868ae0"
+   },
+   "https://rebootdemocracy.ai/blog/how-governments-are-using-ai": {
+    "hash": "4004800f977d5bf4"
+   },
+   "https://rebootdemocracy.ai/blog/ai-regulation-case-study-virginia": {
+    "hash": "5f6156304554a521"
+   },
+   "https://rebootdemocracy.ai/blog/solving-public-problems-with-artificial-intelligence": {
+    "hash": "dfde974e0c4b6d4f"
+   },
+   "https://rebootdemocracy.ai/blog/ai-food-security-institutional-reform": {
+    "hash": "2dab06f98763e901"
+   },
+   "https://rebootdemocracy.ai/blog/governing-ai-the-air-forces-ai-land-rush": {
+    "hash": "02533c0858ff4055"
+   },
+   "https://rebootdemocracy.ai/blog/boston-agentic-middleware": {
+    "hash": "411319903fe1049d"
+   },
+   "https://rebootdemocracy.ai/blog/designing-ai-for-trust-lessons-from-tarjimlys-translation-platform-for-humanitarian-action": {
+    "hash": "ba96004aa93a1271"
+   },
+   "https://rebootdemocracy.ai/blog/human-by-design-reflections-from-the-oecd-global-roundtable-on-equal-access-to-justice": {
+    "hash": "ac14bf5ce69896d0"
+   },
+   "https://rebootdemocracy.ai/blog/constituent-engagement-hearing-takeaways": {
+    "hash": "2236b8f5b7521a2e"
+   },
+   "https://rebootdemocracy.ai/blog/global-ai-watch-brazils-experiment-in-ai-powered-participation": {
+    "hash": "800b72c591b6880d"
+   },
+   "https://rebootdemocracy.ai/blog/citizen-participation-framework": {
+    "hash": "4fea01b89fbe14ec"
+   },
+   "https://rebootdemocracy.ai/blog/assembly-required-congress-deliberation": {
+    "hash": "b1643c6062c8f48b"
+   },
+   "https://rebootdemocracy.ai/blog/research-radar-city-as-mesh": {
+    "hash": "2d2510ab54e5784d"
+   },
+   "https://rebootdemocracy.ai/blog/research-radar-synthetic-data-is-redefining-representation": {
+    "hash": "a9b20439d61abe2d"
+   },
+   "https://rebootdemocracy.ai/blog/mid-sized-economies-frontier": {
+    "hash": "94c69bddc0c4939a"
+   },
+   "https://rebootdemocracy.ai/blog/ai-human-services": {
+    "hash": "4306876e70244637"
+   },
+   "https://rebootdemocracy.ai/blog/ai-public-services-nj": {
+    "hash": "996c3527af0484b6"
+   },
+   "https://rebootdemocracy.ai/blog/work-with-what-you-have-how-vietnam-is-using-ai-as-a-way-to-encourage-a-learning-culture-among-public-servants": {
+    "hash": "3b493b929d6dd8df"
+   },
+   "https://rebootdemocracy.ai/blog/public-engagement-matters-but-governments-need-to-learn-to-listen-better-and-faster": {
+    "hash": "906d0ddb77a1b100"
+   },
+   "https://rebootdemocracy.ai/blog/nlrb-data-problem-ai": {
+    "hash": "1ac3342e60dcdfb7"
+   },
+   "https://rebootdemocracy.ai/blog/hillerod-crowdsourcing-traffic": {
+    "hash": "7a591bbe78ff53e1"
+   },
+   "https://rebootdemocracy.ai/blog/europes-first-national-ai-law-inside-italys-bid-to-assert-digital-sovereignty": {
+    "hash": "e6b370ea1d997e1e"
+   },
+   "https://rebootdemocracy.ai/blog/civic-ai-compacts-universities": {
+    "hash": "0419518a9e5991f9"
+   },
+   "https://rebootdemocracy.ai/blog/ai-democratic-engagement-feedback": {
+    "hash": "4f5ddf0aa3fa7f1c"
+   },
+   "https://rebootdemocracy.ai/blog/techtank-podcast": {
+    "hash": "fd4c5ddfe8257330"
+   },
+   "https://rebootdemocracy.ai/blog/why-good-guys-shouldnt-use-ai-like-the-bad-guys-the-failure-of-predictive-policing": {
+    "hash": "66ffce09186f7099"
+   },
+   "https://rebootdemocracy.ai/blog/sa-needs-its-own-sovereign-ai-capability": {
+    "hash": "aed4435ecea1866b"
+   },
+   "https://rebootdemocracy.ai/blog/doing-democracy-ai": {
+    "hash": "f5eab4be98b300f8"
+   },
+   "https://rebootdemocracy.ai/blog/friend-or-foe": {
+    "hash": "2f676ffee501609b"
+   },
+   "https://rebootdemocracy.ai/blog/baird-ambramson-amplify": {
+    "hash": "4c53d75022078ab4"
+   },
+   "https://rebootdemocracy.ai/blog/experimentation-public-infrastructure": {
+    "hash": "d21fbde659e22a62"
+   },
+   "https://rebootdemocracy.ai/blog/new-tools-to-deliver-better-services-for-all-new-jerseyans": {
+    "hash": "9f53db92f3cd831a"
+   },
+   "https://rebootdemocracy.ai/blog/ai-and-the-future-of-state-regulation": {
+    "hash": "04107f75ff3d61ab"
+   },
+   "https://rebootdemocracy.ai/blog/voices-in-every-language-bhashadaan-india": {
+    "hash": "0bc21b9994da29cb"
+   },
+   "https://rebootdemocracy.ai/blog/prediction-isn-t-intelligence-how-predictive-models-really-work-in-government": {
+    "hash": "5e5777dd061757f0"
+   },
+   "https://rebootdemocracy.ai/blog/reimagining-public-institutions": {
+    "hash": "4b316cd43b792205"
+   },
+   "https://rebootdemocracy.ai/blog/mapping-schools-seeing-the-system": {
+    "hash": "d94d6711bf6aadcd"
+   },
+   "https://rebootdemocracy.ai/blog/the-ai-fish-counter-teaching-ourselves-to-use-aibefore-it-uses-us": {
+    "hash": "9bd706934bc821e9"
+   },
+   "https://rebootdemocracy.ai/blog/learning-to-listen-ai-public-engagement": {
+    "hash": "15be86c40ae828a6"
+   },
+   "https://rebootdemocracy.ai/blog/habermolt-part-ii": {
+    "hash": "6c76bf6e13f7d20c"
+   },
+   "https://rebootdemocracy.ai/blog/midterm-night-desk": {
+    "hash": "72447e12864c7669"
+   },
+   "https://rebootdemocracy.ai/blog/who-decides-what-public-money-builds": {
+    "hash": "4a78ce29a0f7bc97"
+   },
+   "https://rebootdemocracy.ai/blog/what-arent-we-talking-about": {
+    "hash": "07875d10f2e18379"
+   },
+   "https://rebootdemocracy.ai/blog/ai-kichwa-inclusive-governance-ecuador": {
+    "hash": "585b959f65254a89"
+   },
+   "https://rebootdemocracy.ai/blog/the-compute-problem": {
+    "hash": "ee9971a2bcaba8a2"
+   },
+   "https://rebootdemocracy.ai/blog/innovate-us-fall-2026-live-learning-series": {
+    "hash": "70d60f72ae23cc07"
+   },
+   "https://rebootdemocracy.ai/blog/information-literacy": {
+    "hash": "2c95b52839bc1065"
+   },
+   "https://rebootdemocracy.ai/blog/state-of-america-summit-american-labor-at-250": {
+    "hash": "9706070a915878dd"
+   },
+   "https://rebootdemocracy.ai/blog/project-spotlight-engaged-california": {
+    "hash": "a69757f3a52ead2b"
+   },
+   "https://rebootdemocracy.ai/blog/zero-click-government-response": {
+    "hash": "65f3e73531f2b1a4"
+   },
+   "https://rebootdemocracy.ai/blog/ai-coach-for-public-engagement": {
+    "hash": "1fcad1ba53ed1d1b"
+   },
+   "https://rebootdemocracy.ai/blog/boston-globe-opinion-ai-outdated-laws": {
+    "hash": "3bae4063c149a803"
+   },
+   "https://rebootdemocracy.ai/blog/four-questions-guiding-reboot": {
+    "hash": "83092e20c85aeb54"
+   },
+   "https://rebootdemocracy.ai/blog/new-governors-learn-from-future-workers": {
+    "hash": "ff37747e5053beb3"
+   },
+   "https://rebootdemocracy.ai/blog/what-public-servants-told-us-about-ai": {
+    "hash": "3ac0d27b97a46a28"
+   },
+   "https://rebootdemocracy.ai/blog/habermolt": {
+    "hash": "f6f1e24d98c0fcb1"
+   },
+   "https://rebootdemocracy.ai/blog/sf-ai-regulatory-decluttering": {
+    "hash": "3f1e3a7ec38f7146"
+   },
+   "https://rebootdemocracy.ai/blog/designing-democratic-engagement-a-new-course": {
+    "hash": "3d6823bf073d5f64"
+   },
+   "https://rebootdemocracy.ai/blog/math-and-ai-crisis": {
+    "hash": "3428af7492decdb8"
+   },
+   "https://rebootdemocracy.ai/blog/the-times-scottish-edition": {
+    "hash": "e91b87571483e93e"
+   },
+   "https://rebootdemocracy.ai/blog/the-halitosis-of-our-times": {
+    "hash": "9ce31fcc9d160aea"
+   },
+   "https://rebootdemocracy.ai/blog/mississippi-ai-framework": {
+    "hash": "969bb0eba5892fe0"
+   },
+   "https://rebootdemocracy.ai/blog/news-that-caught-our-eye-china-special-edition": {
+    "hash": "ef8fd8ec1050770a"
+   },
+   "https://rebootdemocracy.ai/blog/future-of-war": {
+    "hash": "33c10d5e9b2c68e4"
+   },
+   "https://rebootdemocracy.ai/blog/code-for-america-summit": {
+    "hash": "871b4f1cd2b5904f"
+   },
+   "https://rebootdemocracy.ai/blog/reboot-weekly-data-centers": {
+    "hash": "77cfecf7ca37a76c"
+   },
+   "https://rebootdemocracy.ai/blog/reboot-weekly": {
+    "hash": "488dd53f16010cca"
+   },
+   "https://rebootdemocracy.ai/blog/ai-ethics-turkish-school-system": {
+    "hash": "fb83b4e02d5df65a"
+   },
+   "https://rebootdemocracy.ai/blog/building-ux-capacity": {
+    "hash": "200338bd2139e77d"
+   },
+   "https://rebootdemocracy.ai/blog/project-spotlight-bowling-green-kentucky": {
+    "hash": "1e994f508e29e7f2"
+   },
+   "https://rebootdemocracy.ai/blog/the-170-billion-lesson-data-center": {
+    "hash": "72d2b1e44addfd05"
+   },
+   "https://rebootdemocracy.ai/blog/civic-ai": {
+    "hash": "2b78484211df1f70"
+   },
+   "https://rebootdemocracy.ai/blog/ai-dispute-resolution": {
+    "hash": "57ab50443ad63be5"
+   }
+  },
   "courses.md": {
    "https://innovate-us.org/course/responsible-ai-for-public-professionals": {
     "hash": "629c32a3d9eace19"
@@ -210,6 +1316,362 @@
    },
    "https://innovate-us.org/resources/ai-for-public-sector-procurement": {
     "hash": "fccf351e102c061f"
+   }
+  },
+  "news-digests.md": {
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/45": {
+    "hash": "3d49ad75d3b51103"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/44": {
+    "hash": "1295fd5101813d51"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/50": {
+    "hash": "b1d7adffbb5785c2"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/49": {
+    "hash": "89ac5bffc84bf1ee"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/48": {
+    "hash": "de24f6ddbb0da5af"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/47": {
+    "hash": "f42ca19539fc5168"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/46": {
+    "hash": "d42ecf89e979dcdc"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/43": {
+    "hash": "e3dbf8bc2cec57f4"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/42": {
+    "hash": "30a3691aa2f9eb04"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/41": {
+    "hash": "827b7ef55e63db0e"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/40": {
+    "hash": "0182fe94f199e0f0"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/39": {
+    "hash": "6a9e3ed2463036de"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/38": {
+    "hash": "99c1f8626b7d6dfd"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/37": {
+    "hash": "852ebe0b6a285d58"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/36": {
+    "hash": "0887b4452208335a"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/35": {
+    "hash": "3e95981293b3ca38"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/34": {
+    "hash": "aaa602181af9899f"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/33": {
+    "hash": "d1c07cf0abf35372"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/32": {
+    "hash": "0a54f419ed84a221"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/31": {
+    "hash": "8b3ad005b0bd2b9c"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/30": {
+    "hash": "dc03e8facd6c11f1"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/29": {
+    "hash": "d3b9e6d0d7a2273f"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/28": {
+    "hash": "5c20908d10c4e692"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/27": {
+    "hash": "441e04ce66c5b5df"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/26": {
+    "hash": "819ae14c0cdaff5c"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/25": {
+    "hash": "3e49b03af8ff0cd9"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/24": {
+    "hash": "32b0e81ac59d8312"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/23": {
+    "hash": "cec07789ef510540"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/22": {
+    "hash": "20a4b562788d5003"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/21": {
+    "hash": "9439c051f61a559f"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/20": {
+    "hash": "3c5331676e1c001c"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/19": {
+    "hash": "5e03f4ac311f8908"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/18": {
+    "hash": "8765acf8c292a258"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/17": {
+    "hash": "c0a6758de391c42c"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/16": {
+    "hash": "67fcdabb68de15a2"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/15": {
+    "hash": "85eb6321287bfe5a"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/14": {
+    "hash": "5284aa8bf4603739"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/13": {
+    "hash": "59e8cf96ce4d78aa"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/12": {
+    "hash": "33bfe9812c924870"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/11": {
+    "hash": "c9e0df7a91533058"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/10": {
+    "hash": "756310c9de54e68e"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/9": {
+    "hash": "1d2e75a1dcc3aedb"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/8": {
+    "hash": "2c3972c4ab0dd3ff"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/7": {
+    "hash": "3ca92f49e5e8669c"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/6": {
+    "hash": "f31939b1864a0813"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/5": {
+    "hash": "f6b6ece55170f39f"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/4": {
+    "hash": "d7751e09038ff55e"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/3": {
+    "hash": "fba39dbcfed5acf2"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/2": {
+    "hash": "82c5691c8e33beea"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/1": {
+    "hash": "fe1adfc1c1a196b4"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/51": {
+    "hash": "a0a0f6784d0a859c"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/52": {
+    "hash": "c6877c8325586000"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/53": {
+    "hash": "04741c6afdc3df58"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/54": {
+    "hash": "c04c80c6deaf238a"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/55": {
+    "hash": "4b60a0d712219fea"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/56": {
+    "hash": "ca4fea54825c62b4"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/57": {
+    "hash": "9ba939ab96105197"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/58": {
+    "hash": "1fe651d92bb4ff2e"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/59": {
+    "hash": "e2da6ef812512ece"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/60": {
+    "hash": "1d69f3a746a6e1e0"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/61": {
+    "hash": "50c2262b93005671"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/62": {
+    "hash": "4a6b0293c65f9a05"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/63": {
+    "hash": "e56be55fb3143849"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/64": {
+    "hash": "deaac912a9590f18"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/65": {
+    "hash": "29aae5f2d8b67fb2"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/66": {
+    "hash": "fc2e1115476da058"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/67": {
+    "hash": "d6bdd88343f2b505"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/68": {
+    "hash": "5404950257cae32e"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/69": {
+    "hash": "febe509b1e964f26"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/70": {
+    "hash": "b9975715f9cb2596"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/71": {
+    "hash": "d3ad228495fbede6"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/72": {
+    "hash": "7e9233df636f850f"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/73": {
+    "hash": "c9af55eb03865b40"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/74": {
+    "hash": "55759546c30a8732"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/75": {
+    "hash": "641a86b0b689bf06"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/76": {
+    "hash": "959f7095ccb4d7e5"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/77": {
+    "hash": "9f2224791c3bc1a2"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/78": {
+    "hash": "e13620aa6d9b47c1"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/79": {
+    "hash": "eeaa785353b341dc"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/80": {
+    "hash": "d4bcbe0be48ab575"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/81": {
+    "hash": "51577017c6bcf95a"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/82": {
+    "hash": "fa8df05b4845351d"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/83": {
+    "hash": "b274e19f9933814f"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/84": {
+    "hash": "07f2b73310dbaf0b"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/85": {
+    "hash": "4c5a0595e83aa351"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/86": {
+    "hash": "002a2051cea58a2d"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/87": {
+    "hash": "bb3c890bdf5ba2e3"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/88": {
+    "hash": "0fd4340a4be68348"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/89": {
+    "hash": "196cc1eed1584638"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/90": {
+    "hash": "813a93621a7499dd"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/91": {
+    "hash": "07d2226128b39b44"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/92": {
+    "hash": "7c586b204434a28d"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/93": {
+    "hash": "72fde64cbeb2a841"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/94": {
+    "hash": "104c6497619ff02e"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/95": {
+    "hash": "5bf8755ab369789b"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/96": {
+    "hash": "3c9ca7a65d80ba69"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/97": {
+    "hash": "839aab0d135a9418"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/98": {
+    "hash": "4c53bf564d3aac50"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/99": {
+    "hash": "c0988bc79af4c996"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/100": {
+    "hash": "d95ffbb027202b12"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/101": {
+    "hash": "42d5b288c7249505"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/102": {
+    "hash": "758b27b21c93d73c"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/103": {
+    "hash": "05dea5e4ec392793"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/104": {
+    "hash": "231882b7ed77c38f"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/105": {
+    "hash": "2c29827596a6d9d5"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/106": {
+    "hash": "a16e1288f04442f2"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/107": {
+    "hash": "6a485d18a0ee9761"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/108": {
+    "hash": "9ca4b9e9a901bc25"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/109": {
+    "hash": "2f91138a7dffbbd2"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/110": {
+    "hash": "80f1d6213860a831"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/111": {
+    "hash": "0fed3019f7ad3c73"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/112": {
+    "hash": "a3256d3760562223"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/113": {
+    "hash": "92ab304f81e74fcb"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/114": {
+    "hash": "7291c8b84714d75f"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/115": {
+    "hash": "109f4f908b69dcfe"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/116": {
+    "hash": "3c63cdcfd51bb9ec"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/117": {
+    "hash": "492d0ab4c5669667"
+   },
+   "https://rebootdemocracy.ai/newsthatcaughtoureye/118": {
+    "hash": "c447ce10da54ba2e"
    }
   },
   "workshops.md": {

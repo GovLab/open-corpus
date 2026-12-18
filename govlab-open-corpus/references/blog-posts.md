@@ -1,6 +1,6 @@
 # Reboot Democracy: blog posts
 
-368 entries, newest first. One entry per line: date · title and link · authors · teaser.
+368 entries, newest first. One entry per line: date · title and link · authors · teaser. A date in brackets after a title, such as "(updated 2026-12-12 10:00 UTC)", says when the entry last changed after it was first listed: its text, its recording or its transcript.
 
 - 2026-12-17 · [What Public Servants Told Us About AI When We Asked How They’re Doing](https://rebootdemocracy.ai/blog/what-public-servants-told-us-about-ai) · Lee Rainie, Brian Baird · We asked public servants how they are doing with AI. Across two InnovateUS sessions, they described being told the rules rather than asked, mixed messages from leadership, anger and moral strain, and hope that comes with conditions.
 - 2026-12-03 · [News That Caught Our Eye Special Edition: The AI Story From China That the U.S. Debate Is Missing](https://rebootdemocracy.ai/blog/news-that-caught-our-eye-china-special-edition) · Yan Zhu · Yan Zhu, a U.S.-based AI governance researcher, curates this edition from Chinese-language sources.
