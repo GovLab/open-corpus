@@ -8,7 +8,7 @@ What The GovLab, Reboot Democracy (rebootdemocracy.ai) and InnovateUS (innovate-
 - the **InnovateUS courses** as text, module by module, with the transcripts of their videos (`transcripts/innovateus-courses/`);
 - the **text of The GovLab's PDF publications**, page by page (`documents/govlab/`).
 
-**Download the skill:** [govlab-open-corpus.zip](https://github.com/GovLab/open-corpus/raw/main/govlab-open-corpus.zip)
+**Download the skill:** [govlab-open-corpus.zip](https://rebootdemocracy.ai/open-corpus/skill.zip)
 
 ## Ask an assistant, nothing to install
 
