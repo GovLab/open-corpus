@@ -35,7 +35,7 @@ Learning Goals:
 
 ## Speakers
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Part of the series [The Prompting Lab: Integrating AI into Your Public Sector Work](https://innovate-us.org/workshop-series/the-prompting-lab-series).
 
