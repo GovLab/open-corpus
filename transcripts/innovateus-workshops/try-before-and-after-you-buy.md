@@ -35,7 +35,7 @@ By the end of this workshop, participants will be able to:
 
 ## Moderators
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Part of the series [Practical Approaches to Evaluating AI for Public Benefit](https://innovate-us.org/workshop-series/evaluating-ai-in-practice-a-benchmarking-series-for-government).
 
