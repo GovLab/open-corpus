@@ -35,7 +35,7 @@ By the end of this workshop, participants will be able to:
 
 ## Moderators
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Part of the series [AI and Cybersecurity in the Public Sector for the Non-Expert](https://innovate-us.org/workshop-series/ai-and-cybersecurity-in-the-public-sector-for-the-non-expert).
 
