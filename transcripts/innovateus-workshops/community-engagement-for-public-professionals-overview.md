@@ -29,7 +29,7 @@ Join Dr. Deborah D. Stine for an engaging introduction to a five-part series on 
 
 ## Speakers
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Recording: https://www.youtube.com/watch?v=1Tr4OZ1QTKU
 

@@ -29,7 +29,7 @@ In the fourth workshop of Dr. Deborah Stine's community engagement series, the f
 
 ## Speakers
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Recording: https://www.youtube.com/watch?v=D3O2au2NzjY
 
