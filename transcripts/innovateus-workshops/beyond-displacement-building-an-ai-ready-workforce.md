@@ -45,7 +45,7 @@ By the end of this session, participants will be able to:
 
 ## Moderators
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Part of the series [Elephants in the AI Room](https://innovate-us.org/workshop-series/elephants-in-the-ai-room).
 
