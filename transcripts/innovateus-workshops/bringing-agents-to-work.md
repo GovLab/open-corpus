@@ -27,7 +27,7 @@ Technology adoption is ultimately a people challenge. How do agencies help staff
 
 ## Moderators
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Part of the series [Working with AI Agents in the Public Sector: What Works (and What Doesn’t)](https://innovate-us.org/workshop-series/working-with-ai-agents-in-the-public-sector-what-works-and-what-doesn-t).
 
