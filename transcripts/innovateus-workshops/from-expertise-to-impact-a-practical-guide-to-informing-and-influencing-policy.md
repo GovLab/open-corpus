@@ -34,7 +34,7 @@ By the end of this workshop, participants will be able to:
 
 ## Speakers
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Part of the series [Most requested: Leadership Skills](https://innovate-us.org/workshop-series/leadership-skill).
 
