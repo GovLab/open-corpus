@@ -26,7 +26,7 @@ Join Deborah Stine, Founder and Chief Instructor of the Science & Technology Pol
 
 ## Speakers
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Recording: https://www.youtube.com/watch?v=j1bTKEz1Yfg
 

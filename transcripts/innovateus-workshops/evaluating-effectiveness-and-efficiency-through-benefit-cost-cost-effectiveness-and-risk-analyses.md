@@ -28,7 +28,7 @@ Join us for a 90-minute virtual training with Dr. Deborah Stine, Founder of the 
 
 ## Speakers
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Recording: https://www.youtube.com/watch?v=atrVucJRtrU
 
