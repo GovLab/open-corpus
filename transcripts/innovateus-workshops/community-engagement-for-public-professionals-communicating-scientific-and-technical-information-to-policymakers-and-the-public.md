@@ -27,7 +27,7 @@ In the final session of Dr. Deborah D. Stine's comprehensive community engagemen
 
 ## Speakers
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Recording: https://www.youtube.com/watch?v=QsELwJtnrCs
 

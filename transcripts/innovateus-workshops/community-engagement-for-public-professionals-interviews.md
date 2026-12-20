@@ -31,7 +31,7 @@ This workshop on interviews is the second of a five-part series on community en
 
 ## Speakers
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Recording: https://www.youtube.com/watch?v=eT3gh9KwLQo
 

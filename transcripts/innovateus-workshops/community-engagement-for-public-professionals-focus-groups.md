@@ -27,7 +27,7 @@ This workshop, the third of a series on community engagement led by Dr. Deborah 
 
 ## Speakers
 
-- **Deborah Stine**, Senior Fellow, Innovate US
+- **Deborah Stine**, Senior Fellow, InnovateUS
 
 Recording: https://www.youtube.com/watch?v=WLefZPDqWpE
 
