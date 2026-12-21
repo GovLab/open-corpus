@@ -40,7 +40,7 @@ These products change their menus; when a step no longer matches, the linked gui
 | List | Entries | With recordings | Dates |
 |---|---:|---:|---|
 | **Reboot Democracy** | | | |
-| [Blog posts](govlab-open-corpus/references/blog-posts.md) | 368 | | 2023-06 – 2026-12 |
+| [Blog posts](govlab-open-corpus/references/blog-posts.md) | 369 | | 2023-06 – 2026-12 |
 | [Weekly news digests](govlab-open-corpus/references/news-digests.md) | 118 | | 2024-01 – 2026-11 |
 | **InnovateUS** | | | |
 | [Workshops](govlab-open-corpus/references/workshops.md) | 376 | 319 | 2021-12 – 2027-03 |
@@ -57,7 +57,7 @@ These products change their menus; when a step no longer matches, the linked gui
 | [Blog posts, 2015 to 2018](govlab-open-corpus/references/govlab-blog-2015-2018.md) | 386 | | 2015-01 – 2018-12 |
 | [Blog posts, 2012 to 2014](govlab-open-corpus/references/govlab-blog-2012-2014.md) | 519 | | 2012-09 – 2014-12 |
 
-3,093 entries in 14 lists. Every entry links to its page and carries a short teaser, usually the one shown on that page.
+3,094 entries in 14 lists. Every entry links to its page and carries a short teaser, usually the one shown on that page.
 
 ## Workshop transcripts
 
