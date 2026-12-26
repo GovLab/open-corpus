@@ -48,7 +48,7 @@ These products change their menus; when a step no longer matches, the linked gui
 | [News, research and resources](govlab-open-corpus/references/innovateus-articles.md) | 59 | | 2023-06 – 2026-12 |
 | **The GovLab and the Burnes Center** | | | |
 | [Case studies](govlab-open-corpus/references/govlab-case-studies.md) | 346 | | 2016-01 – 2022-11 |
-| [Publications and reports](govlab-open-corpus/references/govlab-publications.md) | 90 | | 2012-12 – 2026-04 |
+| [Publications and reports](govlab-open-corpus/references/govlab-publications.md) | 91 | | 2012-12 – 2026-04 |
 | [Projects and initiatives](govlab-open-corpus/references/govlab-projects.md) | 176 | | |
 | [Smarter Crowdsourcing and City Challenges](govlab-open-corpus/references/govlab-crowdsourcing.md) | 53 | | 2016-08 – 2023-08 |
 | [Courses, lectures, worksheets and tools](govlab-open-corpus/references/govlab-courses-and-tools.md) | 161 | 63 | 2017-10 – 2020-06 |
@@ -57,7 +57,7 @@ These products change their menus; when a step no longer matches, the linked gui
 | [Blog posts, 2015 to 2018](govlab-open-corpus/references/govlab-blog-2015-2018.md) | 386 | | 2015-01 – 2018-12 |
 | [Blog posts, 2012 to 2014](govlab-open-corpus/references/govlab-blog-2012-2014.md) | 519 | | 2012-09 – 2014-12 |
 
-3,095 entries in 14 lists. Every entry links to its page and carries a short teaser, usually the one shown on that page.
+3,096 entries in 14 lists. Every entry links to its page and carries a short teaser, usually the one shown on that page.
 
 ## Workshop transcripts
 
